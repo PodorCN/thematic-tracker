@@ -1,28 +1,30 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
-import { fetchCommentary } from '@/lib/api'
+import { fetchCommentary, fetchSnapshot, fmtUtc } from '@/lib/api'
 import type { Commentary } from '@/types/theme'
 
-// Archive — Weekly Commentary source library, appendix-style
+// Archive — source library for the current market snapshot
 export default function Archive() {
-  const [data, setData] = useState<Commentary | null>(null)
+  const [edition, setEdition] = useState<{ data: Commentary; asOfUtc: string } | null>(null)
   const [err, setErr] = useState<string | null>(null)
 
   useEffect(() => {
-    fetchCommentary()
-      .then(setData)
+    Promise.all([fetchCommentary(), fetchSnapshot()])
+      .then(([data, snapshot]) => setEdition({ data, asOfUtc: snapshot.as_of_utc }))
       .catch((e) => setErr(e.message))
   }, [])
 
   if (err) return <div className="w-full p-8 t-body num-down sm:px-6 lg:px-10">Load failed: {err}</div>
-  if (!data) return <div className="w-full p-8 t-explainer sm:px-6 lg:px-10">Loading…</div>
+  if (!edition) return <div className="w-full p-8 t-explainer sm:px-6 lg:px-10">Loading…</div>
+
+  const { data, asOfUtc } = edition
 
   return (
     <div className="w-full px-4 sm:px-6 lg:px-10">
       <section className="border-b border-gray-200 py-7">
-        <p className="t-kicker">Archive · Weekly Commentary Digests</p>
-        <h1 className="t-headline mt-3">Source library · {data.week}</h1>
-        <p className="t-explainer mt-2">The mandatory weekly reading list, in its original sources. Distill disagreements — never relay summaries.</p>
+        <p className="t-kicker">Archive · Research commentary</p>
+        <h1 className="t-headline mt-3">Source library</h1>
+        <p className="t-explainer mt-2">Market data as of {fmtUtc(asOfUtc)}. Research sources for this snapshot.</p>
       </section>
       <div>
         {data.sources.map((s, i) => (
