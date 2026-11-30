@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2026-11-30T00:42:40-05:00",
+  "snapshot_date": "2026-11-30",
+  "candidate_sha256": "1293f9029487e35ee804ae6ccf9cba93513e6a939640408b66fb2382c25c0329",
+  "verdict": "APPROVED",
+  "executive_summary": "Approved for the exact frozen pre-release data only. All four November 29 blockers are closed: the disputed CPI candle attribution and SLOS card were removed, BLS payroll revisions replace the unsupported consensus delta, and both cutoff Polymarket bodies reproduce the frozen fields. Policy dates, ten Kalshi book calculations, individual drivers and Fed +10/+8.00 and BoC +2/+0.50 scores reconcile. The unchanged frontend mislabels pooled probabilities as exact 25bp; the data and decision calendar distinguish them correctly, so this is a separate frontend fix, not a data-lane block. Do not use the mislabeled bars for exact-size positioning. Nothing was published.",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "pass",
+    "drivers": "pass",
+    "market_validation": "pass",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "minor",
+      "field": "betting.fed[0].note / betting.boc[0].note",
+      "issue": "Clarify that whole-percent zero is rounded, preserve the nonzero normalized tail probabilities in the data, and call the Gamma endDate a metadata field rather than a settlement timestamp.",
+      "evidence": "Candidate lines 60–94, with cutoff rates-release-nov30/poly-fed.json and poly-boc.json: normalized cuts are 0.2987% and 0.1005%; event endDate fields are 2026-12-10T04:59:00Z and 2026-12-09T00:00:00Z respectively, not announcement or authoritative settlement times. The rules text explicitly matches the official December 9 meetings.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.boc.hawkish[0].reason",
+      "issue": "When citing Macklem as corroboration, also link his speech and carry the oil/refinery-margin caveat. Keep the October projection labeled as October and do not add a second weight.",
+      "evidence": "Candidate lines 203–219; https://www.bankofcanada.ca/2026/11/canadas-monetary-policy-framework-a-trusted-anchor-in-uncertain-waters/ lines 454–465 confirms that lower oil prices and refinery margins could temper near-term inflation while second-round pass-through risk persists.",
+      "disposition": "next_cycle"
+    }
+  ],
+  "flags_dispositioned": []
+}
