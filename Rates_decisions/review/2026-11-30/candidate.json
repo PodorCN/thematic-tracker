@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T00:20:09-05:00",
+  "as_of": "2026-11-30T09:10:57-05:00",
   "snapshot_date": "2026-11-30",
   "version": 1,
   "timezone": "America/Toronto",
@@ -17,16 +17,16 @@
       },
       "pricing": {
         "probabilities": {
-          "hike": 0.9552,
-          "hold": 0.0348,
-          "cut": 0.01
+          "hike": 0.9557,
+          "hold": 0.0345,
+          "cut": 0.0098
         },
         "probability_status": "available",
         "implied_rate_before": 3.875,
         "implied_rate_after": 4.12,
         "source": "Kalshi Dec ladder (quote-range midpoint proxy)",
         "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXFEDDECISION-26DEC",
-        "as_of": "2026-11-30T00:20:09-05:00",
+        "as_of": "2026-11-30T09:07:37-05:00",
         "observable_proxy": null
       }
     },
@@ -43,16 +43,16 @@
       },
       "pricing": {
         "probabilities": {
-          "hike": 0.8213,
-          "hold": 0.1691,
-          "cut": 0.0097
+          "hike": 0.8276,
+          "hold": 0.1626,
+          "cut": 0.0098
         },
         "probability_status": "available",
         "implied_rate_before": 2.5,
-        "implied_rate_after": 2.71,
+        "implied_rate_after": 2.7,
         "source": "Kalshi Dec ladder (quote-range midpoint proxy)",
         "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXCBDECISIONCANADA-26DEC",
-        "as_of": "2026-11-30T00:20:09-05:00",
+        "as_of": "2026-11-30T09:07:54-05:00",
         "observable_proxy": null
       }
     }
@@ -69,10 +69,10 @@
           "hike": 0.97
         },
         "status": "available",
-        "as_of": "2026-11-30T05:19:19.46689Z",
-        "volume": "$72.0M",
-        "liquidity": "$5.2M",
-        "note": "Outcome-price basis; oldest venue price timestamp 2026-11-30T05:19:19.46689Z; event updatedAt 2026-11-30T05:19:30.211609Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 1.004500 before normalization. Hold 3%, Hike 97%, Cut 0%."
+        "as_of": "2026-11-30T14:04:57.999986Z",
+        "volume": "$73.7M",
+        "liquidity": "$4.3M",
+        "note": "Outcome-price basis; oldest venue price timestamp 2026-11-30T14:04:57.999986Z; event updatedAt 2026-11-30T14:05:09.896784Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 0.998500 before normalization. Hold 3%, Hike 97%, Cut 0%."
       }
     ],
     "boc": [
@@ -86,10 +86,10 @@
           "hike": 0.84
         },
         "status": "available",
-        "as_of": "2026-11-30T05:19:19.46689Z",
-        "volume": "$404.8k",
-        "liquidity": "$104.6k",
-        "note": "Outcome-price basis; oldest venue price timestamp 2026-11-30T05:19:19.46689Z; event updatedAt 2026-11-30T05:19:30.211609Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 0.995500 before normalization. Hold 16%, Hike 84%, Cut 0%."
+        "as_of": "2026-11-30T14:02:58.471622Z",
+        "volume": "$406.6k",
+        "liquidity": "$89.4k",
+        "note": "Outcome-price basis; oldest venue price timestamp 2026-11-30T14:02:58.471622Z; event updatedAt 2026-11-30T14:05:09.896784Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 0.985500 before normalization. Hold 16%, Hike 84%, Cut 0%."
       }
     ]
   },
@@ -387,7 +387,7 @@
       "event": "BoC rate decision",
       "impact": "HIGH",
       "importance": 3,
-      "forecast": "Kalshi quotes: 82.1% any hike (80.7% exactly +25bp), 16.9% hold, 1.0% any cut",
+      "forecast": "Kalshi quotes: 82.8% any hike (82.3% exactly +25bp), 16.3% hold, 1.0% any cut",
       "previous": "2.50% (+25bp on October 28)",
       "source": "Bank of Canada",
       "source_url": "https://www.bankofcanada.ca/2026/12/interest-rate-announcement-december-9-2026/"
@@ -401,7 +401,7 @@
       "event": "FOMC rate decision and SEP",
       "impact": "HIGH",
       "importance": 3,
-      "forecast": "Kalshi quotes: 95.5% any hike (93.0% exactly +25bp), 3.5% hold, 1.0% any cut",
+      "forecast": "Kalshi quotes: 95.6% any hike (93.1% exactly +25bp), 3.5% hold, 1.0% any cut",
       "previous": "3.75–4.00% (October 28 hold)",
       "source": "Federal Reserve",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
@@ -421,5 +421,5 @@
       "source_url": "https://www.bls.gov/schedule/2026/home.htm"
     }
   ],
-  "notes": "November 30 pre-release snapshot at 00:20 ET. Canadian Q3 and September GDP are still scheduled, not released. Both November jobs reports are due December 4. Fed (FOMC): five Kalshi H>25/H25/hold/C>25/C25 quote mids 0.0250/0.9350/0.0350/0.0050/0.0050 (raw sum 1.0050); 95.5% any hike vs 93.0% exactly +25bp. Polymarket: 97% any hike. BOC: five Kalshi H>25/H25/hold/C>25/C25 quote mids 0.0150/0.8350/0.1750/0.0050/0.0050 (raw sum 1.0350); 82.1% any hike vs 80.7% exactly +25bp. Polymarket: 84% any hike. Kalshi asks are one minus the best No bid; a missing Yes bid uses zero only as a lower bound, not an executable bid. The five mutually exclusive proxy mids are normalized once. Implied rates assume 50bp moves for the tail legs and are not OIS. Polymarket uses outcome prices and venue timestamps. No unverified intraday price reaction or consensus surprise enters a driver weight."
+  "notes": "November 30 09:07 ET refresh, replacing the 00:20 ET pre-release snapshot ahead of the 09:25 review. Canadian Q3 real GDP printed +0.5% q/q at 08:30 ET (StatCan); no verifiable consensus surprise, so it is not scored as a new driver. Both November jobs reports are due December 4. Fed (FOMC): five Kalshi H>25/H25/hold/C>25/C25 quote mids 0.0250/0.9450/0.0350/0.0050/0.0050 (raw sum 1.0150); 95.6% any hike vs 93.1% exactly +25bp. Polymarket 97% any hike. BlueGamma SOFR OIS shows 100% hike with a +25bp move from 3.88%: 4.4pp above Kalshi because it quotes whole percentages and prices no hold tail. BOC: five Kalshi mids 0.0050/0.8350/0.1650/0.0050/0.0050 (raw sum 1.0150); 82.8% any hike vs 82.3% exactly +25bp. Polymarket 84%. BlueGamma CORRA OIS shows 77% hike / 23% hold with a +19bp move, 5.8pp below Kalshi: that is a distribution gap, not a level gap, since BlueGamma weights hold more heavily while its implied move sits about 2.9bp under the Kalshi ladder (+21.8bp). Both venues are disclosed and never averaged. Kalshi asks are one minus the best No bid; a missing Yes bid is used as a lower bound only. The five mutually exclusive proxy mids are normalized once. Implied rates assume 50bp moves for the tail legs and are not OIS. Polymarket uses outcome prices and venue timestamps. No unverified intraday reaction or consensus surprise enters a driver weight."
 }
