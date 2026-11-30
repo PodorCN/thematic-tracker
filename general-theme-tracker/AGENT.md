@@ -92,7 +92,7 @@ npm run publish
 - **timing_source**: every event needs `event_time_UTC + source + https url`;
   no time or no source = unpublishable; performance needs `as_of_UTC + source + benchmark_rationale`.
   Every Key Event must carry `proxy_ret + benchmark_ret` for the same `return_window` (benchmarked move); missing returns trigger a reviewer flag.
-- **date banner**: every page renders Week + snapshot_date + data as_of_UTC + Toronto today at the very top, with an Updated-today / Stale indicator.
+- **date banner**: every page renders the exact Toronto snapshot date, the separate data as-of timestamp, and Toronto today at the very top, with a freshness indicator. Titles, regime labels, and archives display calendar dates; the ISO week is an internal source-bundle key only.
 - **freshness**: `as_of_UTC` more than 7d older than snapshot_date is a hard machine error in publish;
   reviewers hold the PRD 48h ideal (anything older earns a major at minimum).
 - **readability**: body over ~200 English words is blocked (>2min); body + explainer over ~500 words combined is blocked (>5min total); body must state what happened (price action + trigger); unexplained jargon sent back.

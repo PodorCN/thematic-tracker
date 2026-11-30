@@ -374,7 +374,6 @@ export default function Home() {
         const current = researchToday && recent
         return (
           <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 border-b-2 border-black py-2">
-            <span className="t-kicker">Week {snap.week}</span>
             <span className="t-time text-gray-700">Data as of {fmtUtc(snap.as_of_utc)}</span>
             <span className="t-time text-gray-500">Today (Toronto) {today}</span>
             <span
@@ -411,7 +410,7 @@ export default function Home() {
       <section className="border-b-2 border-black py-7 sm:py-10">
         <div className="flex items-baseline justify-between">
           <p className="t-kicker">Market Regime</p>
-          <p className="t-kicker">Week {snap.week}</p>
+          <p className="t-kicker">{fmtUtc(snap.as_of_utc).slice(0, 10)} UTC</p>
         </div>
         <h1 className="t-display mt-4 max-w-4xl">{snap.regime.oneliner}</h1>
         <p className="t-dek mt-4">

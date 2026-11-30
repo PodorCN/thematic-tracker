@@ -40,7 +40,7 @@ export default function ThemeDetail() {
         const stale = isStale(p.as_of_utc, today)
         return (
           <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 border-b-2 border-black py-2">
-            <span className="t-kicker">Week {theme.week}</span>
+            <span className="t-kicker">Theme updated {String(theme.updated_at).slice(0, 10)}</span>
             <span className="t-time text-gray-700">Data as of {fmtUtc(p.as_of_utc)}</span>
             <span className="t-time text-gray-500">Today (Toronto) {today}</span>
             <span className="t-tag ml-auto" style={{ color: stale ? '#b45309' : '#0a7d44' }}>
@@ -66,7 +66,7 @@ export default function ThemeDetail() {
 
       {/* 1. Hero */}
       <header className="border-b-2 border-black pb-7 pt-3">
-        <p className="t-kicker">Theme · {theme.week} · {theme.horizon}</p>
+        <p className="t-kicker">Theme · {theme.horizon}</p>
         <h1 className="t-display mt-3 max-w-4xl">{theme.title}</h1>
         <p className="t-dek mt-3 max-w-2xl">{theme.status_note}</p>
         <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1">

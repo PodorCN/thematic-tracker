@@ -6,10 +6,10 @@
     "styles.css": "703a429550f0adbf9d2cdfd42891c480cdb5941baf20df2e5bfdd30dc34b7f7f"
   },
   "general-theme-tracker": {
-    "index.html": "01bbb8cdfe1fb78661d1b90c5c70a4667fd8df23bdf6f2022892a44b6dfaca36",
-    "frontend/src/pages/Home.tsx": "f0b738518dd18075672eb27e04514e91dd68cb29e6348100fdc114c04d5ca531",
-    "frontend/src/pages/ThemeDetail.tsx": "6ee99ea0a4c6184ae07f78cb2d48a511b9529b09515c562ecde1be9b03f80380",
-    "frontend/src/pages/Archive.tsx": "1acdeac5702f960ca217e4261158948db91f5557e78b4499322c6d7ee41723d6",
+    "index.html": "2e9f8ea13f7207d0826e9528a48ede2fd48bb784bb66fd9068dec439785b6991",
+    "frontend/src/pages/Home.tsx": "3ab80e488a8d8d603f9f256f4173d78345f856cf978d2fefcc95335a6869ccf4",
+    "frontend/src/pages/ThemeDetail.tsx": "5019965750901282a4f8e3d6e930c50a260be3f28a1deabe83276d3be196cd75",
+    "frontend/src/pages/Archive.tsx": "7a7bed9513195f444ccca86b87d9b678fc86b26db928290d17f205005ce2124b",
     "frontend/src/lib/api.ts": "ac3dc92c7441223dea52a351e44bc04ee1f91d60d20fbffbdf12e33c4d543090"
   }
 }
