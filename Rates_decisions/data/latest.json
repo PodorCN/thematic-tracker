@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-30T09:10:57-05:00",
-  "snapshot_date": "2026-11-30",
+  "as_of": "2026-12-02T09:12:15-05:00",
+  "snapshot_date": "2026-12-02",
   "version": 1,
   "timezone": "America/Toronto",
   "meetings": {
@@ -17,16 +17,16 @@
       },
       "pricing": {
         "probabilities": {
-          "hike": 0.9557,
-          "hold": 0.0345,
-          "cut": 0.0098
+          "hike": 0.9751,
+          "hold": 0.0149,
+          "cut": 0.01
         },
         "probability_status": "available",
         "implied_rate_before": 3.875,
-        "implied_rate_after": 4.12,
+        "implied_rate_after": 4.13,
         "source": "Kalshi Dec ladder (quote-range midpoint proxy)",
         "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXFEDDECISION-26DEC",
-        "as_of": "2026-11-30T09:07:37-05:00",
+        "as_of": "2026-12-02T09:12:13-05:00",
         "observable_proxy": null
       }
     },
@@ -43,16 +43,16 @@
       },
       "pricing": {
         "probabilities": {
-          "hike": 0.8276,
-          "hold": 0.1626,
-          "cut": 0.0098
+          "hike": 0.8867,
+          "hold": 0.1034,
+          "cut": 0.0099
         },
         "probability_status": "available",
         "implied_rate_before": 2.5,
-        "implied_rate_after": 2.7,
+        "implied_rate_after": 2.72,
         "source": "Kalshi Dec ladder (quote-range midpoint proxy)",
         "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXCBDECISIONCANADA-26DEC",
-        "as_of": "2026-11-30T09:07:54-05:00",
+        "as_of": "2026-12-02T09:12:13-05:00",
         "observable_proxy": null
       }
     }
@@ -65,14 +65,14 @@
         "event_url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
         "probabilities": {
           "cut": 0,
-          "hold": 0.03,
-          "hike": 0.97
+          "hold": 0.01,
+          "hike": 0.99
         },
         "status": "available",
-        "as_of": "2026-11-30T14:04:57.999986Z",
-        "volume": "$73.7M",
-        "liquidity": "$4.3M",
-        "note": "Outcome-price basis; oldest venue price timestamp 2026-11-30T14:04:57.999986Z; event updatedAt 2026-11-30T14:05:09.896784Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 0.998500 before normalization. Hold 3%, Hike 97%, Cut 0%."
+        "as_of": "2026-12-02T14:02:08.408109Z",
+        "volume": "$87.3M",
+        "liquidity": "$5.2M",
+        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-02T14:02:08.408109Z; event updatedAt 2026-12-02T14:04:21.474288Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 1.000000 before normalization. Hold 1%, Hike 99%, Cut 0%."
       }
     ],
     "boc": [
@@ -82,14 +82,14 @@
         "event_url": "https://polymarket.com/event/bank-of-canada-decision-in-december-20260908230600011",
         "probabilities": {
           "cut": 0,
-          "hold": 0.16,
-          "hike": 0.84
+          "hold": 0.1,
+          "hike": 0.9
         },
         "status": "available",
-        "as_of": "2026-11-30T14:02:58.471622Z",
-        "volume": "$406.6k",
-        "liquidity": "$89.4k",
-        "note": "Outcome-price basis; oldest venue price timestamp 2026-11-30T14:02:58.471622Z; event updatedAt 2026-11-30T14:05:09.896784Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 0.985500 before normalization. Hold 16%, Hike 84%, Cut 0%."
+        "as_of": "2026-12-02T14:06:08.447225Z",
+        "volume": "$425.6k",
+        "liquidity": "$135.8k",
+        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-02T14:06:08.447225Z; event updatedAt 2026-12-02T14:06:25.375066Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 1.001500 before normalization. Hold 10%, Hike 90%, Cut 0%."
       }
     ]
   },
@@ -148,19 +148,19 @@
         },
         {
           "id": "fed-h5",
-          "title": "October payrolls rise 165,000; unemployment at 4.1%",
-          "summary": "Hiring and upward revisions give the Fed less reason to hold on labour-market grounds.",
-          "published_at": "2026-11-06",
-          "observed_at": "2026-11-06",
+          "title": "Labour demand holds: payrolls +165k, JOLTS 7.7M, ADP +76k",
+          "summary": "Steady hiring and stable openings keep a December hike on track; ADP shows no labour crack.",
+          "published_at": "2026-12-02",
+          "observed_at": "2026-12-02",
           "source": "BLS",
-          "source_url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
+          "source_url": "https://www.bls.gov/news.release/jolts.nr0.htm",
           "data": {
-            "actual": "+165,000 payrolls; 4.1% unemployment",
+            "actual": "October payrolls +165,000, unemployment 4.1%; October JOLTS openings 7.7 million (1.09 per unemployed); November ADP +76,000",
             "forecast": "unverified",
-            "previous": "Revised September +60,000; revised August +186,000",
-            "delta_label": "Prior two months revised up by 84,000 in total"
+            "previous": "Revised September payrolls +60,000; revised October ADP +67,000",
+            "delta_label": "Openings little changed; ADP up 9,000 from the revised October gain"
           },
-          "reason": "The latest available jobs report points to continuing hiring. The November report scheduled for December 4 can change the outlook. No quantified consensus surprise is assumed.",
+          "reason": "October payrolls and JOLTS plus the November ADP estimate form one labour-demand signal, counted once. ADP rose 76,000 from a downwardly revised 67,000, and openings held at 7.7 million (1.09 per unemployed). The November payroll report on December 4 can change the call. ADP release: https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
           "market_validation": "unverified",
           "direction": 1,
           "weight": 3,
@@ -173,19 +173,19 @@
         },
         {
           "id": "fed-h6",
-          "title": "Q3 GDP revised to 4.3%; real October consumption slips",
-          "summary": "Strong private demand supports tightening, but softer monthly consumption argues against assuming a larger hike.",
-          "published_at": "2026-11-25",
-          "observed_at": "2026-11-25",
-          "source": "BEA",
-          "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+          "title": "Q3 GDP revised to 4.3%; November ISM manufacturing 55.4",
+          "summary": "Resilient demand and still-elevated factory prices support another quarter-point hike.",
+          "published_at": "2026-12-01",
+          "observed_at": "2026-12-01",
+          "source": "ISM",
+          "source_url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/turk202611pmi.pdf",
           "data": {
-            "actual": "Real GDP +4.3% annualized; real final sales to private domestic purchasers +5.8%",
+            "actual": "Real GDP +4.3% annualized; real final sales to private domestic purchasers +5.8%; ISM manufacturing 55.4 (new orders 56.9, prices 70.2)",
             "forecast": "unverified",
-            "previous": "Advance Q3 GDP +3.4% annualized",
-            "delta_label": "GDP revised up 0.9 percentage point"
+            "previous": "Advance Q3 GDP +3.4% annualized; ISM October 55.5",
+            "delta_label": "GDP revised up 0.9 percentage point; ISM 0.1 point lower"
           },
-          "reason": "The private-demand measure supports the GDP signal. Real October consumption edged lower in the separately released PCE data (https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026).",
+          "reason": "The Q3 GDP revision and November ISM both point to demand running above trend; the ISM prices index at 70.2 keeps the inflation impulse alive. Manufacturing is a small output share, so the card sits below inflation and labour. BEA GDP release: https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
           "market_validation": "unverified",
           "direction": 1,
           "weight": 2,
@@ -251,6 +251,31 @@
             "total": 2
           },
           "facet": "headline-overshoot"
+        },
+        {
+          "id": "boc-h5",
+          "title": "Q3 GDP rises 0.5%; second quarter revised up to 1.0%",
+          "summary": "Growth near trend keeps a December hike on the table despite mixed underlying details.",
+          "published_at": "2026-11-30",
+          "observed_at": "2026-11-30",
+          "source": "Statistics Canada",
+          "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm",
+          "data": {
+            "actual": "Real GDP +0.5% q/q in Q3; Q2 revised to +1.0% q/q",
+            "forecast": "unverified",
+            "previous": "Q2 +0.8% q/q before revision",
+            "delta_label": "Q3 growth moderates; Q2 revised higher"
+          },
+          "reason": "Final domestic demand, led by structures and household spending, drove the quarter; lower imports also added while inventories and exports subtracted. The Q2 revision to 1.0% strengthens the case that the economy was not stalling into the December decision.",
+          "market_validation": "unverified",
+          "direction": 1,
+          "weight": 2,
+          "weight_breakdown": {
+            "deviation": 1,
+            "importance": 1,
+            "surprise": 0,
+            "total": 2
+          }
         }
       ],
       "dovish": [
@@ -311,45 +336,17 @@
   "total_score": {
     "fed": {
       "base_total": 10,
-      "effective_total": 8.0,
+      "effective_total": 9.5,
       "band": "strong hike lean"
     },
     "boc": {
-      "base_total": 2,
-      "effective_total": 0.5,
-      "band": "hold"
+      "base_total": 4,
+      "effective_total": 2.25,
+      "band": "lean hike"
     },
     "calculation": "One signed weight per policy signal; net balance is not a probability. Apply calendar-day decay: up to 7 days ×1, 8–14 ×0.75, 15–30 ×0.5, over 30 ×0.25."
   },
   "calendar": [
-    {
-      "date_toronto": "2026-11-30",
-      "datetime_toronto": "2026-11-30T08:30:00-05:00",
-      "datetime_utc": "2026-11-30T13:30:00Z",
-      "date_only": false,
-      "currency": "CAD",
-      "event": "Q3 GDP and September GDP by industry",
-      "impact": "HIGH",
-      "importance": 3,
-      "forecast": "unverified",
-      "previous": "unverified",
-      "source": "Statistics Canada",
-      "source_url": "https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf"
-    },
-    {
-      "date_toronto": "2026-12-01",
-      "datetime_toronto": "2026-12-01T10:00:00-05:00",
-      "datetime_utc": "2026-12-01T15:00:00Z",
-      "date_only": false,
-      "currency": "USD",
-      "event": "October job openings and labour turnover",
-      "impact": "MEDIUM",
-      "importance": 2,
-      "forecast": "unverified",
-      "previous": "unverified",
-      "source": "BLS",
-      "source_url": "https://www.bls.gov/schedule/2026/home.htm"
-    },
     {
       "date_toronto": "2026-12-04",
       "datetime_toronto": "2026-12-04T08:30:00-05:00",
@@ -387,7 +384,7 @@
       "event": "BoC rate decision",
       "impact": "HIGH",
       "importance": 3,
-      "forecast": "Kalshi quotes: 82.8% any hike (82.3% exactly +25bp), 16.3% hold, 1.0% any cut",
+      "forecast": "Kalshi quotes: 88.7% any hike (88.2% exactly +25bp), 10.3% hold, 1.0% any cut",
       "previous": "2.50% (+25bp on October 28)",
       "source": "Bank of Canada",
       "source_url": "https://www.bankofcanada.ca/2026/12/interest-rate-announcement-december-9-2026/"
@@ -401,7 +398,7 @@
       "event": "FOMC rate decision and SEP",
       "impact": "HIGH",
       "importance": 3,
-      "forecast": "Kalshi quotes: 95.6% any hike (93.1% exactly +25bp), 3.5% hold, 1.0% any cut",
+      "forecast": "Kalshi quotes: 97.5% any hike (93.0% exactly +25bp), 1.5% hold, 1.0% any cut",
       "previous": "3.75–4.00% (October 28 hold)",
       "source": "Federal Reserve",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
@@ -421,5 +418,5 @@
       "source_url": "https://www.bls.gov/schedule/2026/home.htm"
     }
   ],
-  "notes": "November 30 09:07 ET refresh, replacing the 00:20 ET pre-release snapshot ahead of the 09:25 review. Canadian Q3 real GDP printed +0.5% q/q at 08:30 ET (StatCan); no verifiable consensus surprise, so it is not scored as a new driver. Both November jobs reports are due December 4. Fed (FOMC): five Kalshi H>25/H25/hold/C>25/C25 quote mids 0.0250/0.9450/0.0350/0.0050/0.0050 (raw sum 1.0150); 95.6% any hike vs 93.1% exactly +25bp. Polymarket 97% any hike. BlueGamma SOFR OIS shows 100% hike with a +25bp move from 3.88%: 4.4pp above Kalshi because it quotes whole percentages and prices no hold tail. BOC: five Kalshi mids 0.0050/0.8350/0.1650/0.0050/0.0050 (raw sum 1.0150); 82.8% any hike vs 82.3% exactly +25bp. Polymarket 84%. BlueGamma CORRA OIS shows 77% hike / 23% hold with a +19bp move, 5.8pp below Kalshi: that is a distribution gap, not a level gap, since BlueGamma weights hold more heavily while its implied move sits about 2.9bp under the Kalshi ladder (+21.8bp). Both venues are disclosed and never averaged. Kalshi asks are one minus the best No bid; a missing Yes bid is used as a lower bound only. The five mutually exclusive proxy mids are normalized once. Implied rates assume 50bp moves for the tail legs and are not OIS. Polymarket uses outcome prices and venue timestamps. No unverified intraday reaction or consensus surprise enters a driver weight."
+  "notes": "December 2 09:12 ET refresh ahead of the 09:25 review. Fed (FOMC): Kalshi Dec ladder response stamped 02 Dec 2026 09:12:13 ET; five mutually exclusive mids hold 0.0150, +25bp 0.9350, +50bp 0.0450, -25bp 0.0050, -50bp 0.0050 (raw sum 1.0050), normalized to 97.5% any hike (93.0% exactly +25bp), 1.5% hold, 1.0% any cut. Polymarket prints 99% hike / 1% hold / 0% cut at 14:02:08Z. BlueGamma SOFR OIS prints 100% hike with a +25bp move from 3.88% as of 02 Dec 2026 (date only), 2.5pp above Kalshi and inside the 5pp tolerance; its path table still says Last update 01 Dec 2026. BOC: same Kalshi stamp; mids hold 0.1050, +25bp 0.8950, +50bp 0.0050, -25bp 0.0050, -50bp 0.0050 (raw sum 1.0150), normalized to 88.7% any hike (88.2% exactly +25bp), 10.3% hold, 1.0% any cut. Polymarket prints 90% hike / 10% hold / 0% cut at 14:06:08Z. BlueGamma CORRA OIS prints 94% hike / 6% hold with a +23bp move as of 02 Dec 2026 (date only), 5.3pp above Kalshi: the gap exceeds 5pp and is disclosed, not averaged, because BlueGamma prints whole percentages, carries a one-day-old path table, and prices a thinner hold tail (6% vs 10.3%). Ladder-implied moves: Fed +25.1bp, BOC +21.9bp, within 0.1bp and 1.1bp of the BlueGamma prints. Implied rates apply the 50bp tails at face value and are not OIS. Drivers: the labour cards are consolidated into one signal using October payrolls and JOLTS plus the November ADP estimate; the demand card adds the November ISM manufacturing print; a Q3 GDP card is added for the BoC. Kalshi asks are one minus the best No bid, and a missing Yes bid is used as a lower bound only. No unverified intraday reaction or consensus surprise enters a driver weight. Both November jobs reports are due December 4."
 }

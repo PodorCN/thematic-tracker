@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2026-12-02T09:36:10-05:00",
+  "snapshot_date": "2026-12-02",
+  "candidate_sha256": "1648f36fdae3080b7957a2577290965f04d981591ba91e4c491bf171971c8c83",
+  "verdict": "APPROVED",
+  "executive_summary": "Independent six-check review of the 2 Dec 2026 09:12:15 ET refresh (candidate 1648f36f): the bytes hash to candidate.sha256, canonical(data/current.json) equals the candidate byte-for-byte, structural-flags.json is [], publish.py --check reports a valid structure with no flags, the worktree is clean and origin/main carries the operator stage 05e1861. Official policy reproduces on the primaries: the Fed held 3-3/4 to 4 percent on 28 Oct with Cook and Hammack preferring +1/4 (federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm) and meets 8-9 Dec with the SEP (fomccalendars.htm); the BoC raised 25bp to 2.50 percent, projects inflation about 3.5 percent by year-end and 3 percent on average in 2027 (bankofcanada.ca/2026/10/fad-press-release-2026-10-28/), and next announces 9 Dec at 09:45 ET (bankofcanada.ca/2026/12/interest-rate-announcement-december-9-2026/). Pricing reproduces exactly at 09:26 ET, fourteen minutes after the frozen 09:12:13 stamp: Kalshi Fed five-leg mids are still 0.0050/0.9350/0.0150/0.0050/0.0450 (raw sum 1.0050), i.e. 97.51 percent any hike (93.03 exact +25bp), 1.49 hold, 1.00 cut against the frozen 97.51/1.49/1.00; Kalshi BoC mids are still 0.0050/0.8950/0.1050/0.0050/0.0050 (sum 1.0150), i.e. 88.67/10.34/0.99 against 88.67/10.34/0.99. Polymarket prints 98.4/1.45/0.15 Fed and 90.4/9.5/0.1 BoC against the frozen 99/1/0 and 90/10/0 (whole-percent rounding, under 2pp). BlueGamma SOFR prints 100 percent hike with a +25bp move from 3.88 percent as of 02 Dec 2026 and CORRA prints 94/6 with +23bp as of 02 Dec 2026, exactly as the notes state; both path tables still say Last update 01 Dec 2026, also as stated. Ladder moves recompute cleanly: Fed +25.12bp (3.875 -> 4.126, reported 4.13) and BoC +21.92bp (2.50 -> 2.719, reported 2.72), so the 30 Nov overstated-move minor is fixed. The data cards verify on the primaries: BEA October PCE +0.3 percent m/m with core +0.3/3.3 and headline +0.3/3.8 percent y/y; BEA Q3 second estimate +4.3 percent (advance +3.4) with private-domestic final sales +5.8 percent; BLS October payrolls +165k, unemployment 4.1 percent and September revised to +60k; JOLTS October 7.7 million; ADP November +76k versus October revised to +67k; ISM November 55.4 with new orders 56.9 and prices 70.2; StatCan October CPI 3.1 percent y/y and ex-energy 2.0; LFS -4,700 with 6.7 percent unemployment and wages +2.2; StatCan Q3 GDP +0.5 percent q/q with Q2 revised from 0.8 to 1.0. The calendar rows check out: BLS schedules the November Employment Situation for 4 Dec 08:30 ET and November CPI for 10 Dec 08:30 ET, and StatCan's own October LFS page states the next release is 4 Dec 2026. Scoring recomputes: 4 Fed cards (4-6 target) and 5 BoC cards (4-8 target), every weight_breakdown sums to its weight, decay gives Fed 9.5 and BoC 2.25 exactly, bands match base totals 10 and 4, mean absolute weights are 2.5 and 2.0, and no card reaches weight 5 so no numeric market validation is owed. The Fed effective total rose from 8.0 on 30 Nov to 9.5 because fed-h5 and fed-h6 were refreshed with 1-2 Dec releases (JOLTS, ADP, ISM), not because weights were inflated. All three 30 Nov minors are cleared: the BoC block reproduces to the digit, the BlueGamma CORRA sentence now matches the live page, and the ladder move is computed net of the cut legs. Freshness is 24 minutes at review time. Findings are minor sourcing and vintage notes only; no critical or major issue, so the six checks pass and the candidate is approved for publication.",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "pass",
+    "drivers": "pass",
+    "market_validation": "pass",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "minor",
+      "field": "drivers.fed.hawkish[2].source_url",
+      "issue": "fed-h5 consolidates three releases but cites only the JOLTS page, which contains neither the +165,000 October payrolls nor the +76,000 ADP figure that lead the title. The ADP release is linked in reason; the October Employment Situation has no link anywhere in the card, so the payrolls number is true but not sourced at a clickable URL.",
+      "evidence": "candidate drivers.fed.hawkish[2] title 'Labour demand holds: payrolls +165k, JOLTS 7.7M, ADP +76k', source_url https://www.bls.gov/news.release/jolts.nr0.htm (fetched 2026-12-02T14:29Z states 7.7 million openings but no payrolls number); data.actual '+165,000 ... November ADP +76,000'; reason links only https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November. BLS empsit archive https://www.bls.gov/news.release/archives/empsit_11062026.htm (via r.jina.ai) confirms +165,000 and 4.1 percent.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.fed.hawkish[2].observed_at",
+      "issue": "The October payrolls evidence carried in fed-h5 was dated 2026-11-06 in the 30 Nov snapshot and is now dated 2026-12-02, so a 26-day-old figure rides full weight 3 while only the JOLTS (1 Dec) and ADP (2 Dec) inputs are fresh. The refresh is real, but AGENT.md section 3.4 asks for the actual observation date of carried evidence; next cycle should make the vintage split explicit (in title or reason) so the 8.0 -> 9.5 effective-score move is auditable.",
+      "evidence": "05e1861^ Rates_decisions/data/current.json fed-h5 observed_at 2026-11-06, title 'October payrolls rise 165,000; unemployment at 4.1%', weight 3 -> decay 0.75, effective 8.0; candidate fed-h5 observed_at 2026-12-02 -> decay 1.0, effective 9.5. JOLTS release date 2026-12-01 (USDL-26-1744), ADP release date 2026-12-02. Both Fed totals carry the same 'strong hike lean' band, so the call is unchanged.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.fed.hawkish[3].source",
+      "issue": "fed-h6 is labelled source 'ISM' with the ISM PDF link while its data, title and main claim lead with BEA GDP figures (+4.3 percent, +5.8 percent private-domestic sales); the BEA release is only a plain-text URL inside reason. The numbers are correct, but the source label and link cover only half the card.",
+      "evidence": "candidate drivers.fed.hawkish[3] source 'ISM', source_url https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/turk202611pmi.pdf (fetched 2026-12-02T14:28Z: PMI 55.4, new orders 56.9, prices 70.2, no GDP figures); data.actual 'Real GDP +4.3% annualized; real final sales to private domestic purchasers +5.8%'; reason text links https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026, which confirms 4.3 and 5.8.",
+      "disposition": "next_cycle"
+    }
+  ],
+  "flags_dispositioned": []
+}
