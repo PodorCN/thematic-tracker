@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2026-12-04T09:33:10-05:00",
+  "snapshot_date": "2026-12-04",
+  "candidate_sha256": "1dc877e76e7aa742c68ce2d5380985281ec9ebd6158e6e1e9274dbb6681638ce",
+  "verdict": "REVISE",
+  "executive_summary": "Independent six-check review of the 4 Dec 2026 09:09:24 ET refresh (candidate 1dc877e7): the bytes hash to candidate.sha256, canonical(data/current.json) equals the candidate byte-for-byte, structural-flags.json is [], publish.py --check reports a valid structure with no flags, the worktree is clean and origin/main carries operator stage 6af67c4. Official policy reproduces on the primaries: the Fed held 3-3/4 to 4 percent on 28 Oct with Cook and Hammack preferring +1/4 (federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm), next meets 8-9 Dec with the SEP and released the October minutes on 18 Nov (fomccalendars.htm); the BoC raised 25bp to 2.50 percent on 28 Oct, projects CPI near 3.5 percent by year-end and 3 percent on average in 2027 (bankofcanada.ca/2026/10/fad-press-release-2026-10-28/), and next announces 9 Dec at 09:45 ET. Pricing reproduces exactly at 09:31 ET, 22 minutes after the frozen 09:09:23 stamp: Kalshi Fed mids are still 0.0250/0.9650/0.0150/0.0050/0.0050 (raw sum 1.0150) = 96.55/2.46/0.99, and BoC mids still 0.0750/0.9300/0.0050/0.0050/0.0050 (sum 1.0200) = 91.67/7.35/0.98. Polymarket drifted under 1pp after its frozen prints (Fed 98.00/2.00/0.00 -> 98.25/1.55/0.20 at 14:25Z; BoC 93.0/7.0/0.0 -> 93.6/6.5/0.1 at 14:25Z), whose timestamps are later than the snapshot; BlueGamma prints SOFR 96/4/0 with +24bp and CORRA 80/20/0 with +20bp as of 04 Dec 2026, both as the notes disclose. The data cards verify on the primaries except one material error: the November LFS card calls total employment +47,000 (+0.3%) when StatCan reports employment up +24,000 (+0.1%), with +47,000 the full-time component and part-time -23,000. The BLS November release (-6,000 payrolls, 4.0 percent unemployment, +0.2/+3.0 percent earnings, 78,000 of downward revisions), BEA October PCE (+0.3 core m/m, +3.3 y/y; +0.3/3.8 headline), ISM 55.4 (new orders 56.9, prices 70.2), BEA Q3 +4.3 percent and StatCan Q3 GDP +0.5 percent (Q2 revised to 1.0) all match. Driver counts are Fed 4 (4-6 target) and BoC 5 (4-8), every weight_breakdown sums to its weight, decay gives Fed 2.25 and BoC 5.25 against base totals 4 and 8, bands lean hike and strong hike lean, mean absolute weights 2.5 and 2.0, and no weight reaches 5. The calendar rows verify (BoC 9 Dec 09:45 ET, FOMC 9 Dec 14:00 ET with SEP, BLS CPI 10 Dec 08:30 ET). Freshness is 24 minutes at review time. Because the BoC employment headline is wrong in title, data and notes, the drivers check fails and the candidate must be re-frozen with +24,000 total employment stated; the other five checks pass, and the two post-snapshot venue drifts plus one summary number-repeat are next-cycle minors.",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "pass",
+    "drivers": "fail",
+    "market_validation": "pass",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "major",
+      "field": "drivers.boc.hawkish[3].data.actual",
+      "issue": "The November LFS card reports employment +47,000 (+0.3%), but +47,000 is full-time employment; total employment rose only +24,000 (+0.1%). The title ('November employment +47,000; jobless rate falls to 6.4%'), data.actual and notes repeat the wrong total, overstating the headline by 23,000 and contradicting the card's own part-time -23,000 detail. The direction and weight can stay (firmer labour market), but the number must be rebuilt from the release.",
+      "evidence": "StatCan Daily, Labour Force Survey, November 2026, https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm (fetched 2026-12-04T14:20Z): 'Employment edged up in November (+24,000; +0.1%)... In November, full-time employment rose by 47,000 (+0.3%) while part-time employment edged down (-23,000; -0.6%).' Candidate drivers.boc.hawkish[3].title 'November employment +47,000; jobless rate falls to 6.4%'; data.actual 'Employment +47,000 (+0.3%); unemployment 6.4%; part-time -23,000'; notes 'the +47,000 November LFS'.",
+      "disposition": "must_fix"
+    },
+    {
+      "severity": "minor",
+      "field": "betting.fed[0].probabilities",
+      "issue": "Polymarket's Fed book moved after the frozen 14:05:48Z print: hike 98.00 -> 98.25, hold 2.00 -> 1.55, cut 0.00 -> 0.20 at 14:25Z. Every bucket moved under 1pp on a venue timestamp later than the snapshot, so this is post-snapshot repricing, not a reading error; next cycle should re-pull at the latest as_of and record the capture time.",
+      "evidence": "Candidate betting.fed[0] as_of 2026-12-04T14:05:48.613077Z, probabilities 0.98/0.02/0.00. https://gamma-api.polymarket.com/events?slug=fed-decision-in-december-20260729232808632 fetched 2026-12-04T14:25Z: cut25 0.0015 + cut50 0.0005 = 0.20 cut, hold 0.0155, hike25 0.962 + hike50 0.0205 = 98.25 hike; market updatedAt 2026-12-04T14:25:48Z.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "betting.boc[0].probabilities",
+      "issue": "Polymarket's BoC book moved after the frozen 14:03:48Z print: hike 93.0 -> 93.6, hold 7.0 -> 6.5, cut 0.0 -> 0.1 at 14:25Z. Under 1pp per bucket on a later venue timestamp, so post-snapshot repricing; next cycle re-pull at the latest as_of.",
+      "evidence": "Candidate betting.boc[0] as_of 2026-12-04T14:03:48.569771Z, probabilities 0.93/0.07/0.00. https://gamma-api.polymarket.com/events?slug=bank-of-canada-decision-in-december-20260908230600011 fetched 2026-12-04T14:25Z: hike25 0.935 + hike50 0.001 = 93.6 hike, hold 0.065, cuts 0.0005+0.0005 = 0.10; market updatedAt 2026-12-04T14:25:48Z.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.fed.dovish[0].summary",
+      "issue": "The summary repeats '78,000', a number already in data.delta_label ('Prior two months revised down 78,000'). AGENT.md section 4 requires the summary to be the policy implication only, with no title/data numbers; the underlying figure is correct and matches BLS, so this is a copy-only next-cycle fix.",
+      "evidence": "Candidate summary 'Stalled hiring plus 78,000 of downward revisions weaken the case for a December hike.'; data.delta_label 'Prior two months revised down 78,000'. BLS November release: September and October combined revised 78,000 lower (September +60,000 to +3,000; October +165,000 to +144,000).",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.fed.hawkish[2].source_url",
+      "issue": "The 2 Dec source-label minor remains partly open: the card is labelled source 'ISM' and links the ISM PDF, while data.actual also carries Q3 real GDP +4.3 percent (BEA) and the BEA release appears only as a plain-text URL inside reason. The title now leads with ISM, so the label is defensible; next cycle link BEA beside the GDP clause or split the figure out.",
+      "evidence": "Candidate fed-h6 source 'ISM', source_url https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/turk202611pmi.pdf (fetched 2026-12-04T14:18Z: PMI 55.4, new orders 56.9, prices 70.2; no GDP); data.actual 'ISM manufacturing 55.4 (new orders 56.9, prices 70.2); Q3 real GDP +4.3% annualized'; reason links https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026 (4.3 percent; private domestic final sales 5.8 percent).",
+      "disposition": "next_cycle"
+    }
+  ],
+  "flags_dispositioned": []
+}
