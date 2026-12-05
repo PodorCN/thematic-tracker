@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T15:13:11-05:00",
+  "as_of": "2026-12-05T16:31:12-05:00",
   "snapshot_date": "2026-12-05",
   "version": 1,
   "timezone": "America/Toronto",
@@ -26,7 +26,7 @@
         "implied_rate_after": 4.12,
         "source": "Kalshi Dec FOMC ladder (KXFEDDECISION-26DEC)",
         "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXFEDDECISION-26DEC",
-        "as_of": "2026-12-05T15:13:11-05:00",
+        "as_of": "2026-12-05T16:31:12-05:00",
         "observable_proxy": null,
         "note": "Normalized Kalshi mids (raw sum 1.015): H25 0.965 (95.1%), H26 0.015 (1.5%), H0 0.025 (2.5%), C25 0.005 (0.5%), C26 0.005 (0.5%). Volume 45.2M contracts. BlueGamma SOFR OIS cross-check (As of 04 Dec 2026, path Last update 03 Dec): 100% Hike / 0% Hold / 0% Cut, +27bp from 3.88% (+3.45pp vs Kalshi, within 5pp tolerance)."
       }
@@ -53,7 +53,7 @@
         "implied_rate_after": 2.73,
         "source": "Kalshi Dec BoC ladder (KXCBDECISIONCANADA-26DEC)",
         "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXCBDECISIONCANADA-26DEC",
-        "as_of": "2026-12-05T15:13:11-05:00",
+        "as_of": "2026-12-05T16:31:12-05:00",
         "observable_proxy": null,
         "note": "Normalized Kalshi mids (raw sum 1.005): H25 0.925 (92.0%), H26 0.005 (0.5%), H0 0.065 (6.5%), C25 0.005 (0.5%), C26 0.005 (0.5%). Volume 420.0k contracts. BlueGamma CORRA OIS cross-check (As of 04 Dec 2026, path Last update 03 Dec): jumped post-LFS from 80% to 92% Hike / 8% Hold / 0% Cut, +23bp from 2.50% (-0.54pp vs Kalshi, now within 5pp tolerance)."
       }
@@ -71,10 +71,10 @@
           "hike": 0.98
         },
         "status": "available",
-        "as_of": "2026-12-05T20:10:18.504868Z",
-        "volume": "$108.1M",
-        "liquidity": "$3.9M",
-        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-05T20:10:18.504868Z; event updatedAt 2026-12-05T20:10:30.086875Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 1.001000 before normalization. Hold 2%, Hike 98%, Cut 0%."
+        "as_of": "2026-12-05T21:26:18.945808Z",
+        "volume": "$108.3M",
+        "liquidity": "$4.5M",
+        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-05T21:26:18.945808Z; event updatedAt 2026-12-05T21:26:33.070787Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 0.998000 before normalization. Hold 2%, Hike 98%, Cut 0%."
       }
     ],
     "boc": [
@@ -88,10 +88,10 @@
           "hike": 0.94
         },
         "status": "available",
-        "as_of": "2026-12-05T20:08:18.949925Z",
-        "volume": "$530.7k",
-        "liquidity": "$165.9k",
-        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-05T20:08:18.949925Z; event updatedAt 2026-12-05T20:08:32.063216Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 1.002000 before normalization. Hold 6%, Hike 94%, Cut 0%."
+        "as_of": "2026-12-05T21:28:18.056531Z",
+        "volume": "$533.2k",
+        "liquidity": "$144.7k",
+        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-05T21:28:18.056531Z; event updatedAt 2026-12-05T21:28:29.385707Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 1.000000 before normalization. Hold 6%, Hike 94%, Cut 0%."
       }
     ]
   },
@@ -470,5 +470,5 @@
       "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm"
     }
   ],
-  "notes": "December 5, 2026 rebuild under the updated consensus-blended methodology ahead of the December 9 BoC and FOMC meetings. Fed: Kalshi KXFEDDECISION-26DEC normalized mids give 96.55% hike (95.1% +25bp, 1.5% +50bp), 2.46% hold, 0.99% cut (+24.1bp implied move -> 4.12%); Polymarket prints 98% hike / 2% hold / 0% cut ($108.1M volume, 2026-12-05T20:10:18Z); BlueGamma SOFR OIS implies 100% hike (+27bp from 3.88%) as of 04 Dec 2026; Nov 30-Dec 2 Reuters poll shows 93/93 economists calling +25bp to 4.00-4.25%. Macro drivers sum to base +5 and age-decayed +2.50 (hold) as the -6,000 Nov payroll print offsets Oct core PCE (+3.3% vs +3.2% est) and Nov ISM Services (55.8 vs 54.5 est), while Consensus (+9.75) lifts Composite Decision Score to +6.12 (lean hike). BoC: Kalshi KXCBDECISIONCANADA-26DEC normalized mids give 92.54% hike (92.0% +25bp, 0.5% +50bp), 6.47% hold, 0.99% cut (+22.9bp -> 2.73%); Polymarket prints 94% hike / 6% hold / 0% cut ($530.7k volume, 2026-12-05T20:08:18Z); BlueGamma CORRA OIS jumped after Dec 4 LFS from 80% to 92% hike (+23bp from 2.50%, now within 0.54pp of Kalshi); Dec 4 Reuters poll shows 24/30 (80%) economists calling +25bp to 2.75%, backed by all 6 Big-6 Canadian banks (https://valery.ca/research/big-six-bank-of-canada-rate-forecasts-december-2026/). Resolves Dec 4 review items: fixes boc-h6 to state +24,000 total employment (+47,000 full-time, -23,000 part-time), restores Gov. Macklem's Nov 24 speech (boc-h1) with verified +27.5pp Kalshi reaction, separates ISM actuals from BEA GDP in fed-h6, removes numbers from all summaries, and populates verified macro consensus forecasts/surprise points."
+  "notes": "December 5, 2026 rebuild under the updated consensus-blended methodology ahead of the December 9 BoC and FOMC meetings. Fed: Kalshi KXFEDDECISION-26DEC normalized mids give 96.55% hike (95.1% +25bp, 1.5% +50bp), 2.46% hold, 0.99% cut (+24.1bp implied move -> 4.12%); Polymarket prints 98% hike / 2% hold / 0% cut ($108.3M volume, 2026-12-05T21:26:18.945808Z); BlueGamma SOFR OIS implies 100% hike (+27bp from 3.88%) as of 04 Dec 2026; Nov 30-Dec 2 Reuters poll shows 93/93 economists calling +25bp to 4.00-4.25%. Macro drivers sum to base +5 and age-decayed +2.50 (hold) as the -6,000 Nov payroll print offsets Oct core PCE (+3.3% vs +3.2% est) and Nov ISM Services (55.8 vs 54.5 est), while Consensus (+9.75) lifts Composite Decision Score to +6.12 (lean hike). BoC: Kalshi KXCBDECISIONCANADA-26DEC normalized mids give 92.54% hike (92.0% +25bp, 0.5% +50bp), 6.47% hold, 0.99% cut (+22.9bp -> 2.73%); Polymarket prints 94% hike / 6% hold / 0% cut ($533.2k volume, 2026-12-05T21:28:18.056531Z); BlueGamma CORRA OIS jumped after Dec 4 LFS from 80% to 92% hike (+23bp from 2.50%, now within 0.54pp of Kalshi); Dec 4 Reuters poll shows 24/30 (80%) economists calling +25bp to 2.75%, backed by all 6 Big-6 Canadian banks (https://valery.ca/research/big-six-bank-of-canada-rate-forecasts-december-2026/), yielding Consensus +8.59 and Composite Decision Score +8.29 (strong hike lean). Resolves Dec 4 review items: fixes boc-h6 to state +24,000 total employment (+47,000 full-time, -23,000 part-time), restores Gov. Macklem's Nov 24 speech (boc-h1) with verified +27.5pp Kalshi reaction, separates ISM actuals from BEA GDP in fed-h6, removes numbers from all summaries, and populates verified macro consensus forecasts/surprise points."
 }

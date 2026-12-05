@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "override_type": "user_confirmed_skip",
+  "snapshot_date": "2026-12-05",
+  "candidate_sha256": "d8fc693003cf73f9a2c1a727da33922aadc2e169327fbf62345783d7aa36a911",
+  "confirmed_by": "user",
+  "confirmation_note": "User explicitly confirmed skipping PM review on 2026-12-05",
+  "structural_flags_count": 0,
+  "structural_flags": [],
+  "overridden_at": "2026-12-05T16:31:14-05:00"
+}
