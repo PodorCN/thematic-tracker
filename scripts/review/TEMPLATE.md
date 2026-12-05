@@ -55,6 +55,9 @@
 
 # 5. publish (fails closed on: structure errors, sha mismatch, self-review,
 #    uncovered flags, critical/major findings with APPROVED, frontend dirtied)
+#    OR — ONLY when the user explicitly confirms skipping review:
+#    python3 scripts/publish.py --skip-review --user-confirmed "<user confirmation note>"
+#    (records <review-dir>/user-override.json bound to candidate.sha256; never fakes pm-review.json)
 ```
 
 ## Rules
@@ -64,3 +67,4 @@
 - `REVISE` requires at least one `critical`/`major` finding or one failed check.
 - Findings about UI taste are OUT OF SCOPE — file a separate frontend PR.
 - Any edit to the input after freeze voids the review: re-freeze (`--force`) + re-review.
+- Skipping review via `--skip-review --user-confirmed` is permitted ONLY upon explicit confirmation from the user.

@@ -28,6 +28,12 @@
 - The reviewer never edits the candidate. To change anything, the operator
   ships a new candidate (content changes → sha changes → your review is void).
 - An approval binds **exactly one sha** and never covers later candidates.
+- **Explicit user-confirmed skip exception**: only when the **user** explicitly
+  confirms skipping PM review in that request may the publisher run with
+  `--skip-review --user-confirmed "<note>"`, which records an auditable,
+  SHA-bound `user-override.json` (while still enforcing freeze, SHA match,
+  structural validation, and frontend/data separation). An operator must
+  never invoke this override autonomously and must never forge `pm-review.json`.
 
 ## 3. Evidence standard (every finding must be grep-able)
 

@@ -3,12 +3,15 @@
 
     python3 scripts/publish.py --check   # structural check only (errors fail, flags warn)
     python3 scripts/publish.py           # full gate, then publish snapshot
+    python3 scripts/publish.py --skip-review --user-confirmed "..."  # ONLY with explicit user confirmation
 
 Flow (SHA-bound, no self-review):
   1. edit data/current.json (snapshot_date = today Toronto)
   2. python3 scripts/freeze.py         # -> review/<today>/{candidate.json, candidate.sha256, structural-flags.json}
   3. reviewer writes review/<today>/pm-review.json (see scripts/review/REVIEWER_AGENT.md)
-  4. python3 scripts/publish.py       # validates structure + review + sha binding, then archives
+     (or, ONLY with explicit user confirmation, pass --skip-review --user-confirmed "<note>"
+      to record review/<today>/user-override.json instead of pm-review.json)
+  4. python3 scripts/publish.py       # validates structure + review (or explicit user override) + sha binding, then archives
 
 Shared reviewer mechanics (freeze bytes, SHA binding, verdict coherence) live
 in scripts/review/ and are identical for all trackers. Only validate() below
@@ -27,7 +30,9 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
-from review.core import canonical, sha_hex, toronto_today  # noqa: E402
+from review.core import (  # noqa: E402
+    MIN_USER_CONFIRMATION_LEN, canonical, sha_hex, toronto_today, write_user_override,
+)
 from review.flags_rates_decisions import structural_flags  # noqa: E402
 from review.validate_pm_review import validate as validate_review  # noqa: E402
 
@@ -402,7 +407,19 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true",
                         help="structural check only (errors fail, flags warn)")
+    parser.add_argument("--skip-review", action="store_true",
+                        help="skip independent PM review gate ONLY with explicit user confirmation")
+    parser.add_argument("--user-confirmed", default=None, metavar="NOTE",
+                        help="non-empty confirmation note recording the user's explicit instruction (>= 8 chars)")
     args = parser.parse_args(argv)
+
+    note = str(args.user_confirmed or "").strip()
+    if args.skip_review and not note:
+        print('✗ --skip-review requires --user-confirmed "<note>" recording the user\'s explicit confirmation.')
+        return 1
+    if args.user_confirmed is not None and not args.skip_review:
+        print("✗ --user-confirmed may only be passed together with --skip-review.")
+        return 1
 
     current_path = DATA_DIR / "current.json"
     try:
@@ -448,11 +465,12 @@ def main(argv: list[str] | None = None) -> int:
     sha_path = review_dir / "candidate.sha256"
     pm_path = review_dir / "pm-review.json"
     flags_path = review_dir / "structural-flags.json"
-    missing = [p for p in (cand_path, sha_path, pm_path, flags_path) if not p.exists()]
+    required = (cand_path, sha_path, flags_path) if args.skip_review else (cand_path, sha_path, pm_path, flags_path)
+    missing = [p for p in required if not p.exists()]
     if missing:
         print("✗ reviewer gate: frozen review bundle incomplete.")
         for path in missing:
-            print(f"  - missing {path.relative(ROOT)}")
+            print(f"  - missing {path.relative_to(ROOT)}")
         if (ROOT / "review" / f"{today}.md").exists():
             print(f"  NOTE: legacy review/{today}.md exists but is NO LONGER accepted "
                   "(no SHA binding, self-review). Run: python3 scripts/freeze.py")
@@ -471,22 +489,23 @@ def main(argv: list[str] | None = None) -> int:
         print("  Any edit after freeze voids the review — re-run freeze with --force and re-review.")
         return 1
 
-    problems = validate_review(cand_path, pm_path, flags_path, RATES_CHECKS, True)
-    if problems:
-        print("✗ reviewer gate: pm-review validation failed:")
-        for problem in problems:
-            print(f"  - {problem}")
-        return 1
-    print("✓ pm-review valid (APPROVED, sha "
-          f"{json.loads(pm_path.read_text(encoding='utf-8')).get('candidate_sha256', '')[:12]}…)")
-    disp = json.loads(pm_path.read_text(encoding="utf-8")).get("flags_dispositioned") or []
-    uncovered = [fl for fl in flags
-                 if not any(d.get("code") == fl["code"] and d.get("field") == fl["field"] for d in disp)]
-    if uncovered:
-        print("✗ reviewer gate: current data has flags the review does not disposition:")
-        for flag in uncovered:
-            print(f"  - [{flag['code']}] {flag['field']}")
-        return 1
+    if not args.skip_review:
+        problems = validate_review(cand_path, pm_path, flags_path, RATES_CHECKS, True)
+        if problems:
+            print("✗ reviewer gate: pm-review validation failed:")
+            for problem in problems:
+                print(f"  - {problem}")
+            return 1
+        print("✓ pm-review valid (APPROVED, sha "
+              f"{json.loads(pm_path.read_text(encoding='utf-8')).get('candidate_sha256', '')[:12]}…)")
+        disp = json.loads(pm_path.read_text(encoding="utf-8")).get("flags_dispositioned") or []
+        uncovered = [fl for fl in flags
+                     if not any(d.get("code") == fl["code"] and d.get("field") == fl["field"] for d in disp)]
+        if uncovered:
+            print("✗ reviewer gate: current data has flags the review does not disposition:")
+            for flag in uncovered:
+                print(f"  - [{flag['code']}] {flag['field']}")
+            return 1
 
     dirty = _frontend_dirty()
     if dirty is None:
@@ -497,6 +516,14 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  - {path}")
         print("  Ship frontend in an independent PR; data publish must be data-only.")
         return 1
+
+    if args.skip_review:
+        try:
+            override_path = write_user_override(review_dir, today, filed_sha, note, flags)
+        except ValueError as exc:
+            print(f"✗ user confirmation invalid: {exc}")
+            return 1
+        print(f"⚠ reviewer gate skipped by explicit user confirmation -> {override_path.relative_to(ROOT)}")
 
     archive_path = DATA_DIR / "archive" / f"{today}.json"
     archive_path.parent.mkdir(parents=True, exist_ok=True)
@@ -512,7 +539,8 @@ def main(argv: list[str] | None = None) -> int:
         if not (DATA_DIR / "archive" / f"{day}.json").exists():
             print(f"  ! dates.json lists {day} but archive/{day}.json is missing")
     dates_path.write_text(json.dumps(dates, indent=2) + "\n", encoding="utf-8")
-    print(f"✓ published snapshot {today} (bytes == reviewed candidate {filed_sha[:12]}…)")
+    status = "user-confirmed override" if args.skip_review else "reviewed candidate"
+    print(f"✓ published snapshot {today} (bytes == {status} {filed_sha[:12]}…)")
     return 0
 
 

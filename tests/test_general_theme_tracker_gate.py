@@ -131,6 +131,7 @@ def test_data_release_allows_week_bundle_and_review_bundle():
         "general-theme-tracker/review/2026-10-05/candidate.sha256",
         "general-theme-tracker/review/2026-10-05/structural-flags.json",
         "general-theme-tracker/review/2026-10-05/pm-review.json",
+        "general-theme-tracker/review/2026-10-05/user-override.json",
         "general-theme-tracker/review/2026-10-05/review.md",
     ]
     assert validate_paths(allowed, "general-theme-tracker") == []

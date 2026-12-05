@@ -54,7 +54,7 @@ Rates_decisions/
 | **Speech Eligibility** | Include speeches **ONLY** from key principals: Fed Chair, Vice Chair, NY Fed President (or an official FOMC dissenter), and BoC Governor / Senior Deputy Governor. | **NEVER** include routine speeches by regional Fed presidents, junior Governors, or Deputy Governors unless casting a formal dissent — ignore minor/repetitive speakers. |
 | **Driver Consolidation & Cap** | Follow the selection and count guidance in §3.4, merge overlapping signals, and keep the raw and effective net scores in `[-10, +10]`. | **NEVER** create separate cards for repeated speeches by the same official (or keep an older decayed stance card after they update guidance) or duplicate macro themes causing `sum(direction * weight)` or `effective_total` to exceed `±10` (`score_overflow_overlap` flag). |
 | **Consensus & Surprise** | Populate `consensus.{fed,boc}` with verified economist/bank polls + calendar forecasts, and populate `data.forecast` + `surprise` on scheduled macro drivers. | **NEVER** default macro `data.forecast` to `"unverified"` / `surprise: 0` when verified consensus exists (`economic-calendar`, Reuters, Bloomberg, Dow Jones, FxStreet), and never invent poll numbers. |
-| **Role Separation** | Hand off frozen `review/<today>/` bundle to a separate reviewer identity/model. | **NEVER** write `pm-review.json` yourself, NEVER set `reviewer == operator`, and NEVER use `"self"`, `"me"`, `"ai"`, `"agent"`, `"operator"`, or `"reviewer"` as identity strings. |
+| **Role Separation & User Override** | Hand off frozen `review/<today>/` bundle to a separate reviewer identity/model; skip review **ONLY** when the user explicitly confirms skipping (`python3 scripts/publish.py --skip-review --user-confirmed "<note>"`, writing `user-override.json`). | **NEVER** write `pm-review.json` yourself, NEVER skip review without explicit user confirmation, NEVER set `reviewer == operator`, and NEVER use `"self"`, `"me"`, `"ai"`, `"agent"`, `"operator"`, or `"reviewer"` as identity strings. |
 | **Post-Freeze Immutability** | If any edit to `current.json` is needed after freezing, run `npm run freeze --force` and obtain a fresh review for the new SHA. | **NEVER** modify `data/current.json` after `pm-review.json` is written without re-freezing; `publish` checks canonical SHA equality across `current.json`, `candidate.json`, and `pm-review.json`. |
 | **Language** | Write all fields in `data/current.json` in clean, idiomatic **English**. | **NEVER** write Chinese characters or HTML/Markdown formatting inside JSON strings. |
 | **Data Honesty** | Use `"unverified"` / `"unavailable"` (with `probabilities: null` + `observable_proxy`) if live data is missing. | **NEVER** fabricate probabilities, consensus forecasts, release times, or market repricing numbers. |
@@ -237,17 +237,21 @@ npm run check
 npm run freeze
 
 # 6. Stop here as Operator -> Hand off to Independent Reviewer
+#    (OR skip step 6-7 ONLY when the user explicitly confirms skipping review;
+#     then skip directly to step 8 with --skip-review --user-confirmed "<note>".)
 #    Reviewer reads review/<today>/candidate.json + structural-flags.json
 #    and writes review/<today>/pm-review.json per review/REVIEWER_AGENT.md:
 #    6 checks: official_policy, pricing, drivers, market_validation, freshness, decision_usefulness
 #    Under pricing/drivers, verify consensus.{fed,boc}, macro forecast/surprise coverage, next-meeting relevance, distinct signals, and any Fed cards beyond six (§3.4).
 #    Every structural flag must be dispositioned. Verdict must be APPROVED.
 
-# 7. Validate review bundle
+# 7. Validate review bundle (skip ONLY if user confirmed skip)
 npm run review:check
 
 # 8. Publish snapshot (writes data/archive/<today>.json, data/latest.json, data/dates.json)
 npm run publish
+#    OR — ONLY upon explicit user confirmation to skip PM review:
+python3 scripts/publish.py --skip-review --user-confirmed "<user confirmation note>"
 
 # 9. Verify data-only scope before git commit (run from repo root)
 cd ..

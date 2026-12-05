@@ -131,6 +131,7 @@ def test_rates_data_release_allows_snapshot_and_review_bundle():
         "Rates_decisions/review/2026-10-04/candidate.sha256",
         "Rates_decisions/review/2026-10-04/structural-flags.json",
         "Rates_decisions/review/2026-10-04/pm-review.json",
+        "Rates_decisions/review/2026-10-04/user-override.json",
         "Rates_decisions/review/2026-10-04/review.md",
     ]
     assert validate_paths(allowed, "Rates_decisions") == []

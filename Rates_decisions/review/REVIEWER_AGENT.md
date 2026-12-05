@@ -8,7 +8,7 @@
 ## Rates checks (passed to the validator as `--checks`)
 
 `official_policy` `pricing` `drivers` `market_validation` `freshness`
-`decision_usefulness` — all must be `pass` for `APPROVED`.
+`decision_usefulness` — all must be `pass` for `APPROVED` (unless PM review is skipped upon explicit user confirmation recorded in `user-override.json` per `scripts/review/REVIEWER_AGENT.md` §2).
 
 ## Rates scoring & conciseness rubric (binding)
 

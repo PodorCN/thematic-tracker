@@ -23,7 +23,7 @@ from pathlib import Path
 
 _DATE = r"\d{4}-\d{2}-\d{2}"
 _WEEK = r"\d{4}-W\d{2}"
-_REVIEW_BUNDLE = r"(?:candidate\.json|candidate\.sha256|structural-flags\.json|pm-review\.json|review\.md)"
+_REVIEW_BUNDLE = r"(?:candidate\.json|candidate\.sha256|structural-flags\.json|pm-review\.json|user-override\.json|review\.md)"
 _POLICIES = {
     "economic-calendar": (
         re.compile(rf"economic-calendar/raw/{_DATE}/economic_calendar\.json\Z"),

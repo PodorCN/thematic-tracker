@@ -20,6 +20,8 @@ npm run review:check
 
 # 5. publish (fails closed; publishes exactly the reviewed bytes)
 npm run publish
+#    OR — ONLY when the user explicitly confirms skipping review:
+python3 scripts/publish.py --skip-review --user-confirmed "<user confirmation note>"
 
 # 6. browser验收
 npm run dev  # http://127.0.0.1:7100
@@ -27,4 +29,6 @@ npm run dev  # http://127.0.0.1:7100
 
 Rules: `APPROVED` needs zero critical/major + all six checks pass + flags
 covered + sha match. Any post-freeze edit voids review: `npm run freeze --force` + re-review.
+Skipping PM review requires explicit confirmation from the user and records
+`review/<today>/user-override.json` (never forge `pm-review.json`).
 Legacy `review/<YYYY-MM-DD>.md` free-text approvals are retired (kept for history only).

@@ -61,7 +61,8 @@ scripts/review/ ← 【共享审阅层】全仓统一 reviewer 机制：冻结�
 3. 机器数据校验：`npm --prefix Rates_decisions run check`
 4. 冻结 + 独立审阅签字：`npm --prefix Rates_decisions run freeze` 冻结候选并生成 SHA；
    reviewer 按 [`scripts/review/REVIEWER_AGENT.md`](./scripts/review/REVIEWER_AGENT.md) 写
-   `review/<today>/pm-review.json`（SHA 绑定，`APPROVED` 方可发布）
+   `review/<today>/pm-review.json`（SHA 绑定，`APPROVED` 方可发布）；
+   仅当**用户本人明确确认跳过审阅**时，方可使用 `--skip-review --user-confirmed "<note>"` 写入 `review/<today>/user-override.json` 并放行（禁止 Agent 擅自跳过或伪造 `pm-review.json`）
 5. 归档发布：`npm --prefix Rates_decisions run publish`
 
 ### 1.2 Economic Calendar 日历维护
@@ -81,7 +82,8 @@ scripts/review/ ← 【共享审阅层】全仓统一 reviewer 机制：冻结�
 2. 机器数据校验：`npm --prefix general-theme-tracker run validate`（YAML schema_v1，含 English-only）+ `python3 general-theme-tracker/scripts/publish.py --check`
 3. 冻结 + 独立审阅签字：`npm --prefix general-theme-tracker run freeze` 整周打包冻结并生成 SHA；
    reviewer 按 [`scripts/review/REVIEWER_AGENT.md`](./scripts/review/REVIEWER_AGENT.md) + 产品附录写
-   `review/<today>/pm-review.json`（SHA 绑定，六个 checks 全 pass + `APPROVED` 方可发布）
+   `review/<today>/pm-review.json`（SHA 绑定，六个 checks 全 pass + `APPROVED` 方可发布）；
+   仅当**用户本人明确确认跳过审阅**时，方可使用 `--skip-review --user-confirmed "<note>"` 记录 `review/<today>/user-override.json`
 4. 归档发布：`npm --prefix general-theme-tracker run publish`（重建周包比对字节后归档 `data/archive/<today>.json` + `data/latest.json`，静态 `index.html` 读 latest.json 渲染）
 5. 主页入口：`home/index.html` 第三个卡片链到 `../general-theme-tracker/`（landing 页不进冻结，改动走独立前端 PR）
 
@@ -110,7 +112,7 @@ scripts/review/ ← 【共享审阅层】全仓统一 reviewer 机制：冻结�
   python scripts/econ/verify_data_only_changes.py --product economic-calendar --staged
   ```
   门禁退出码非 0 时绝对禁止提交或推送。
-- **发布需经严格审阅**：带有审阅机制的看板（如 `Rates_decisions`、`general-theme-tracker`），必须在通过机器检验且具有 APPROVED 审阅凭证后方可执行 publish 归档。
+- **发布需经审阅或用户明确授权跳过**：带有审阅机制的看板（如 `Rates_decisions`、`general-theme-tracker`），默认必须在通过机器检验且具有 `APPROVED` 审阅凭证后方可执行 publish 归档；仅在**用户明确确认跳过审核**时，才可通过 `--skip-review --user-confirmed "<note>"` 写入 `user-override.json` 并发布，严禁伪造独立 `pm-review.json` 或未经授权自行放行。
 
 ## 4. 共享审阅层（所有 tracker 共用同一个 reviewer 机制）
 
@@ -120,8 +122,8 @@ verdict/严重度自洽、结构旗标全覆盖——这些与产品无关，任
 
 | 产品 | 采用方式 | 说明 |
 |---|---|---|
-| `Rates_decisions` | 阻塞式（blocking） | 无 APPROVED 的 `pm-review.json` 就拒发；checks 六项见其 `review/REVIEWER_AGENT.md` |
-| `general-theme-tracker` | 阻塞式（blocking） | 整周 YAML 打包冻结，无 APPROVED 就拒发；checks 六项见其 `review/REVIEWER_AGENT.md` |
+| `Rates_decisions` | 阻塞式（blocking） | 默认无 `APPROVED` 的 `pm-review.json` 就拒发；仅当用户明确确认跳过审核时，经 `--skip-review --user-confirmed` 写 `user-override.json` 后放行；checks 六项见其 `review/REVIEWER_AGENT.md` |
+| `general-theme-tracker` | 阻塞式（blocking） | 整周 YAML 打包冻结，默认无 `APPROVED` 就拒发（同样仅限用户明确确认时可 `--skip-review --user-confirmed`）；checks 六项见其 `review/REVIEWER_AGENT.md` |
 | `economic-calendar` | 机器 only（advisory） | GitHub Actions 全自动流水线不断；共享层仅作审计参考，不加人工闸门 |
 | 未来新 tracker | 二选一并写进其 `AGENT.md` | blocking：声明 checks 清单 + 冻结包路径；advisory：只跑结构旗标 |
 

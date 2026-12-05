@@ -16,8 +16,8 @@ GitHub Pages compatible: push the folder and it works as-is.
 2. **Edit** `data/current.json` only (set `snapshot_date` = today Toronto). Never edit `index.html`, `app.js`, or `styles.css` in data updates.
 3. **Validate:** `npm run check` (structure errors block; structural flags warn and must be dispositioned by reviewer).
 4. **Freeze:** `npm run freeze` → `review/<today>/{candidate.json, candidate.sha256, structural-flags.json}`. Candidate is immutable after this.
-5. **Review (independent, different person/model from operator):** write `review/<today>/pm-review.json` per `review/REVIEWER_AGENT.md` (SHA-bound, 6 checks, findings with evidence, every structural flag dispositioned). See `review/TEMPLATE.md`.
-6. **Publish:** `npm run publish` — publishes the reviewed bytes verbatim to `data/archive/<today Toronto>.json` + `data/latest.json`, updates `dates.json`. Fails closed on: structure errors, SHA mismatch (any post-freeze edit voids review), self-review, uncovered flags, critical/major with APPROVED, or dirty frontend/scripts. Older archives are immutable.
+5. **Review (independent, different person/model from operator):** write `review/<today>/pm-review.json` per `review/REVIEWER_AGENT.md` (SHA-bound, 6 checks, findings with evidence, every structural flag dispositioned). See `review/TEMPLATE.md`. *(Exception: if and only if the **user** explicitly confirms skipping review, `python3 scripts/publish.py --skip-review --user-confirmed "<note>"` records an auditable `review/<today>/user-override.json` bound to `candidate.sha256` without forging `pm-review.json`.)*
+6. **Publish:** `npm run publish` — publishes the reviewed bytes verbatim to `data/archive/<today Toronto>.json` + `data/latest.json`, updates `dates.json`. Fails closed on: structure errors, SHA mismatch (any post-freeze edit voids review), self-review, uncovered flags, critical/major with APPROVED, missing user confirmation when `--skip-review` is used, or dirty frontend/scripts. Older archives are immutable.
 
 ## Reading & Layout Rules
 

@@ -43,6 +43,7 @@ general-theme-tracker/
       candidate.sha256        SHA-256 of the candidate bytes
       structural-flags.json   machine flags (reviewer must disposition every one)
       pm-review.json          independent review verdict (SHA-bound, all six checks pass for APPROVED)
+      user-override.json      audit record written ONLY by `publish.py --skip-review --user-confirmed "..."` upon explicit user confirmation
       review.md               human-readable version (optional, must match the json verdict)
   scripts/
     build_candidate.mjs     weekly YAML bundle -> candidate JSON (single entry point)
@@ -67,18 +68,22 @@ npm run freeze
 # -> review/<today>/candidate.json + candidate.sha256 + structural-flags.json
 
 # 4. Independent PM review (reviewer must be a different person/model from operator; self-review banned)
+#    (OR skip step 4 ONLY when the user explicitly confirms skipping review;
+#     never fake pm-review.json — use --skip-review --user-confirmed in step 5.)
 #    The reviewer writes review/<today>/pm-review.json against structural-flags.json:
 #    candidate_sha256 binding, six checks, findings (critical/major block), full flags_dispositioned coverage
 npm run review:check
 
 # 5. Publish & archive (publish re-verifies: rebuilt bundle bytes == frozen bytes + review verdict + full flag coverage + clean frontend)
 npm run publish
+#    OR — ONLY when the user explicitly confirms skipping PM review:
+python3 scripts/publish.py --skip-review --user-confirmed "<user confirmation note>"
 # Mechanics:
-#   - canonical(rebuilt week bundle) sha == candidate.json sha == pm-review.json candidate_sha256
-#   - verdict must be APPROVED with zero critical/major findings and all six checks passing
-#   - every structural flag of the current bundle must appear in flags_dispositioned
+#   - canonical(rebuilt week bundle) sha == candidate.json sha == pm-review.json candidate_sha256 (or user-override.json)
+#   - verdict must be APPROVED with zero critical/major findings and all six checks passing (unless skipped with explicit user confirmation)
+#   - every structural flag of the current bundle must appear in flags_dispositioned (when PM reviewed)
 #   - dirty frontend/src, backend, scripts, or index.html in the worktree refuses publish (frontend ships in a separate PR)
-#   - published bytes == reviewed candidate bytes -> data/archive/<today>.json + data/latest.json
+#   - published bytes == candidate bytes -> data/archive/<today>.json + data/latest.json
 ```
 
 ## 4. Core Rules & Red Lines (Theme-specific, enforced by machine + reviewer)
@@ -107,6 +112,6 @@ npm run publish
 - **Frozen means frozen**: `review/<date>/candidate.json` bytes are immutable after freezing;
   touching `data/` afterwards means re-freeze (old review auto-voided).
 - **Role separation**: operator and reviewer must be different names (`self/me` banned); reviewer never edits the candidate;
-  an approval binds exactly one sha.
-- **No APPROVED, no publish**: publish requires the complete four-file frozen bundle + matching sha on all three sides +
-  zero critical/major + all six checks passing + full structural-flag coverage.
+  an approval binds exactly one sha. Skipping PM review is allowed **only** upon explicit confirmation from the user via `python3 scripts/publish.py --skip-review --user-confirmed "<note>"`, which records `review/<today>/user-override.json` (never forge `pm-review.json`).
+- **No APPROVED, no publish (default)**: publish requires the complete four-file frozen bundle + matching sha on all three sides +
+  zero critical/major + all six checks passing + full structural-flag coverage, unless skipped via `--skip-review --user-confirmed` after explicit user confirmation.
