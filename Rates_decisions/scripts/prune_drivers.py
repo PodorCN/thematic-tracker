@@ -17,7 +17,10 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from publish import _age_days, _band_of, _decay, driver_day, is_stale_driver
+from publish import (
+    _age_days, _band_of, _decay, compute_composite_total,
+    compute_consensus_scores, driver_day, is_stale_driver,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -25,6 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def prune(doc: dict) -> list[str]:
     removed: list[str] = []
     as_of = dt.datetime.fromisoformat(str(doc["as_of"]))
+    has_consensus = doc.get("consensus") is not None
     for bank in ("fed", "boc"):
         last_meeting_date = doc["meetings"][bank]["last_meeting"].get("date")
         drivers = doc["drivers"][bank]
@@ -39,12 +43,22 @@ def prune(doc: dict) -> list[str]:
             drivers[side] = kept
         everything = drivers["hawkish"] + drivers["dovish"]
         base = max(-10, min(10, sum(d["direction"] * d["weight"] for d in everything)))
-        eff = sum(d["direction"] * d["weight"] * _decay(_age_days(d.get("observed_at"), as_of))
-                  for d in everything)
+        eff = round(sum(d["direction"] * d["weight"] * _decay(_age_days(d.get("observed_at"), as_of))
+                        for d in everything), 2)
         score = doc["total_score"][bank]
         score["base_total"] = base
-        score["effective_total"] = round(eff, 2)
-        score["band"] = _band_of(base)
+        score["effective_total"] = eff
+        if has_consensus or "composite_total" in score or "consensus_score" in score:
+            c_scores = compute_consensus_scores(doc, bank)
+            score["driver_band"] = _band_of(eff)
+            score["market_consensus_score"] = c_scores["market_consensus_score"]
+            score["economist_consensus_score"] = c_scores["economist_consensus_score"]
+            score["consensus_score"] = c_scores["consensus_score"]
+            comp = compute_composite_total(eff, c_scores["consensus_score"])
+            score["composite_total"] = comp
+            score["band"] = _band_of(comp)
+        else:
+            score["band"] = _band_of(base)
     return removed
 
 

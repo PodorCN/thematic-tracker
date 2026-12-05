@@ -120,6 +120,27 @@ def structural_flags(doc: dict) -> list[dict]:
                 push("stale_pricing", f"meetings.{bank}.pricing.as_of",
                      f"{bank} pricing as_of {placed} is {days}d older than snapshot "
                      "as_of — re-pull or mark unavailable")
+        c_entry = (doc.get("consensus") or {}).get(bank)
+        if isinstance(c_entry, dict):
+            c_call = c_entry.get("economist_call")
+            c_url = str(c_entry.get("source_url") or "")
+            if c_call != "unavailable" and not c_url.startswith("https://"):
+                push("bad_source_url", f"consensus.{bank}.source_url",
+                     f'consensus.{bank} source_url must be https:// (got "{c_url}")')
+            c_as_of = c_entry.get("as_of")
+            if c_as_of and as_of is not None:
+                try:
+                    c_other = dt.datetime.fromisoformat(str(c_as_of))
+                except ValueError:
+                    c_other = None
+                if c_other is not None:
+                    a = as_of.replace(tzinfo=None).date()
+                    b = c_other.replace(tzinfo=None).date()
+                    c_days = (a - b).days
+                    if c_days > 7:
+                        push("stale_consensus", f"consensus.{bank}.as_of",
+                             f"{bank} economist consensus as_of {c_as_of} is {c_days}d older than snapshot "
+                             "as_of — re-pull poll or mark unavailable")
     cal_urls: dict[str, list[str]] = {}
     for event in doc.get("calendar", []):
         url = str(event.get("source_url") or "")

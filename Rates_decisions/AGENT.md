@@ -11,7 +11,7 @@
 The dashboard answers one question fast: **What will the NEXT Fed (FOMC) and Bank of Canada (BOC) meetings do — hike, hold, or cut — and why?**
 
 The frontend enforces a strict **3-layer progressive reading budget**:
-1. **30-Second Brief (Section I, always visible)**: Next/last meeting context, Market implied vs Polymarket probability bars, implied rate path, and age-decayed Driver Net Score gauge (+ divergence flag).
+1. **30-Second Brief (Section I, always visible)**: Next/last meeting context, Market implied vs Polymarket probability bars, implied rate path, Economist consensus line, and 50/50 Composite **Decision Score** (`Drivers` + `Consensus` gauge and breakdown + data divergence flag).
 2. **2–3 Minute Key Drivers (Section II, always visible)**: Crisp `title` + `weight` + 1-sentence `summary` + minimal `source · published_at` line.
 3. **< 10 Minute Deep Dive (collapsed inside `[Audit ▸]` / `[Method ▸]` drawers)**: `data` tuple (`actual/forecast/previous/delta_label`), multi-sentence `reason`, `market_validation`, age-decay math, `weight_breakdown`, and any long venue pricing notes.
 
@@ -53,6 +53,7 @@ Rates_decisions/
 | **Driver Window** | Run `npm run prune` whenever `meetings.<bank>.last_meeting.date` advances to drop old drivers with `weight <= 5`. | **NEVER** keep drivers with `published_at < last_meeting.date` and `weight <= 5` (`npm run check` blocks them; only `weight >= 6` carries across a meeting). |
 | **Speech Eligibility** | Include speeches **ONLY** from key principals: Fed Chair, Vice Chair, NY Fed President (or an official FOMC dissenter), and BoC Governor / Senior Deputy Governor. | **NEVER** include routine speeches by regional Fed presidents, junior Governors, or Deputy Governors unless casting a formal dissent — ignore minor/repetitive speakers. |
 | **Driver Consolidation & Cap** | Follow the selection and count guidance in §3.4, merge overlapping signals, and keep the raw and effective net scores in `[-10, +10]`. | **NEVER** create separate cards for repeated speeches by the same official (or keep an older decayed stance card after they update guidance) or duplicate macro themes causing `sum(direction * weight)` or `effective_total` to exceed `±10` (`score_overflow_overlap` flag). |
+| **Consensus & Surprise** | Populate `consensus.{fed,boc}` with verified economist/bank polls + calendar forecasts, and populate `data.forecast` + `surprise` on scheduled macro drivers. | **NEVER** default macro `data.forecast` to `"unverified"` / `surprise: 0` when verified consensus exists (`economic-calendar`, Reuters, Bloomberg, Dow Jones, FxStreet), and never invent poll numbers. |
 | **Role Separation** | Hand off frozen `review/<today>/` bundle to a separate reviewer identity/model. | **NEVER** write `pm-review.json` yourself, NEVER set `reviewer == operator`, and NEVER use `"self"`, `"me"`, `"ai"`, `"agent"`, `"operator"`, or `"reviewer"` as identity strings. |
 | **Post-Freeze Immutability** | If any edit to `current.json` is needed after freezing, run `npm run freeze --force` and obtain a fresh review for the new SHA. | **NEVER** modify `data/current.json` after `pm-review.json` is written without re-freezing; `publish` checks canonical SHA equality across `current.json`, `candidate.json`, and `pm-review.json`. |
 | **Language** | Write all fields in `data/current.json` in clean, idiomatic **English**. | **NEVER** write Chinese characters or HTML/Markdown formatting inside JSON strings. |
@@ -94,15 +95,27 @@ Do not rename keys, drop required fields, or emit `NaN` / `Infinity`.
 - `volume`, `liquidity`, `as_of`, `note`.
 - `npm run fetch:odds` (`node scripts/fetch_betting.mjs --candidate`) reads `event_slug` + `next_meeting` directly from `data/current.json`, validates all 5 rate legs and timestamps (`<= 90` min old), and writes `data/betting-candidate.json` atomically without touching `current.json`.
 
+### 3.3b `consensus.{fed|boc}`
+Decision-level economist/street consensus for the upcoming meeting (combined with market venues to form `consensus_score` in §3.5):
+- `economist_call`: `"hike"` | `"hold"` | `"cut"` | `"split"` | `"unavailable"`.
+- `expected_rate`: numeric percentage (e.g. `4.125` or `2.75`, or `null` if `"unavailable"`).
+- `expected_rate_label`: concise label (e.g. `"4.00-4.25% (+25bp)"`, `"2.75% (+25bp)"`).
+- `poll_probabilities`: `{ "hike": float, "hold": float, "cut": float }` (sum `0.99..1.01`) when a full 3-bucket economist survey split is verified (e.g. 93/93 unanimous poll = `1.0 / 0.0 / 0.0`); otherwise `null` (do NOT guess missing buckets).
+- `call_share`: optional float in `(0, 1]` when only the modal share is verified (e.g. `24/30` economists expecting a hike = `0.80` with `poll_probabilities: null`); otherwise `null`.
+- `poll_summary`: concise 1-line summary (e.g. `"93/93 economists expect +25bp hike (Reuters poll)"` or `"24/30 economists & 6/6 Big-6 banks expect +25bp"`).
+- `source` & `source_url`: named poll/calendar outlet (`https://` required whenever `economist_call != "unavailable"`).
+- `as_of`: `"YYYY-MM-DD"` or ISO8601 timestamp. **Warning**: if `> 7` calendar days older than `as_of`, triggers `stale_consensus` structural flag.
+
 ### 3.4 `drivers.{fed|boc}.{hawkish|dovish}[]`
 
-**Selection and deduplication**
+**Selection, consensus surprise, and deduplication**
 
 - Aim for **4–6 Fed drivers**, counted across both directions. Use fewer when evidence is sparse. Give a seventh or eighth Fed card a specific justification for review that explains the distinct decision it informs. Apply the same selection test to the BoC's **4–8** target.
 - Give a signal its own card when it materially changes the next meeting's hike, hold, or cut outlook, the likely move size, the threshold for action, or which upcoming release could change the call. State the incremental implication in `summary` and support it in `reason`. Fed coverage will often include inflation, labour, demand, and the Committee's policy stance.
 - **Key Principals Only (Speeches)**: Only speeches by top leadership qualify — **Fed**: Chair, Vice Chair, NY Fed President (FOMC Vice Chair), or an FOMC voting dissenter; **BOC**: Governor or Senior Deputy Governor. All other regional presidents, junior governors, and routine conference panels are excluded.
-- Give Warsh or another eligible policymaker a separate card when their remarks add a meeting-specific preference, move size, decision threshold, or material shift in how the committee weighs risks. Explain what changed from the prior stance and update any prior card for that principal. Market repricing can corroborate the change. Use the normal evidence and weight rules below when repricing is flat or unverified.
+- Give Warsh, Macklem, or another eligible policymaker a separate card when their remarks add a meeting-specific preference, move size, decision threshold, or material shift in how the committee weighs risks. Explain what changed from the prior stance and update any prior card for that principal. **Do NOT merge a later material speech back onto an earlier meeting statement's older `observed_at` date**, as that artificially over-decays recent guidance. Market repricing can corroborate the change. Use the normal evidence and weight rules below when repricing is flat or unverified.
 - Use one card and one weight per policy signal. Combine CPI and PCE when they tell the same inflation story. Merge a policy statement and its minutes once both are available. Use the existing Audit fields for corroborating remarks, dated sources, and caveats. A refusal to prejudge a meeting provides context about uncertainty. Assign directional weight only when the remarks support a directional policy implication. When an observation has two independently material policy effects, follow the `facet` rule below.
+- **Macro Consensus Forecasts & `surprise` points**: For scheduled economic releases (CPI, PCE, payrolls/LFS, GDP, ISM), look up the verified pre-release consensus in `economic-calendar/data/` (FxStreet) or named Reuters/Bloomberg/Dow Jones polls and populate `data.forecast` + `data.delta_label`. Award `weight_breakdown.surprise` (`1` for a meaningful beat/miss, `2` for a major shock like payrolls `-6k` vs `+90k` exp) when the surprise moves policy odds or alters the reaction function. Reserve `"n/a"` for speeches/minutes/un-surveyed revisions, and `"unverified"` only when no verified consensus exists.
 - Before each freeze, review carried-over and new cards together. Merge overlapping evidence across both sides, remove superseded cards, and recompute the scores from the surviving set. Preserve the actual observation date for evidence you carry forward.
 - Keep **raw unclamped `sum(direction * weight)`** AND **`effective_total`** strictly within **`[-10, +10]`** (if it exceeds `±10`, you have overlapping drivers — merge them; triggers `score_overflow_overlap` flag).
 - **Window rule enforced by `publish.py`**: every driver MUST have `published_at >= meetings.<bank>.last_meeting.date`, UNLESS `weight >= 6` (`CARRY_OVER_MIN_WEIGHT = 6`). Lighter pre-meeting drivers fail `npm run check` (`npm run prune` strips them automatically).
@@ -133,21 +146,39 @@ Each item MUST contain:
   - `deviation + importance + surprise` MUST equal `weight`, and `total` MUST equal `weight`.
 
 ### 3.5 `total_score.{fed|boc}` (Exact Python Formulas)
-`publish.py` recomputes these values and fails if mismatched:
+`publish.py` recomputes all values below and fails if mismatched (`<= 0.06` float tolerance):
 ```python
+# 1. Fundamental / policy Drivers score
 base_total = max(-10, min(10, sum(d["direction"] * d["weight"] for d in drivers)))
 
 # Age decay uses Toronto calendar-day difference: (toronto_day(as_of) - toronto_day(observed_at)).days
 decay = 1.0 if days <= 7 else 0.75 if days <= 14 else 0.5 if days <= 30 else 0.25
 effective_total = round(sum(d["direction"] * d["weight"] * decay for d in drivers), 2)
-# NOTE: effective_total is NOT clamped to [-10, 10] in publish.py, and tolerance is <= 0.06.
+driver_band = band_of(effective_total)
+
+# 2. Decision Consensus score (market venues + economist survey)
+def score_from_probs(p):
+    return round(max(-10.0, min(10.0, 10.0 * (p["hike"] - p["cut"]) * (1.0 - 0.25 * p["hold"]))), 2)
+
+# market_consensus_score: score_from_probs() on the simple average of available
+#   meetings.<bank>.pricing.probabilities and betting.<bank>[].probabilities
+# economist_consensus_score:
+#   - score_from_probs(poll_probabilities) if 3-way poll distribution exists
+#   - round(sign * 10.0 * call_share * (1.0 - 0.25 * (1.0 - call_share)), 2) if call_share exists
+#   - round(sign * 7.5, 2) for modal hike/cut forecast without dispersion share; 0.0 for hold; None if unavailable
+# consensus_score: 0.65 * market_consensus_score + 0.35 * economist_consensus_score (or whichever side is available)
+
+# 3. 50/50 Composite Decision Score
+composite_total = round(0.50 * max(-10.0, min(10.0, effective_total)) + 0.50 * consensus_score, 2)
+band = band_of(composite_total)
 ```
-- `band` (validated in `publish.py` against **`base_total`**; UI displays `effective_total` band alongside `base_total` if they differ, and flags `⚠ opposes N% <leader>` when a `>=60%` market leader contradicts `effective_total`'s sign, or `mild vs N% <leader>` when `>=70%` and `0 < |eff| <= 2`):
+- `band` thresholds (`band_of(score)`):
   - `>= 7` → `"strong hike lean"`
   - `> 3` → `"lean hike"`
   - `-3 .. +3` → `"hold"`
-  - `< -3` (down to `-7` in `publish.py`) → `"lean cut"`
-  - `< -7` → `"strong cut lean"`
+  - `> -7` → `"lean cut"`
+  - `<= -7` → `"strong cut lean"`
+- UI displays `composite_total` (`Decision Score`) on the main `-10..+10` gauge alongside the `Drivers` / `Consensus` breakdown, and flags `⚠ data opposes N% <leader>` / `data mild vs N% <leader>` whenever `effective_total` diverges from `>=60%` / `>=70%` market pricing.
 
 ### 3.6 `calendar[]`
 - `date_toronto`: `"YYYY-MM-DD"` (required).
@@ -194,8 +225,9 @@ npm run fetch:odds
 # 3. Edit ONLY data/current.json
 #    - Set snapshot_date = today Toronto (YYYY-MM-DD) & as_of
 #    - Update meetings.{fed,boc}.pricing (keep source <= 60 chars) & betting
-#    - Apply the selection and deduplication rules in §3.4 to all drivers, then edit for §4
-#    - Recompute total_score.{fed,boc} using exact §3.5 Python rules
+#    - Update consensus.{fed,boc} (economist poll / calendar forecast + URL + as_of)
+#    - Apply §3.4 selection, macro consensus forecast/surprise lookup, and deduplication, then edit for §4
+#    - Recompute total_score.{fed,boc} (Drivers + Consensus + 50/50 composite_total) using exact §3.5 Python rules
 #    - Update upcoming calendar[]
 
 # 4. Structural & math validation (blocks on errors, warns on structural flags)
@@ -208,7 +240,7 @@ npm run freeze
 #    Reviewer reads review/<today>/candidate.json + structural-flags.json
 #    and writes review/<today>/pm-review.json per review/REVIEWER_AGENT.md:
 #    6 checks: official_policy, pricing, drivers, market_validation, freshness, decision_usefulness
-#    Under drivers, verify next-meeting relevance, distinct signals, and any Fed cards beyond six (§3.4).
+#    Under pricing/drivers, verify consensus.{fed,boc}, macro forecast/surprise coverage, next-meeting relevance, distinct signals, and any Fed cards beyond six (§3.4).
 #    Every structural flag must be dispositioned. Verdict must be APPROVED.
 
 # 7. Validate review bundle
@@ -227,4 +259,4 @@ python3 scripts/econ/verify_data_only_changes.py --product Rates_decisions --sta
 - **`npm run check` fails on math/schema**: Fix the reported field/math mismatch in `data/current.json` and re-run `npm run check`.
 - **`npm run review:check` or `pm-review.json` returns `REVISE`**: Fix `data/current.json`, run `npm run check`, then run `npm run freeze --force` (voids old review and generates new SHA-256) and request a new review on the new SHA.
 - **`npm run publish` says dirty frontend/scripts**: Run `git status`. Restore any accidental edits outside `Rates_decisions/data/` and `Rates_decisions/review/<today>/`.
-- **`stale_pricing` / `high_weight_no_validation` / `primary_source_mismatch` flags**: Fix the underlying URL, date, or weight in `current.json` before freezing so `structural-flags.json` stays clean.
+- **`stale_pricing` / `stale_consensus` / `high_weight_no_validation` / `primary_source_mismatch` flags**: Fix the underlying URL, date, or weight in `current.json` before freezing so `structural-flags.json` stays clean.

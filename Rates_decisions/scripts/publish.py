@@ -48,6 +48,13 @@ _DATE_ONLY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # anything lighter that predates meetings.<bank>.last_meeting.date is pruned.
 CARRY_OVER_MIN_WEIGHT = 6
 
+VALID_ECONOMIST_CALLS = ("hike", "hold", "cut", "split", "unavailable")
+PROB_HOLD_DAMPING = 0.25
+MARKET_CONSENSUS_WEIGHT = 0.65
+ECONOMIST_CONSENSUS_WEIGHT = 0.35
+DRIVERS_COMPOSITE_WEIGHT = 0.50
+CONSENSUS_COMPOSITE_WEIGHT = 0.50
+
 
 def _toronto_day(value: object) -> str | None:
     if isinstance(value, str) and _DATE_ONLY.match(value.strip()):
@@ -73,16 +80,97 @@ def _decay(days: int) -> float:
     return 1 if days <= 7 else 0.75 if days <= 14 else 0.5 if days <= 30 else 0.25
 
 
-def _band_of(total: int) -> str:
+def _band_of(total: float | int) -> str:
     if total >= 7:
         return "strong hike lean"
     if total > 3:
         return "lean hike"
     if total >= -3:
         return "hold"
-    if total >= -7:
+    if total > -7:
         return "lean cut"
     return "strong cut lean"
+
+
+def _valid_probs(probs: object) -> bool:
+    if not isinstance(probs, dict):
+        return False
+    if set(probs.keys()) != {"hike", "hold", "cut"}:
+        return False
+    vals = [probs["hike"], probs["hold"], probs["cut"]]
+    if any(not isinstance(v, (int, float)) or isinstance(v, bool) or not math.isfinite(v) or v < 0 or v > 1
+           for v in vals):
+        return False
+    total = sum(vals)
+    return 0.99 <= total <= 1.01
+
+
+def score_from_probs(probs: dict[str, float]) -> float:
+    """Map a {hike, hold, cut} distribution to [-10, +10]."""
+    raw = 10.0 * (probs["hike"] - probs["cut"]) * (1.0 - PROB_HOLD_DAMPING * probs["hold"])
+    return round(max(-10.0, min(10.0, raw)), 2)
+
+
+def compute_market_consensus_score(doc: dict, bank: str) -> float | None:
+    """Average available market-implied & prediction-market distributions -> [-10, +10]."""
+    venues: list[dict[str, float]] = []
+    pricing = (doc.get("meetings") or {}).get(bank, {}).get("pricing") or {}
+    if pricing.get("probability_status") != "unavailable" and _valid_probs(pricing.get("probabilities")):
+        venues.append(pricing["probabilities"])
+    for entry in (doc.get("betting") or {}).get(bank) or []:
+        if entry.get("status") in ("available", "live") and _valid_probs(entry.get("probabilities")):
+            venues.append(entry["probabilities"])
+    if not venues:
+        return None
+    n = len(venues)
+    avg = {
+        k: sum(float(v[k]) for v in venues) / n
+        for k in ("hike", "hold", "cut")
+    }
+    return score_from_probs(avg)
+
+
+def compute_economist_consensus_score(entry: object) -> float | None:
+    """Map an economist poll / calendar consensus entry -> [-10, +10]."""
+    if not isinstance(entry, dict):
+        return None
+    poll_probs = entry.get("poll_probabilities")
+    if _valid_probs(poll_probs):
+        return score_from_probs(poll_probs)
+    call = entry.get("economist_call")
+    if call in ("hike", "cut"):
+        sign = 1.0 if call == "hike" else -1.0
+        share = entry.get("call_share")
+        if (isinstance(share, (int, float)) and not isinstance(share, bool)
+                and math.isfinite(share) and 0 < share <= 1):
+            implied_hold = 1.0 - float(share)
+            return round(sign * 10.0 * float(share) * (1.0 - PROB_HOLD_DAMPING * implied_hold), 2)
+        # Modal forecast (e.g. calendar consensus rate without dispersion count)
+        return round(sign * 7.5, 2)
+    if call == "hold":
+        return 0.0
+    return None
+
+
+def compute_consensus_scores(doc: dict, bank: str) -> dict[str, float | None]:
+    mkt = compute_market_consensus_score(doc, bank)
+    econ = compute_economist_consensus_score(((doc.get("consensus") or {}).get(bank)))
+    if mkt is not None and econ is not None:
+        cons = round(MARKET_CONSENSUS_WEIGHT * mkt + ECONOMIST_CONSENSUS_WEIGHT * econ, 2)
+    else:
+        cons = mkt if mkt is not None else econ
+    return {
+        "market_consensus_score": mkt,
+        "economist_consensus_score": econ,
+        "consensus_score": cons,
+    }
+
+
+def compute_composite_total(eff_signed: float, consensus_score: float | None) -> float:
+    clamped_eff = max(-10.0, min(10.0, eff_signed))
+    if consensus_score is not None:
+        return round(DRIVERS_COMPOSITE_WEIGHT * clamped_eff + CONSENSUS_COMPOSITE_WEIGHT * consensus_score, 2)
+    return round(clamped_eff, 2)
 
 
 def driver_day(driver: dict) -> str | None:
@@ -112,6 +200,10 @@ def validate(doc: dict) -> list[str]:
         fail("as_of must be ISO8601 with offset")
         as_of = None
 
+    has_consensus_block = "consensus" in doc and doc.get("consensus") is not None
+    if "consensus" in doc and not isinstance(doc.get("consensus"), dict):
+        fail("consensus must be an object when present")
+
     for bank in ("fed", "boc"):
         pricing = (doc.get("meetings", {}).get(bank, {}).get("pricing"))
         if not pricing:
@@ -139,6 +231,26 @@ def validate(doc: dict) -> list[str]:
                 if subtotal < 0.99 or subtotal > 1.01:
                     fail(f"betting.{bank}.{entry.get('platform')}: "
                          f"probabilities sum {subtotal:.3f}")
+
+        if has_consensus_block:
+            c_entry = (doc.get("consensus") or {}).get(bank)
+            if not isinstance(c_entry, dict):
+                fail(f"consensus.{bank} missing")
+            else:
+                ecall = c_entry.get("economist_call")
+                if ecall not in VALID_ECONOMIST_CALLS:
+                    fail(f"consensus.{bank}.economist_call must be one of {VALID_ECONOMIST_CALLS}")
+                if ecall != "unavailable" and not _HTTPS.match(str(c_entry.get("source_url") or "")):
+                    fail(f"consensus.{bank}.source_url must be https://")
+                pp = c_entry.get("poll_probabilities")
+                if pp is not None and not _valid_probs(pp):
+                    fail(f"consensus.{bank}.poll_probabilities must have hike/hold/cut summing to 0.99-1.01")
+                share = c_entry.get("call_share")
+                if share is not None and (
+                    not isinstance(share, (int, float)) or isinstance(share, bool)
+                    or not math.isfinite(share) or share <= 0 or share > 1
+                ):
+                    fail(f"consensus.{bank}.call_share must be in (0, 1]")
 
         drivers = doc.get("drivers", {}).get(bank)
         if not drivers:
@@ -197,22 +309,53 @@ def validate(doc: dict) -> list[str]:
                 eff_signed += direction * weight * _decay(_age_days(driver.get("observed_at"), as_of))
         if ordered and w_sum / len(ordered) > 5:
             fail(f"{bank}: mean |weight| {w_sum / len(ordered):.1f} > 5 → score inflation")
-        declared = (doc.get("total_score", {}).get(bank, {}).get("base_total"))
+        score_obj = doc.get("total_score", {}).get(bank, {})
+        declared = score_obj.get("base_total")
         recomputed = max(-10, min(10, signed))
         if declared != recomputed:
             fail(f"{bank}: total_score.base_total={declared} but drivers sum to {recomputed}")
-        declared_eff = (doc.get("total_score", {}).get(bank, {}).get("effective_total"))
+        declared_eff = score_obj.get("effective_total")
+        eff_rounded = round(eff_signed, 2)
         if (not isinstance(declared_eff, (int, float))
-                or abs(declared_eff - round(eff_signed, 2)) > 0.06):
+                or abs(declared_eff - eff_rounded) > 0.06):
             fail(f"{bank}: total_score.effective_total={declared_eff} but age-decayed "
-                 f"recompute is {round(eff_signed, 2):.2f} "
+                 f"recompute is {eff_rounded:.2f} "
                  "(decay ≤7d×1 / 8–14d×0.75 / 15–30d×0.5 / >30d×0.25 vs as_of)")
-        declared_band = str((doc.get("total_score", {}).get(bank, {}).get("band") or ""))
-        expected_first = _band_of(recomputed).split(" ")[0].lower()
-        hold_ok = recomputed >= -3 and recomputed <= 3 and declared_band.lower() == "hold"
-        if expected_first not in declared_band.lower() and not hold_ok:
-            fail(f'{bank}: band "{declared_band}" does not match base_total {recomputed} '
-                 f'(expected ~"{_band_of(recomputed)}")')
+
+        uses_composite = has_consensus_block or "composite_total" in score_obj or "consensus_score" in score_obj
+        if uses_composite:
+            c_scores = compute_consensus_scores(doc, bank)
+            for key in ("market_consensus_score", "economist_consensus_score", "consensus_score"):
+                expected_c = c_scores[key]
+                declared_c = score_obj.get(key)
+                if expected_c is None:
+                    if declared_c is not None:
+                        fail(f"{bank}: total_score.{key}={declared_c} but expected null")
+                elif not isinstance(declared_c, (int, float)) or isinstance(declared_c, bool) or abs(declared_c - expected_c) > 0.06:
+                    fail(f"{bank}: total_score.{key}={declared_c} but recompute is {expected_c:.2f}")
+            expected_comp = compute_composite_total(eff_rounded, c_scores["consensus_score"])
+            declared_comp = score_obj.get("composite_total")
+            if (not isinstance(declared_comp, (int, float)) or isinstance(declared_comp, bool)
+                    or abs(declared_comp - expected_comp) > 0.06):
+                fail(f"{bank}: total_score.composite_total={declared_comp} but recompute is {expected_comp:.2f}")
+            declared_drv_band = score_obj.get("driver_band")
+            if declared_drv_band is not None:
+                exp_drv_band = _band_of(eff_rounded)
+                if str(declared_drv_band).lower() != exp_drv_band:
+                    fail(f'{bank}: driver_band "{declared_drv_band}" does not match effective_total {eff_rounded} '
+                         f'(expected "{exp_drv_band}")')
+            declared_band = str(score_obj.get("band") or "")
+            expected_band = _band_of(expected_comp)
+            if declared_band.lower() != expected_band:
+                fail(f'{bank}: band "{declared_band}" does not match composite_total {expected_comp} '
+                     f'(expected "{expected_band}")')
+        else:
+            declared_band = str(score_obj.get("band") or "")
+            expected_first = _band_of(recomputed).split(" ")[0].lower()
+            hold_ok = recomputed >= -3 and recomputed <= 3 and declared_band.lower() == "hold"
+            if expected_first not in declared_band.lower() and not hold_ok:
+                fail(f'{bank}: band "{declared_band}" does not match base_total {recomputed} '
+                     f'(expected ~"{_band_of(recomputed)}")')
 
     all_ids = [
         d.get("id")

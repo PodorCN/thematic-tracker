@@ -398,14 +398,25 @@ section { margin-top: 22px; }
   text-align: center;
 }
 
-.implied-line {
+.implied-line, .consensus-line {
   font-family: var(--sans);
   font-size: 12.5px;
   color: var(--ink-soft);
   margin-top: 2px;
 }
+.consensus-line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 10px;
+  align-items: baseline;
+}
+.consensus-meta {
+  font-size: 11.5px;
+  color: var(--muted);
+}
 
-/* Integrated Driver Score inside Brief Card */
+/* Integrated Decision Score inside Brief Card */
 .brief-score {
   border-top: 1px solid var(--rule-soft);
   padding-top: 9px;
@@ -451,6 +462,15 @@ section { margin-top: 22px; }
   font-family: var(--sans);
   font-size: 11.5px;
   color: var(--muted);
+}
+.score-breakdown {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  margin-top: 5px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
 }
 
 .gauge {

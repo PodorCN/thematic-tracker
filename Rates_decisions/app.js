@@ -122,10 +122,79 @@ function importanceDots(n) {
   return `<span class="imp" title="Importance ${on}/3">${"●".repeat(on)}<span class="off">${"●".repeat(3 - on)}</span></span>`;
 }
 
+function validProbs(probs) {
+  if (!probs || typeof probs !== "object") return false;
+  const keys = Object.keys(probs);
+  if (keys.length !== 3 || !["hike", "hold", "cut"].every((k) => k in probs)) return false;
+  const vals = [probs.hike, probs.hold, probs.cut];
+  if (vals.some((v) => typeof v !== "number" || !isFinite(v) || v < 0 || v > 1)) return false;
+  const sum = vals.reduce((a, b) => a + b, 0);
+  return sum >= 0.99 && sum <= 1.01;
+}
+
+function round2(n) {
+  return Math.round(n * 100) / 100;
+}
+
+function scoreFromProbs(probs) {
+  const raw = 10 * (probs.hike - probs.cut) * (1 - 0.25 * probs.hold);
+  return round2(Math.max(-10, Math.min(10, raw)));
+}
+
+function computeMarketConsensusScore(data, bank) {
+  const venues = [];
+  const p = data.meetings?.[bank]?.pricing;
+  if (p && p.probability_status !== "unavailable" && validProbs(p.probabilities)) {
+    venues.push(p.probabilities);
+  }
+  for (const b of (data.betting?.[bank] || [])) {
+    if ((b.status === "available" || b.status === "live") && validProbs(b.probabilities)) {
+      venues.push(b.probabilities);
+    }
+  }
+  if (!venues.length) return null;
+  const n = venues.length;
+  const avg = {
+    hike: venues.reduce((a, v) => a + v.hike, 0) / n,
+    hold: venues.reduce((a, v) => a + v.hold, 0) / n,
+    cut: venues.reduce((a, v) => a + v.cut, 0) / n,
+  };
+  return scoreFromProbs(avg);
+}
+
+function computeEconomistConsensusScore(entry) {
+  if (!entry || typeof entry !== "object") return null;
+  if (validProbs(entry.poll_probabilities)) {
+    return scoreFromProbs(entry.poll_probabilities);
+  }
+  const call = entry.economist_call;
+  if (call === "hike" || call === "cut") {
+    const sign = call === "hike" ? 1 : -1;
+    const share = entry.call_share;
+    if (typeof share === "number" && isFinite(share) && share > 0 && share <= 1) {
+      const impliedHold = 1 - share;
+      return round2(sign * 10 * share * (1 - 0.25 * impliedHold));
+    }
+    return round2(sign * 7.5);
+  }
+  if (call === "hold") return 0;
+  return null;
+}
+
+function computeConsensusScores(data, bank) {
+  const mkt = computeMarketConsensusScore(data, bank);
+  const econ = computeEconomistConsensusScore(data.consensus?.[bank]);
+  const consensus = (mkt !== null && econ !== null)
+    ? round2(0.65 * mkt + 0.35 * econ)
+    : (mkt !== null ? mkt : econ);
+  return { mktConsensus: mkt, econConsensus: econ, consensus };
+}
+
 /* ---------- validation (audit lint) ---------- */
 
 function validate(data) {
   const warns = [];
+  const hasConsensusBlock = Boolean(data.consensus && typeof data.consensus === "object");
   for (const bank of ["fed", "boc"]) {
     const p = data.meetings?.[bank]?.pricing;
     if (p && p.probabilities) {
@@ -136,11 +205,17 @@ function validate(data) {
       if (sum < 0.99 || sum > 1.01)
         warns.push(`${bank.toUpperCase()} pricing: probs sum ${sum.toFixed(3)} ≠ 1`);
     }
+    if (hasConsensusBlock) {
+      const ce = data.consensus[bank];
+      if (!ce) warns.push(`${bank.toUpperCase()} consensus missing`);
+      else if (ce.poll_probabilities && !validProbs(ce.poll_probabilities))
+        warns.push(`${bank.toUpperCase()} consensus: poll_probabilities invalid or sum ≠ 1`);
+    }
     const dr = data.drivers?.[bank];
     if (dr) {
       const all = [...dr.hawkish, ...dr.dovish];
       const ids = new Set();
-      let wSum = 0, signed = 0;
+      let wSum = 0, signed = 0, effSigned = 0;
       for (const d of all) {
         if (ids.has(d.id)) warns.push(`${bank.toUpperCase()} duplicate driver id ${d.id}`);
         ids.add(d.id);
@@ -150,14 +225,23 @@ function validate(data) {
           warns.push(`${bank.toUpperCase()} driver ${d.id}: weight ${d.weight} missing market validation`);
         wSum += Math.abs(d.weight);
         signed += d.direction * d.weight;
+        effSigned += d.direction * d.weight * decayFactor(d.observed_at || d.published_at, data.as_of);
       }
       if (all.length && wSum / all.length > 5) {
         warns.push(`${bank.toUpperCase()} mean |weight| ${(wSum / all.length).toFixed(1)} > 5 → inflation flag`);
       }
-      const declared = data.total_score?.[bank]?.base_total;
+      const scoreObj = data.total_score?.[bank] || {};
+      const declared = scoreObj.base_total;
       const clamped = Math.max(-10, Math.min(10, signed));
       if (declared !== undefined && declared !== clamped)
         warns.push(`${bank.toUpperCase()} base_total ${declared} ≠ recomputed ${clamped}`);
+      if (hasConsensusBlock || scoreObj.composite_total !== undefined) {
+        const effClamped = Math.max(-10, Math.min(10, round2(effSigned)));
+        const cs = computeConsensusScores(data, bank);
+        const expComp = cs.consensus !== null ? round2(0.5 * effClamped + 0.5 * cs.consensus) : effClamped;
+        if (typeof scoreObj.composite_total === "number" && Math.abs(scoreObj.composite_total - expComp) > 0.06)
+          warns.push(`${bank.toUpperCase()} composite_total ${scoreObj.composite_total} ≠ recomputed ${expComp}`);
+      }
     }
   }
   return warns;
@@ -170,31 +254,45 @@ function computeScore(data, bank) {
   const all = [...dr.hawkish, ...dr.dovish];
   const baseRaw = all.reduce((a, d) => a + d.direction * d.weight, 0);
   const base = Math.max(-10, Math.min(10, baseRaw));
-  const effRaw = Math.round(all.reduce((a, d) => a + d.direction * d.weight * decayFactor(d.published_at, data.as_of), 0) * 100) / 100;
+  const effRaw = round2(all.reduce((a, d) => a + d.direction * d.weight * decayFactor(d.observed_at || d.published_at, data.as_of), 0));
   const eff = Math.max(-10, Math.min(10, effRaw));
   const band = bandFor(Math.round(eff * 2) / 2);
+  const effBand = bandFor(eff);
   const baseBand = bandFor(base);
+
+  const hasConsensus = Boolean(data.consensus?.[bank]) ||
+    data.total_score?.[bank]?.composite_total !== undefined ||
+    data.total_score?.[bank]?.consensus_score !== undefined;
+  const { mktConsensus, econConsensus, consensus } = hasConsensus
+    ? computeConsensusScores(data, bank)
+    : { mktConsensus: null, econConsensus: null, consensus: null };
+  const composite = hasConsensus
+    ? (consensus !== null ? round2(0.5 * eff + 0.5 * consensus) : eff)
+    : eff;
+  const compositeBand = bandFor(composite);
+  const headlineScore = hasConsensus ? composite : eff;
 
   // Tiered divergence: flag sign contradictions loudly, soft under-scoring mildly, skip <60% coin-flips.
   let divergence = null;
   const probs = data.meetings[bank].pricing?.probabilities;
+  const tagPrefix = hasConsensus ? "data " : "";
   if (probs) {
     const [leader, leadProb] = Object.entries(probs).sort((a, b) => b[1] - a[1])[0];
     const leadPct = Math.round(leadProb * 100);
     if (leader === "hike" && leadProb >= 0.6) {
       if (eff <= 0) {
-        divergence = { level: "warn", label: `⚠ opposes ${leadPct}% hike` };
+        divergence = { level: "warn", label: `⚠ ${tagPrefix}opposes ${leadPct}% hike` };
       } else if (leadProb >= 0.7 && eff <= 2.0) {
-        divergence = { level: "mild", label: `mild vs ${leadPct}% hike` };
+        divergence = { level: "mild", label: `${tagPrefix}mild vs ${leadPct}% hike` };
       }
     } else if (leader === "cut" && leadProb >= 0.6) {
       if (eff >= 0) {
-        divergence = { level: "warn", label: `⚠ opposes ${leadPct}% cut` };
+        divergence = { level: "warn", label: `⚠ ${tagPrefix}opposes ${leadPct}% cut` };
       } else if (leadProb >= 0.7 && eff >= -2.0) {
-        divergence = { level: "mild", label: `mild vs ${leadPct}% cut` };
+        divergence = { level: "mild", label: `${tagPrefix}mild vs ${leadPct}% cut` };
       }
     } else if (leader === "hold" && leadProb >= 0.6 && Math.abs(eff) > 4.0) {
-      divergence = { level: "warn", label: `⚠ diverges vs ${leadPct}% hold` };
+      divergence = { level: "warn", label: `⚠ ${tagPrefix}diverges vs ${leadPct}% hold` };
     }
   }
 
@@ -205,8 +303,16 @@ function computeScore(data, bank) {
     eff,
     effRaw,
     band,
+    effBand,
+    hasConsensus,
+    mktConsensus,
+    econConsensus,
+    consensus,
+    composite,
+    compositeBand,
+    headlineScore,
     divergence,
-    markerPct: ((eff + 10) / 20) * 100,
+    markerPct: ((headlineScore + 10) / 20) * 100,
     hawkCount: dr.hawkish.length,
     doveCount: dr.dovish.length,
   };
@@ -277,14 +383,32 @@ function probBars(mProbs, polyProbs) {
   }).join("")}</div>`;
 }
 
+function formatConsensusLine(c) {
+  if (!c || typeof c !== "object") return "";
+  if (c.economist_call === "unavailable" && !cleanVal(c.poll_summary)) {
+    return `<div class="consensus-line"><span>Economist consensus <span class="badge na">unavailable</span></span></div>`;
+  }
+  const callTxt = cleanVal(c.expected_rate_label) ||
+    (c.economist_call ? c.economist_call.toUpperCase() : "unavailable");
+  const pollTxt = cleanVal(c.poll_summary);
+  const srcTxt = cleanVal(c.source);
+  const cDate = c.as_of ? (torontoDay(c.as_of) || c.as_of) : "";
+  const srcHtml = srcTxt ? `${srcLink(srcTxt, c.source_url)}${cDate ? ` (${esc(cDate)})` : ""}` : "";
+  return `<div class="consensus-line">
+    <span>Economist consensus: <strong>${esc(callTxt)}</strong>${pollTxt ? ` · ${esc(pollTxt)}` : ""}</span>
+    ${srcHtml ? `<span class="consensus-meta">${srcHtml}</span>` : ""}
+  </div>`;
+}
+
 function renderExpectations(data) {
   $("#expectations").innerHTML = ["fed", "boc"].map((bank) => {
     const m = data.meetings[bank];
     const p = m.pricing;
     const poly = data.betting?.[bank]?.find((b) => b.platform === "Polymarket");
     const polyProbs = poly?.probabilities ?? null;
+    const cons = data.consensus?.[bank] ?? null;
     const sc = computeScore(data, bank);
-    const numCls = sc.eff > 0 ? "pos" : sc.eff < 0 ? "neg" : "zero";
+    const numCls = sc.headlineScore > 0 ? "pos" : sc.headlineScore < 0 ? "neg" : "zero";
 
     let pricingBody;
     if (p.probability_status === "unavailable" || !p.probabilities) {
@@ -298,6 +422,8 @@ function renderExpectations(data) {
         `<div class="implied-line">Implied rate: ${p.implied_rate_before}% → <strong>${p.implied_rate_after}%</strong></div>`;
     }
 
+    const consensusLine = cons ? formatConsensusLine(cons) : "";
+
     const polyStatus = poly?.status === "live"
       ? `<span class="badge ok">live</span>`
       : poly?.status === "stale" ? `<span class="badge warn">stale</span>` : "";
@@ -310,6 +436,37 @@ function renderExpectations(data) {
     const longMethod = (String(p.source || "").length > 56 ? p.source : "") +
       (poly?.note && String(poly.note).length > 90 ? (String(p.source || "").length > 56 ? "\n" : "") + "Polymarket: " + poly.note : "");
 
+    let scoreHead, scoreBreakdown = "";
+    if (sc.hasConsensus) {
+      const consParts = [];
+      if (sc.mktConsensus !== null) consParts.push(`Mkt ${fmtScore(sc.mktConsensus)}`);
+      if (sc.econConsensus !== null) consParts.push(`Econ ${fmtScore(sc.econConsensus)}`);
+      scoreHead = `<div class="score-head">
+        <div class="score-left">
+          <span class="score-kicker">Decision Score</span>
+          <span class="score-num ${numCls}">${fmtScore(sc.composite)}</span>
+          <span class="score-band">${esc(sc.compositeBand)}</span>
+          ${sc.divergence ? `<span class="badge ${sc.divergence.level}">${esc(sc.divergence.label)}</span>` : ""}
+        </div>
+        <span class="score-sub">50% Drivers · 50% Consensus</span>
+      </div>`;
+      scoreBreakdown = `<div class="score-breakdown">
+        <span>Drivers <strong>${fmtScore(sc.eff)}</strong> (${esc(sc.effBand)}, base ${fmtScore(sc.base)}, ${sc.doveCount}D/${sc.hawkCount}H)</span>
+        <span>·</span>
+        <span>Consensus <strong>${sc.consensus !== null ? fmtScore(sc.consensus) : "n/a"}</strong>${consParts.length ? ` (${consParts.join(" / ")})` : ""}</span>
+      </div>`;
+    } else {
+      scoreHead = `<div class="score-head">
+        <div class="score-left">
+          <span class="score-kicker">Driver Score</span>
+          <span class="score-num ${numCls}">${fmtScore(sc.eff)}</span>
+          <span class="score-band">${esc(sc.band)}</span>
+          ${sc.divergence ? `<span class="badge ${sc.divergence.level}">${esc(sc.divergence.label)}</span>` : ""}
+        </div>
+        <span class="score-sub">base ${fmtScore(sc.base)}${sc.baseBand !== sc.band ? ` (${esc(sc.baseBand)})` : ""} · ${sc.doveCount}D / ${sc.hawkCount}H</span>
+      </div>`;
+    }
+
     return `<article class="brief-card">
       <div>
         <div class="brief-top">
@@ -320,22 +477,16 @@ function renderExpectations(data) {
       </div>
 
       ${pricingBody}
+      ${consensusLine}
 
       <div class="brief-score">
-        <div class="score-head">
-          <div class="score-left">
-            <span class="score-kicker">Driver Score</span>
-            <span class="score-num ${numCls}">${fmtScore(sc.eff)}</span>
-            <span class="score-band">${esc(sc.band)}</span>
-            ${sc.divergence ? `<span class="badge ${sc.divergence.level}">${esc(sc.divergence.label)}</span>` : ""}
-          </div>
-          <span class="score-sub">base ${fmtScore(sc.base)}${sc.baseBand !== sc.band ? ` (${esc(sc.baseBand)})` : ""} · ${sc.doveCount}D / ${sc.hawkCount}H</span>
-        </div>
+        ${scoreHead}
         <div class="gauge">
           <div class="gauge-center"></div>
           <div class="gauge-marker" style="left:${sc.markerPct}%"></div>
         </div>
         <div class="gauge-ticks S"><span>−10 cut</span><span>0</span><span>+10 hike</span></div>
+        ${scoreBreakdown}
       </div>
 
       <div class="brief-foot">
@@ -349,7 +500,7 @@ function renderExpectations(data) {
 }
 
 function driverCard(d, side, asOf) {
-  const f = decayFactor(d.published_at, asOf);
+  const f = decayFactor(d.observed_at || d.published_at, asOf);
   const eff = d.direction * d.weight * f;
   const signCls = d.direction > 0 ? "pos" : "neg";
   const baseLbl = `${d.direction > 0 ? "+" : "−"}${d.weight}`;
@@ -391,8 +542,8 @@ function driverCard(d, side, asOf) {
 function renderDrivers(data) {
   const banks = state.bankFilter === "both" ? ["fed", "boc"] : [state.bankFilter];
   const sortEff = (arr) => [...arr].sort((a, b) => {
-    const ea = Math.abs(a.weight * decayFactor(a.published_at, data.as_of));
-    const eb = Math.abs(b.weight * decayFactor(b.published_at, data.as_of));
+    const ea = Math.abs(a.weight * decayFactor(a.observed_at || a.published_at, data.as_of));
+    const eb = Math.abs(b.weight * decayFactor(b.observed_at || b.published_at, data.as_of));
     if (eb !== ea) return eb - ea;
     if (b.weight !== a.weight) return b.weight - a.weight;
     return String(b.published_at).localeCompare(String(a.published_at));
@@ -403,11 +554,14 @@ function renderDrivers(data) {
     const sc = computeScore(data, bank);
     const doveList = sortEff(dr.dovish);
     const hawkList = sortEff(dr.hawkish);
+    const pillTxt = sc.hasConsensus
+      ? `Total ${fmtScore(sc.composite)} (${esc(sc.compositeBand)}) · Drivers ${fmtScore(sc.eff)} (base ${fmtScore(sc.base)}) · Consensus ${sc.consensus !== null ? fmtScore(sc.consensus) : "n/a"}`
+      : `Net ${fmtScore(sc.eff)} (${esc(sc.band)}) · base ${fmtScore(sc.base)}`;
 
     return `<div class="bank-block">
       <div class="bank-bar">
         <h3 class="bank-name">${esc(data.meetings[bank].label)} — since ${esc(data.meetings[bank].last_meeting.date)}</h3>
-        <span class="bank-score-pill">Net ${fmtScore(sc.eff)} (${esc(sc.band)}) · base ${fmtScore(sc.base)}</span>
+        <span class="bank-score-pill">${pillTxt}</span>
       </div>
       <div class="driver-cols">
         <div class="driver-col dovish">

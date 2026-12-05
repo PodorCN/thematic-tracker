@@ -12,12 +12,16 @@
 
 ## Rates scoring & conciseness rubric (binding)
 
-See `Rates_decisions/AGENT.md` §3.4–3.5: weight 1–10 integer, `weight_breakdown`
+See `Rates_decisions/AGENT.md` §3.3b–3.5: weight 1–10 integer, `weight_breakdown`
 parts sum to weight, hawkish `+1` / dovish `-1`, age decay
 `≤7d ×1.0 / 8–14d ×0.75 / 15–30d ×0.5 / >30d ×0.25`, same-URL split needs
-distinct `facet`, weight ≥5 needs numeric market validation. For
-`decision_usefulness`, also verify `Rates_decisions/AGENT.md` §4 (`title` ≤ 12 words,
-`summary` 1 sentence ≤ 22 words without repeating `title`/`data` numbers).
+distinct `facet`, weight ≥5 needs numeric market validation. Verify `consensus.{fed,boc}`
+poll counts/rates against cited sources, verify scheduled macro releases populate
+verified `data.forecast` & `surprise` rather than defaulting to `unverified`/`0`,
+and confirm `consensus_score` (`65%` market / `35%` economist) and `composite_total`
+(`50%` drivers / `50%` consensus) match `publish.py`. For `decision_usefulness`,
+also verify `Rates_decisions/AGENT.md` §4 (`title` ≤ 12 words, `summary` 1 sentence
+≤ 22 words without repeating `title`/`data` numbers).
 
 ## Rates source rule (binding)
 

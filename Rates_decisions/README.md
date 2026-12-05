@@ -21,9 +21,9 @@ GitHub Pages compatible: push the folder and it works as-is.
 
 ## Reading & Layout Rules
 
-- **Section I — 30-Second Brief**: Side-by-side Fed & BOC cards combining next/last meeting info, Market vs Polymarket probability bars, implied rate path, and age-decayed Driver Net Score gauge (+ divergence flag). Long venue methodology strings fold inside `Method ▸`.
+- **Section I — 30-Second Brief**: Side-by-side Fed & BOC cards combining next/last meeting info, Market vs Polymarket probability bars, implied rate path, Economist consensus line, and 50/50 Composite **Decision Score** (`Drivers` + `Consensus` gauge + data divergence flag). Long venue methodology strings fold inside `Method ▸`.
 - **Section II — Key Drivers (2–3 min scan)**: Default view shows only `title`, weight badge, 1-sentence `summary`, and `source · date`, sorted by effective weight. Detailed `data`, `reason`, `market_validation`, and `weight_breakdown` stay collapsed inside each card's `Audit ▸` drawer (with a global `Expand all audit` toggle for <10m deep dives).
 - **Section III — Upcoming Catalysts**: Pre-meeting `HIGH`-impact releases with direct source links; `MEDIUM`-impact and post-meeting releases fold behind a toggle.
-- Score gauge: −10 guaranteed cut … 0 balanced … +10 guaranteed hike. Effective weights are age-decayed (≤7d ×1.0, 8–14d ×0.75, 15–30d ×0.5, >30d ×0.25); base weights kept for audit.
-- ⚠ divergence badge = driver total disagrees with market pricing leader — investigate, don't average.
+- Score gauge: −10 guaranteed cut … 0 balanced … +10 guaranteed hike (`50%` age-decayed Drivers + `50%` Market/Economist Consensus). Effective driver weights are age-decayed (≤7d ×1.0, 8–14d ×0.75, 15–30d ×0.5, >30d ×0.25); base weights kept for audit.
+- ⚠ divergence badge = fundamental drivers disagree with market pricing leader — investigate, don't hide.
 - `unverified` / `unavailable` are valid values. Never invent a probability or a release time.
