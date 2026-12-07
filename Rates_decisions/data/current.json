@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-05T16:31:12-05:00",
-  "snapshot_date": "2026-12-05",
+  "as_of": "2026-12-07T09:10:00-05:00",
+  "snapshot_date": "2026-12-07",
   "version": 1,
   "timezone": "America/Toronto",
   "meetings": {
@@ -17,18 +17,18 @@
       },
       "pricing": {
         "probabilities": {
-          "hike": 0.9655,
-          "hold": 0.0246,
-          "cut": 0.0099
+          "hike": 0.9751,
+          "hold": 0.0149,
+          "cut": 0.01
         },
         "probability_status": "available",
         "implied_rate_before": 3.875,
         "implied_rate_after": 4.12,
         "source": "Kalshi Dec FOMC ladder (KXFEDDECISION-26DEC)",
         "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXFEDDECISION-26DEC",
-        "as_of": "2026-12-05T16:31:12-05:00",
+        "as_of": "2026-12-07T09:06:14-05:00",
         "observable_proxy": null,
-        "note": "Normalized Kalshi mids (raw sum 1.015): H25 0.965 (95.1%), H26 0.015 (1.5%), H0 0.025 (2.5%), C25 0.005 (0.5%), C26 0.005 (0.5%). Volume 45.2M contracts. BlueGamma SOFR OIS cross-check (As of 04 Dec 2026, path Last update 03 Dec): 100% Hike / 0% Hold / 0% Cut, +27bp from 3.88% (+3.45pp vs Kalshi, within 5pp tolerance)."
+        "note": "Normalized Kalshi mids (raw sum 1.005): H25 0.965 (96.5%), H26 0.015 (1.5%), H0 0.015 (1.5%), C25 0.005 (0.5%), C26 0.005 (0.5%). Volume 49.1M contracts. BlueGamma SOFR OIS cross-check (As of 07 Dec 2026, date-only stamp): Hike 100% / Hold 0% / Cut 0%, +31bp from 3.88% (+2.5pp vs Kalshi on the hike probability, within 5pp; the 6.5bp move-size gap reflects 50bp tail pricing on the OIS curve)."
       }
     },
     "boc": {
@@ -44,18 +44,18 @@
       },
       "pricing": {
         "probabilities": {
-          "hike": 0.9254,
-          "hold": 0.0647,
+          "hike": 0.936,
+          "hold": 0.0542,
           "cut": 0.0099
         },
         "probability_status": "available",
         "implied_rate_before": 2.5,
-        "implied_rate_after": 2.73,
+        "implied_rate_after": 2.74,
         "source": "Kalshi Dec BoC ladder (KXCBDECISIONCANADA-26DEC)",
         "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXCBDECISIONCANADA-26DEC",
-        "as_of": "2026-12-05T16:31:12-05:00",
+        "as_of": "2026-12-07T09:06:14-05:00",
         "observable_proxy": null,
-        "note": "Normalized Kalshi mids (raw sum 1.005): H25 0.925 (92.0%), H26 0.005 (0.5%), H0 0.065 (6.5%), C25 0.005 (0.5%), C26 0.005 (0.5%). Volume 420.0k contracts. BlueGamma CORRA OIS cross-check (As of 04 Dec 2026, path Last update 03 Dec): jumped post-LFS from 80% to 92% Hike / 8% Hold / 0% Cut, +23bp from 2.50% (-0.54pp vs Kalshi, now within 5pp tolerance)."
+        "note": "Normalized Kalshi mids (raw sum 1.015): H25 0.945 (94.5%), H26 0.005 (0.5%), H0 0.055 (5.5%), C25 0.005 (0.5%), C26 0.005 (0.5%). Volume 435.0k contracts. BlueGamma CORRA OIS cross-check (As of 07 Dec 2026, date-only stamp): Hike 94% / Hold 6% / Cut 0%, +24bp from 2.50% (-0.4pp vs Kalshi hike, within 5pp; move size within 0.5bp of the Kalshi ladder)."
       }
     }
   },
@@ -71,10 +71,10 @@
           "hike": 0.98
         },
         "status": "available",
-        "as_of": "2026-12-05T21:26:18.945808Z",
-        "volume": "$108.3M",
+        "as_of": "2026-12-07T14:02:30.110662Z",
+        "volume": "$115.6M",
         "liquidity": "$4.5M",
-        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-05T21:26:18.945808Z; event updatedAt 2026-12-05T21:26:33.070787Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 0.998000 before normalization. Hold 2%, Hike 98%, Cut 0%."
+        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-07T14:02:30.110662Z; event updatedAt 2026-12-07T14:02:43.722414Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 0.999000 before normalization. Hold 2%, Hike 98%, Cut 0%."
       }
     ],
     "boc": [
@@ -84,14 +84,14 @@
         "event_url": "https://polymarket.com/event/bank-of-canada-decision-in-december-20260908230600011",
         "probabilities": {
           "cut": 0,
-          "hold": 0.06,
-          "hike": 0.94
+          "hold": 0.05,
+          "hike": 0.95
         },
         "status": "available",
-        "as_of": "2026-12-05T21:28:18.056531Z",
-        "volume": "$533.2k",
-        "liquidity": "$144.7k",
-        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-05T21:28:18.056531Z; event updatedAt 2026-12-05T21:28:29.385707Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 1.000000 before normalization. Hold 6%, Hike 94%, Cut 0%."
+        "as_of": "2026-12-07T14:06:29.895802Z",
+        "volume": "$556.9k",
+        "liquidity": "$112.5k",
+        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-07T14:06:29.895802Z; event updatedAt 2026-12-07T14:06:41.668682Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 1.000000 before normalization. Hold 5%, Hike 95%, Cut 0%."
       }
     ]
   },
@@ -395,20 +395,20 @@
       "base_total": 5,
       "effective_total": 2.5,
       "driver_band": "hold",
-      "market_consensus_score": 9.62,
+      "market_consensus_score": 9.68,
       "economist_consensus_score": 10.0,
-      "consensus_score": 9.75,
-      "composite_total": 6.12,
+      "consensus_score": 9.79,
+      "composite_total": 6.14,
       "band": "lean hike"
     },
     "boc": {
-      "base_total": 10,
+      "base_total": 10.0,
       "effective_total": 8.0,
       "driver_band": "strong hike lean",
-      "market_consensus_score": 9.13,
+      "market_consensus_score": 9.26,
       "economist_consensus_score": 7.6,
-      "consensus_score": 8.59,
-      "composite_total": 8.29,
+      "consensus_score": 8.68,
+      "composite_total": 8.34,
       "band": "strong hike lean"
     }
   },
@@ -422,7 +422,7 @@
       "event": "BoC rate decision",
       "impact": "HIGH",
       "importance": 3,
-      "forecast": "Kalshi 92.5% hike (92.0% +25bp); Reuters 24/30 & 6/6 Big-6 call 2.75%; OIS 92% hike",
+      "forecast": "Kalshi 93.6% hike (94.5% +25bp); Reuters 24/30 & 6/6 Big-6 call 2.75%; BlueGamma OIS 94% hike, +24bp",
       "previous": "2.50% (+25bp on October 28)",
       "source": "Bank of Canada",
       "source_url": "https://www.bankofcanada.ca/2026/12/interest-rate-announcement-december-9-2026/"
@@ -436,7 +436,7 @@
       "event": "FOMC rate decision and SEP",
       "impact": "HIGH",
       "importance": 3,
-      "forecast": "Kalshi 96.6% hike (95.1% +25bp); Reuters 93/93 & FxStreet call 4.00-4.25%; OIS 100% hike",
+      "forecast": "Kalshi 97.5% hike (96.5% +25bp); Reuters 93/93 & FxStreet call 4.00-4.25%; BlueGamma OIS 100% hike, +31bp",
       "previous": "3.75-4.00% (October 28 hold)",
       "source": "Federal Reserve",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
@@ -470,5 +470,5 @@
       "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm"
     }
   ],
-  "notes": "December 5, 2026 rebuild under the updated consensus-blended methodology ahead of the December 9 BoC and FOMC meetings. Fed: Kalshi KXFEDDECISION-26DEC normalized mids give 96.55% hike (95.1% +25bp, 1.5% +50bp), 2.46% hold, 0.99% cut (+24.1bp implied move -> 4.12%); Polymarket prints 98% hike / 2% hold / 0% cut ($108.3M volume, 2026-12-05T21:26:18.945808Z); BlueGamma SOFR OIS implies 100% hike (+27bp from 3.88%) as of 04 Dec 2026; Nov 30-Dec 2 Reuters poll shows 93/93 economists calling +25bp to 4.00-4.25%. Macro drivers sum to base +5 and age-decayed +2.50 (hold) as the -6,000 Nov payroll print offsets Oct core PCE (+3.3% vs +3.2% est) and Nov ISM Services (55.8 vs 54.5 est), while Consensus (+9.75) lifts Composite Decision Score to +6.12 (lean hike). BoC: Kalshi KXCBDECISIONCANADA-26DEC normalized mids give 92.54% hike (92.0% +25bp, 0.5% +50bp), 6.47% hold, 0.99% cut (+22.9bp -> 2.73%); Polymarket prints 94% hike / 6% hold / 0% cut ($533.2k volume, 2026-12-05T21:28:18.056531Z); BlueGamma CORRA OIS jumped after Dec 4 LFS from 80% to 92% hike (+23bp from 2.50%, now within 0.54pp of Kalshi); Dec 4 Reuters poll shows 24/30 (80%) economists calling +25bp to 2.75%, backed by all 6 Big-6 Canadian banks (https://valery.ca/research/big-six-bank-of-canada-rate-forecasts-december-2026/), yielding Consensus +8.59 and Composite Decision Score +8.29 (strong hike lean). Resolves Dec 4 review items: fixes boc-h6 to state +24,000 total employment (+47,000 full-time, -23,000 part-time), restores Gov. Macklem's Nov 24 speech (boc-h1) with verified +27.5pp Kalshi reaction, separates ISM actuals from BEA GDP in fed-h6, removes numbers from all summaries, and populates verified macro consensus forecasts/surprise points."
+  "notes": "December 7, 2026 refresh ahead of the December 9 decisions (BoC 09:45 ET, FOMC 14:00 ET with SEP). Fed: Kalshi KXFEDDECISION-26DEC normalized mids give 97.51% hike (96.5% +25bp, 1.5% +50bp), 1.49% hold, 1.00% cut (+24.5bp implied move -> 4.12%); Polymarket prints 98% hike / 2% hold / 0% cut ($115.6M volume, 2026-12-07T14:02:30Z); BlueGamma SOFR OIS implies 100% hike with a +31bp move from 3.88% (as of 07 Dec 2026) - hike probability gap 2.5pp, inside the 5pp tolerance, while the 6.5bp move gap reflects 50bp tail pricing on the OIS curve; Nov 30-Dec 2 Reuters poll shows 93/93 economists calling +25bp to 4.00-4.25%. Drivers sum to base +5 and age-decayed +2.50 (hold) as the -6,000 Nov payroll print offsets Oct core PCE (+3.3% vs +3.2% est) and Nov ISM Services (55.8 vs 54.5 est); Consensus +9.79 lifts the Composite Decision Score to +6.14 (lean hike). BoC: Kalshi KXCBDECISIONCANADA-26DEC normalized mids give 93.60% hike (94.5% +25bp, 0.5% +50bp), 5.42% hold, 0.99% cut (+23.5bp -> 2.74%); Polymarket prints 95% hike / 5% hold / 0% cut ($556.9k volume, 2026-12-07T14:00:29Z); BlueGamma CORRA OIS implies 94% hike (+24bp from 2.50%, as of 07 Dec 2026; -0.4pp vs Kalshi, move within 0.5bp); Dec 4 Reuters poll shows 24/30 (80%) economists calling +25bp to 2.75%, backed by all six Big-6 banks, yielding Consensus +8.68 and Composite Decision Score +8.34 (strong hike lean). Carries the Dec 4 review fix: boc-h6 states +24,000 total employment (+47,000 full-time, -23,000 part-time) per StatCan. Both central banks are in pre-decision blackout; no new policy communication since the Dec 4 labour data."
 }
