@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2026-12-07T09:34:42-05:00",
+  "snapshot_date": "2026-12-07",
+  "candidate_sha256": "0205eeab225a2af8850f6bfa9b5ac0e1a4494ad9ded5fb44628b3525644b8e32",
+  "verdict": "REVISE",
+  "executive_summary": "Independent six-check review of the 7 Dec 2026 09:10 ET refresh (candidate 0205eeab). The frozen bytes hash to candidate.sha256 (0205eeab...), are byte-identical to data/current.json, structural-flags.json is [], publish.py --check reports a valid structure with no flags, and origin/main carries operator stage 879b324. Official policy reproduces on the primaries: the Fed held 3-3/4 to 4 percent on 28 Oct with Cook and Hammack preferring +1/4 and next meets 8-9 Dec with the SEP; the BoC raised 25bp to 2.50 percent on 28 Oct and next announces 9 Dec at 09:45 ET. Pricing reproduces at 09:34 ET, 28 minutes after the frozen 09:06:14 stamp: Kalshi Fed mids are 0.9750/0.0150/0.0150/0.0050/0.0050 (raw sum 1.015) and the candidate's 97.51/1.49/1.00 hike/hold/cut sits 0.03pp from the recomputed 97.54; Kalshi BoC mids 0.9450/0.0550/0.0050/0.0050/0.0050 (sum 1.015) recompute to 93.60/5.42/0.99, exactly the candidate. Polymarket moved under 1pp per bucket after its frozen prints (Fed hike 98.0 -> 98.0 with hold 2.00 -> 1.55 and cut 0 -> 0.20; BoC hike 95.0 -> 95.4, hold 5.0 -> 5.1), so post-snapshot repricing, not a reading error; BlueGamma shows Fed 100/0/0 and BoC 94/6/0, consistent with the notes. The data cards verify on the primaries except two material audit-field errors in the BoC book: boc-h4 records September CPI as 2.6 percent and claims a +0.5pp jump, while StatCan reports October 3.1 percent matching September's 3.1 percent; boc-h5 records Q2 as +0.9 percent q/q 'unrevised', contradicting its own actual ('Q2 revised +1.0%') and StatCan's revision from 0.8 to 1.0 percent. The 4 Dec boc-h6 total-employment fix is correctly carried (+24,000 total, +47,000 full-time). Remaining items are minor and next-cycle. drivers fails; all other checks pass.",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "pass",
+    "drivers": "fail",
+    "market_validation": "pass",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "major",
+      "field": "drivers.boc.hawkish[2].data.previous",
+      "issue": "boc-h4 records September CPI as 2.6% y/y and its reason says headline advanced 0.5pp from September. StatCan reports October CPI at 3.1% y/y 'matching its 3.1% increase in September', so the prior reading was 3.1% and the month-over-month change was 0.0pp. The project's own FxStreet calendar also shows CPI (YoY) previous 3.1. The actual (3.1%) and the 'breaching the control band' story stand, but the previous value and the fabricated 0.5pp jump must be corrected.",
+      "evidence": "StatCan Daily, CPI October 2026, https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm (fetched 2026-12-07T14:20Z): 'The Consumer Price Index (CPI) rose 3.1% year over year in October, matching its 3.1% increase in September.' economic-calendar/raw/2026-11-16/economic_calendar.json: Consumer Price Index (YoY) act 3.1, forecast 3.2, previous 3.1. Candidate: data.previous 'September CPI 2.6% y/y'; reason 'advancing 0.5pp from September on gasoline costs'.",
+      "disposition": "must_fix"
+    },
+    {
+      "severity": "major",
+      "field": "drivers.boc.hawkish[3].data.previous",
+      "issue": "boc-h5 records the Q2 base as '+0.9% q/q unrevised', but its own data.actual says 'Q2 revised +1.0% (+4.1% ann)' and StatCan states Q2 was revised from 0.8% to 1.0%. Both the level (0.9 vs 0.8 prior) and the 'unrevised' label are wrong, and the field contradicts the card's actual. The Q3 +0.5% q/q (+2.2% ann) and the 0.7pp beat are correct.",
+      "evidence": "StatCan Daily, GDP Q3 2026, https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm (fetched 2026-12-07T14:20Z): 'Real gross domestic product (GDP) rose 0.5% in the third quarter... The change in real GDP in the second quarter was revised from 0.8% to 1.0%...' Candidate boc-h5 data.actual 'Q3 GDP +0.5% q/q (+2.2% ann); Q2 revised +1.0% (+4.1% ann)'; data.previous 'Q2 +0.9% q/q unrevised'.",
+      "disposition": "must_fix"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.fed.hawkish[0].data.previous",
+      "issue": "fed-h1 records September core PCE as +3.2% y/y. The verified FxStreet calendar has previous 3.1% y/y (forecast 3.2%, actual 3.3%). The 0.1pp error does not change the direction or the '+0.1pp above forecast' delta, but the audit field should read 3.1%.",
+      "evidence": "economic-calendar/raw/2026-11-25/economic_calendar.json: Core Personal Consumption Expenditures - Price Index (YoY) act 3.3, forecast 3.2, previous 3.1. Candidate fed-h1 data.previous 'Sep core +0.3% m/m, +3.2% y/y'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.fed.dovish[0].data.previous",
+      "issue": "fed-d1 records the prior unemployment rate as 4.0%; the October print was 4.1% (November 4.0%, hence 'changed little'). The actual, the 4.1% forecast and the -96k payroll miss are correct; only the previous u-rate is off by 0.1pp.",
+      "evidence": "economic-calendar/raw/2026-12-04/economic_calendar.json: Unemployment Rate act 4.0, forecast 4.1, previous 4.1. BLS Employment Situation November 2026, https://www.bls.gov/news.release/archives/empsit_12042026.htm: 'the unemployment rate changed little at 4.0 percent'. Candidate fed-d1 data.previous 'Oct payrolls revised lower; u-rate 4.0%'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "betting.fed[0].probabilities",
+      "issue": "Polymarket's Fed book moved after the frozen 14:02:30Z print: hike 98.00 -> 98.00, hold 2.00 -> 1.55, cut 0.00 -> 0.20 at 14:20Z. Every bucket moved under 1pp on a venue timestamp later than the snapshot, so this is post-snapshot repricing, not a reading error; next cycle re-pull at the latest as_of and record the capture time.",
+      "evidence": "Candidate betting.fed[0] as_of 2026-12-07T14:02:30.110662Z, probabilities 0.98/0.02/0.00. https://gamma-api.polymarket.com/events?slug=fed-decision-in-december-20260729232808632 fetched 2026-12-07T14:20:41Z: hike25 0.9695 + hike50 0.0105 = 98.00 hike, hold 0.0155, cut25 0.0025 + cut50 0.0005 = 0.30; event updatedAt 2026-12-07T14:20:41.236446Z.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "betting.boc[0].probabilities",
+      "issue": "Polymarket's BoC book moved after the frozen 14:06:29Z print: hike 95.0 -> 95.4, hold 5.0 -> 5.1, cut 0.0 -> 0.1 at 14:24Z. Under 1pp per bucket on a later venue timestamp, so post-snapshot repricing; next cycle re-pull at the latest as_of.",
+      "evidence": "Candidate betting.boc[0] as_of 2026-12-07T14:06:29.895802Z, probabilities 0.95/0.05/0.00. https://gamma-api.polymarket.com/events?slug=bank-of-canada-decision-in-december-20260908230600011 fetched 2026-12-07T14:24:42Z: hike25 0.9535 + hike50 0.0005 = 95.40 hike, hold 0.051, cuts 0.0005+0.0005 = 0.10; event updatedAt 2026-12-07T14:24:42.085954Z.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "consensus.fed.source_url",
+      "issue": "The Fed consensus names 'Reuters poll & FxStreet' but links investing.com, which republishes the Reuters wire. Under the Rates source rule a secondary URL must be labelled 'via' and down-weighted; the underlying poll is verified (93/93, 30 Nov-2 Dec, 4.00-4.25%), so this is a label fix, not a data fix.",
+      "evidence": "Candidate consensus.fed.source 'Reuters poll & FxStreet', source_url https://www.investing.com/news/economy-news/fed-to-raise-interest-rates-this-month-and-again-early-next-year-reuters-poll-5061281. Reuters original: https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/ ('All 93 economists in the November 30 to December 2 Reuters poll predicted... a 4.00% to 4.25% range').",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "consensus.boc.poll_summary",
+      "issue": "The summary claims '6/6 Big-6 banks (TD, RBC, BMO, Scotiabank, CIBC, National Bank)' project +25bp to 2.75%. The linked Reuters/Kitco article contains the 24/30 poll but no six-bank tally, and secondary compilations as of mid-November show TD, CIBC and BMO calling a hold or 'not guaranteed' for December. The 24/30 (0.80 call_share) that drives the score is verified; either cite a six-bank roundup or drop the 6/6 clause.",
+      "evidence": "https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year (fetched 2026-12-07T14:23Z): 'A majority of economists, 24 of 30, expected a hike in the overnight rate to 2.75% on December 9'; no 'Big Six' or 'all six' phrase. financecanada.ca and nesto.ca bank roundups (Nov 2026) list TD/CIBC/BMO as hold or not-guaranteed for 9 Dec.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.boc.hawkish[1].data.actual",
+      "issue": "boc-h2 merges the 10 Nov Summary of Deliberations ('Nov 10 deliberations flagged CPI upside') into the 28 Oct statement card, whose published_at/observed_at are both 2026-10-28 and whose source_url is the 28 Oct press release. AGENT.md section 3.4 forbids merging a later document onto an older observation date; cite the deliberations URL or split the card so the evidence matches the dated source.",
+      "evidence": "Candidate boc-h2 published_at 2026-10-28, observed_at 2026-10-28, source_url https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/, data.actual 'Hiked 25bp to 2.50%; Nov 10 deliberations flagged CPI upside'. The 28 Oct release (fetched via r.jina.ai 2026-12-07T14:22Z) contains no 10 Nov deliberations.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "calendar[3].source_url",
+      "issue": "The 14 Dec 'November Consumer Price Index' calendar row links the 16 Nov October CPI release. That page supports the 'previous' values but is not the release schedule for the 14 Dec event; point the row at StatCan's release schedule (or the November Daily once published) like the US CPI row does with the BLS schedule.",
+      "evidence": "Candidate calendar[3] date_toronto 2026-12-14, event 'November Consumer Price Index', source_url https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm (the October CPI Daily, released 2026-11-16).",
+      "disposition": "next_cycle"
+    }
+  ],
+  "flags_dispositioned": []
+}
