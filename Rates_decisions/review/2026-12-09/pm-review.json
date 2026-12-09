@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "reviewer": "independent-pm",
   "operator": "rates-decisions-writer",
-  "reviewed_at": "2026-12-09T09:36:10-05:00",
+  "reviewed_at": "2026-12-09T15:53:41-05:00",
   "snapshot_date": "2026-12-09",
-  "candidate_sha256": "c7931b435e4b8102dbea9525bd597cca74cc4bed40ebfb2d313f802d662b455f",
+  "candidate_sha256": "702c261a8db48b11532d0ffffc3371e5d8d8b744a941d675b4bce9918c13251b",
   "verdict": "APPROVED",
-  "executive_summary": "Independent six-check review of the 9 Dec 2026 09:12:19 ET pre-decision freeze (candidate c7931b43). The frozen bytes hash exactly to candidate.sha256, canonical(content) equals data/current.json, structural-flags.json is [], publish.py --check reports a valid structure with no flags, and origin/main carries operator stage ef4a86b. Official policy reproduces on the primaries: the Fed held 3-3/4 to 4 percent on 28 Oct by a 10-2 vote with Cook and Hammack preferring +1/4 and meets 8-9 Dec with the SEP (statement 14:00 ET); the BoC raised 25bp to 2.50 percent on 28 Oct and its 9 Dec announcement is still listed as 'to come at 9:45 ET' at review time. Pricing reproduces exactly 23 minutes after the frozen stamp: both Kalshi ladders still print H25 0.98/0.99, H0 0.01/0.02 and every tail 0.00/0.01 (raw mid sum 1.015), normalizing to 97.54 percent hike / 1.48 hold / 0.99 cut, the same three legs in both books because both sit on one-cent granularity; BlueGamma prints 100 percent hike with +31bp from 3.88 percent (Fed, as of 09 Dec) and 100 percent hike with +29bp from 2.50 percent (BoC), matching the notes word for word, and Polymarket has only drifted under 1.1pp per bucket after its frozen 14:04Z prints. Every driver verifies on its primary: BEA Oct PCE (core +0.3 m/m, +3.3 y/y), the 28 Oct minutes ('almost all participants' judged further increases likely appropriate), ISM services 55.8 (orders 61.9, prices 68.5), BLS November (-6,000; 4.0 percent; +0.2/+3.0 percent; 78k of downward revisions), Macklem's 24 Nov speech ('second-round effect of the oil shock will add to inflation persistence'), StatCan October CPI (3.1 percent headline matching September, 2.0 ex-energy after 2.1), Q3 GDP (+0.5 percent q/q, 2.2 annualized, Q2 revised 0.8 to 1.0) and the November LFS (+24,000 total, +47,000 full-time, -23,000 part-time, 6.4 percent). boc-h1's numeric validation is exact on Kalshi candlesticks (0.53/0.54 at 12:00 ET to 0.80/0.82 at 13:00 ET, 5,569.72 contracts). The 7 Dec majors are fixed (boc-h4 previous 3.1 percent, boc-h5 Q2 +0.8 percent revised to 1.0), and the carried minors are either fixed or downgraded as noted. Remaining items are three minor audit-label blemishes; all six checks pass and no critical or major finding remains.",
+  "executive_summary": "Independent six-check review of the 9 Dec 2026 15:12 ET post-decision refresh (candidate 702c261a), the re-freeze that replaces the 09:12 pre-decision candidate approved at 09:36; a different SHA, so that earlier approval is void and this review stands alone. The frozen bytes hash exactly to candidate.sha256, candidate content equals data/current.json, structural-flags.json is [], and publish.py --check reports a valid structure with no flags. Official policy reproduces on the primaries: the FOMC raised the target range 25bp to 4.00-4.25% on a 12-0 vote at 14:00 ET with the December SEP (2027 funds median 4.6% from 4.1%, 2027 core PCE 2.7%, GDP 2.9/2.5, unemployment 4.1/4.2), and the BoC raised the overnight rate 25bp to 2.75% (Bank Rate 3.00%, deposit 2.70%) at 09:45 ET, citing 2.4% growth over the first three quarters, less slack, October CPI at 3.1% (2.2% ex-gasoline) and a Q4 tariff drag. Pricing is post-decision and refers to the 27 Jan 2027 meetings: Kalshi candlesticks at the frozen 15:02 ET stamps reproduce the candidate to the cent - Fed H25 0.67/0.68 mid 0.675, H0 0.305, H26 0.025, C25 0.015, C26 0.005 (raw sum 1.025 -> 68.29/29.76/1.95) and BoC HOLD 0.63/0.68 mid 0.655, H25 0.315, H25P 0.055, C25 0.055, C25P 0.010 (raw sum 1.090 -> 33.94/60.10/5.96) - and the fed-h1 validation reproduces at 0.595 (14:00 ET) to 0.680 (15:00 ET) on 109,203 contracts (109,202.94 excluding the 13:59-14:00 candle). Polymarket's 19:58Z/20:02Z prints match the recorded 68.92/29.49/1.60 and 30.29/67.88/1.82 within 0.3pp, with the disclosed 7.8pp BoC hold gap. Drivers, consensus, scores and calendar all verify: three Fed cards from the statement/SEP sum +9 (effective +9), four BoC cards from the press release sum +4, the CNBC survey (29 respondents, two-thirds see a follow-up by March, 2027 year-end 4.3%) supports 'split', the Dec 10 BLS CPI and Dec 14 StatCan CPI dates are confirmed, and the composite scores recompute exactly (Fed 7.60 strong hike lean, BoC 3.19 lean hike). Remaining items are four minor audit blemishes plus one prior-round fix confirmed; none changes a dashboard number or a score.",
   "checks": {
     "official_policy": "pass",
     "pricing": "pass",
@@ -18,30 +18,37 @@
   "findings": [
     {
       "severity": "minor",
-      "field": "drivers.fed.hawkish[2].data.previous",
-      "issue": "fed-h6 records October manufacturing PMI as 55.0 in data.previous, but 55.0 was the November consensus; ISM reports October manufacturing at 55.5 and November at 55.4 (-0.1pt). The services leg (October 54.5) and the card's actual, direction and weight are unaffected, so this is an audit-field fix for the next cycle.",
-      "evidence": "ISM Manufacturing PMI November 2026, https://ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november (fetched 2026-12-09T14:32Z): 'The Manufacturing PMI registered 55.4 percent in November, 0.1 percentage point lower than the October figure of 55.5 percent'; First Trust, https://ftportfolios.com/Commentary/EconomicResearch/2026/12/1/the-ism-manufacturing-index-ticked-down-to-55.4-in-november: '55.4 in November, beating the consensus expected 55.0'. Candidate fed-h6 data.previous 'Oct Services 54.5, Mfg 55.0'.",
+      "field": "drivers.fed.hawkish[].data.previous",
+      "issue": "Prior round's only driver finding (fed-h6 listed October manufacturing PMI as 55.0 when ISM reported 55.5) is fixed: the whole pre-decision Fed set was replaced by the three post-decision cards, so fed-h6 no longer exists and the erroneous previous value is gone.",
+      "evidence": "Morning candidate (git 853d87b) carried fed-h6; candidate 702c261a carries only fed-h1/h2/h3, each published_at 2026-12-09 with data.previous 'Held at 3.75-4.00% on Oct 28 with two dissents', 'September SEP: 2027 median 4.1%' and 'September SEP: 2027 core PCE 2.5%, PCE 2.3%' - all three reproduce on https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm fetched 2026-12-09T20:44Z.",
+      "disposition": "fixed"
+    },
+    {
+      "severity": "minor",
+      "field": "consensus.boc.poll_summary",
+      "issue": "The summary says the 4 Dec Reuters poll 'covered only the December 9 decision', but the linked article also carries that poll's forward question: 15 of 28 see at least one more hike in the first half of 2027 and almost 40% see the next rise early next year. Keeping economist_call 'unavailable' is defensible because no January-meeting distribution exists, but the coverage sentence overstates and should say the forward answer was H1-2027, not the January meeting.",
+      "evidence": "https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year fetched 2026-12-09T20:55Z: 'About half of those surveyed, 15 of 28, predict at least one more hike in the first six months of 2027, after which the rate is broadly expected to remain steady at 3.00%... Almost 40% predict that next rise to 3.00% will come early next year.' Candidate consensus.boc.poll_summary: 'the Dec 4 Reuters poll (24/30 for +25bp) covered only the December 9 decision'.",
       "disposition": "next_cycle"
     },
     {
       "severity": "minor",
-      "field": "consensus.boc.source_url",
-      "issue": "The BoC consensus names 'Reuters poll & FxStreet' but links kitco.com, which republishes the Reuters wire, without a 'via Kitco' label. The underlying 24/30 poll and the 2.75% target verify on that page, so this is a source-label fix only; the Fed row's equivalent 'via Investing.com' label was fixed this round and should be mirrored here.",
-      "evidence": "Candidate consensus.boc.source 'Reuters poll & FxStreet', source_url https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year. Fetched 2026-12-09T14:29Z: 'A majority of economists, 24 of 30, expected a hike in the overnight rate to 2.75% on December 9' (Reuters wire carried by Kitco).",
+      "field": "meetings.boc.pricing.note",
+      "issue": "The depth sentence 'legs are 5c wide on 0.8k-2.5k contracts' does not reproduce on Kalshi: at the 15:02:45 ET snapshot only HOLD and H25 were 5c wide while the three tail legs were 1c, and per-leg cumulative volume runs 223-850 contracts (event total about 2.2k), not 0.8k-2.5k. The 9.0% overround and the thin-book disclosure themselves are correct.",
+      "evidence": "Kalshi candlesticks KXCBDECISIONCANADA-27JAN27 at 20:02Z: HOLD 0.63/0.68, H25 0.29/0.34 (5c), H25P 0.05/0.06, C25 0.05/0.06, C25P 0.00/0.01 (1c). https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXCBDECISIONCANADA-27JAN27 fetched 2026-12-09T20:46Z: volume_fp 850.36 / 593.40 / 254.65 / 297.00 / 223.00.",
       "disposition": "next_cycle"
     },
     {
       "severity": "minor",
-      "field": "betting.fed[0].probabilities",
-      "issue": "Polymarket's Fed book moved after the frozen 14:04:31Z print: hike 98.00 -> 98.75, hold 2.00 -> 0.95, cut 0.00 -> 0.30 at 14:24:31Z. Every bucket moved at or under 1.1pp on a venue timestamp 20 minutes later than the snapshot, so this is post-snapshot repricing, not a reading error; next cycle re-pull at the latest as_of and record the capture time.",
-      "evidence": "Candidate betting.fed[0] as_of 2026-12-09T14:04:31.978545Z, probabilities 0.98/0.02/0.00. https://gamma-api.polymarket.com/events?slug=fed-decision-in-december-20260729232808632 fetched 2026-12-09T14:27Z: hike25 0.9805 + hike50 0.007 = 98.75, hold 0.0095, cut25 0.0015 + cut50 0.0015 = 0.30; market updatedAt 2026-12-09T14:24:31.922156Z, event updatedAt 2026-12-09T14:24:43Z.",
+      "field": "notes",
+      "issue": "The BlueGamma exclusion parenthetical quotes the Fed page as 3.88%, but the page now prints 'Current federal funds rate 4.13%' with the same +31 bp and Hike 100%; the stale-meeting evidence still reproduces, so the exclusion stands, but the 3.88% figure should be re-pulled or dropped in the next cycle.",
+      "evidence": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/federal-reserve-interest-rate-forecast fetched 2026-12-09T20:47Z: 'Current federal funds rate 4.13% Next meeting: 09 Dec 2026 Market-implied move: +31 bp Hike 100% ... Last update: 08 Dec 2026'. Candidate notes: '(Fed 3.88%/100% hike +31bp; BoC 2.50%/100% hike +29bp), i.e. pre-decision readings.'",
       "disposition": "next_cycle"
     },
     {
       "severity": "minor",
-      "field": "betting.boc[0].probabilities",
-      "issue": "Polymarket's BoC book moved after the frozen 14:04:31Z print: hike 98.00 -> 98.50, hold 2.00 -> 1.60, cut 0.00 -> 0.10 at 14:26:32Z. Sub-1pp per bucket on a later venue timestamp, so post-snapshot repricing; next cycle re-pull at the latest as_of.",
-      "evidence": "Candidate betting.boc[0] as_of 2026-12-09T14:04:31.978545Z, probabilities 0.98/0.02/0.00. https://gamma-api.polymarket.com/events?slug=bank-of-canada-decision-in-december-20260908230600011 fetched 2026-12-09T14:27Z: hike25 0.9845 + hike50 0.0005 = 98.50, hold 0.016, cuts 0.0005+0.0005 = 0.10; market updatedAt 2026-12-09T14:26:32.082226Z.",
+      "field": "meetings.fed.pricing.probabilities, meetings.boc.pricing.probabilities",
+      "issue": "Both Kalshi January ladders repriced after the frozen 15:02 ET as_of: Fed H25 0.675 -> 0.685 mid (hike 68.29% -> 68.60%) and BoC HOLD 0.655 -> 0.690 (hold 60.10% -> 66.03%, hike 33.94% -> 32.06%, cut 5.96% -> 1.91%), while Polymarket moved under 1pp per bucket. Every gap is at or under 5.9pp with no direction change, so this is post-snapshot repricing, not a reading error; the frozen numbers themselves reproduce exactly on the candle at the as_of minute.",
+      "evidence": "Kalshi /markets?event_ticker=KXFEDDECISION-27JAN and KXCBDECISIONCANADA-27JAN27 fetched 2026-12-09T20:46Z (Fed H25 0.68/0.69, BoC HOLD 0.66/0.72); Polymarket gamma events fetched 2026-12-09T20:46Z show Fed hike 68.17 / hold 30.20 / cut 1.63 and BoC 30.49 / 67.70 / 1.81 at updatedAt 20:43-20:45Z, versus candidate betting prints 68.92/29.49/1.60 and 30.29/67.88/1.82 at 19:58Z/20:02Z.",
       "disposition": "next_cycle"
     }
   ],
