@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2026-12-09T09:36:10-05:00",
+  "snapshot_date": "2026-12-09",
+  "candidate_sha256": "c7931b435e4b8102dbea9525bd597cca74cc4bed40ebfb2d313f802d662b455f",
+  "verdict": "APPROVED",
+  "executive_summary": "Independent six-check review of the 9 Dec 2026 09:12:19 ET pre-decision freeze (candidate c7931b43). The frozen bytes hash exactly to candidate.sha256, canonical(content) equals data/current.json, structural-flags.json is [], publish.py --check reports a valid structure with no flags, and origin/main carries operator stage ef4a86b. Official policy reproduces on the primaries: the Fed held 3-3/4 to 4 percent on 28 Oct by a 10-2 vote with Cook and Hammack preferring +1/4 and meets 8-9 Dec with the SEP (statement 14:00 ET); the BoC raised 25bp to 2.50 percent on 28 Oct and its 9 Dec announcement is still listed as 'to come at 9:45 ET' at review time. Pricing reproduces exactly 23 minutes after the frozen stamp: both Kalshi ladders still print H25 0.98/0.99, H0 0.01/0.02 and every tail 0.00/0.01 (raw mid sum 1.015), normalizing to 97.54 percent hike / 1.48 hold / 0.99 cut, the same three legs in both books because both sit on one-cent granularity; BlueGamma prints 100 percent hike with +31bp from 3.88 percent (Fed, as of 09 Dec) and 100 percent hike with +29bp from 2.50 percent (BoC), matching the notes word for word, and Polymarket has only drifted under 1.1pp per bucket after its frozen 14:04Z prints. Every driver verifies on its primary: BEA Oct PCE (core +0.3 m/m, +3.3 y/y), the 28 Oct minutes ('almost all participants' judged further increases likely appropriate), ISM services 55.8 (orders 61.9, prices 68.5), BLS November (-6,000; 4.0 percent; +0.2/+3.0 percent; 78k of downward revisions), Macklem's 24 Nov speech ('second-round effect of the oil shock will add to inflation persistence'), StatCan October CPI (3.1 percent headline matching September, 2.0 ex-energy after 2.1), Q3 GDP (+0.5 percent q/q, 2.2 annualized, Q2 revised 0.8 to 1.0) and the November LFS (+24,000 total, +47,000 full-time, -23,000 part-time, 6.4 percent). boc-h1's numeric validation is exact on Kalshi candlesticks (0.53/0.54 at 12:00 ET to 0.80/0.82 at 13:00 ET, 5,569.72 contracts). The 7 Dec majors are fixed (boc-h4 previous 3.1 percent, boc-h5 Q2 +0.8 percent revised to 1.0), and the carried minors are either fixed or downgraded as noted. Remaining items are three minor audit-label blemishes; all six checks pass and no critical or major finding remains.",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "pass",
+    "drivers": "pass",
+    "market_validation": "pass",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "minor",
+      "field": "drivers.fed.hawkish[2].data.previous",
+      "issue": "fed-h6 records October manufacturing PMI as 55.0 in data.previous, but 55.0 was the November consensus; ISM reports October manufacturing at 55.5 and November at 55.4 (-0.1pt). The services leg (October 54.5) and the card's actual, direction and weight are unaffected, so this is an audit-field fix for the next cycle.",
+      "evidence": "ISM Manufacturing PMI November 2026, https://ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november (fetched 2026-12-09T14:32Z): 'The Manufacturing PMI registered 55.4 percent in November, 0.1 percentage point lower than the October figure of 55.5 percent'; First Trust, https://ftportfolios.com/Commentary/EconomicResearch/2026/12/1/the-ism-manufacturing-index-ticked-down-to-55.4-in-november: '55.4 in November, beating the consensus expected 55.0'. Candidate fed-h6 data.previous 'Oct Services 54.5, Mfg 55.0'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "consensus.boc.source_url",
+      "issue": "The BoC consensus names 'Reuters poll & FxStreet' but links kitco.com, which republishes the Reuters wire, without a 'via Kitco' label. The underlying 24/30 poll and the 2.75% target verify on that page, so this is a source-label fix only; the Fed row's equivalent 'via Investing.com' label was fixed this round and should be mirrored here.",
+      "evidence": "Candidate consensus.boc.source 'Reuters poll & FxStreet', source_url https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year. Fetched 2026-12-09T14:29Z: 'A majority of economists, 24 of 30, expected a hike in the overnight rate to 2.75% on December 9' (Reuters wire carried by Kitco).",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "betting.fed[0].probabilities",
+      "issue": "Polymarket's Fed book moved after the frozen 14:04:31Z print: hike 98.00 -> 98.75, hold 2.00 -> 0.95, cut 0.00 -> 0.30 at 14:24:31Z. Every bucket moved at or under 1.1pp on a venue timestamp 20 minutes later than the snapshot, so this is post-snapshot repricing, not a reading error; next cycle re-pull at the latest as_of and record the capture time.",
+      "evidence": "Candidate betting.fed[0] as_of 2026-12-09T14:04:31.978545Z, probabilities 0.98/0.02/0.00. https://gamma-api.polymarket.com/events?slug=fed-decision-in-december-20260729232808632 fetched 2026-12-09T14:27Z: hike25 0.9805 + hike50 0.007 = 98.75, hold 0.0095, cut25 0.0015 + cut50 0.0015 = 0.30; market updatedAt 2026-12-09T14:24:31.922156Z, event updatedAt 2026-12-09T14:24:43Z.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "betting.boc[0].probabilities",
+      "issue": "Polymarket's BoC book moved after the frozen 14:04:31Z print: hike 98.00 -> 98.50, hold 2.00 -> 1.60, cut 0.00 -> 0.10 at 14:26:32Z. Sub-1pp per bucket on a later venue timestamp, so post-snapshot repricing; next cycle re-pull at the latest as_of.",
+      "evidence": "Candidate betting.boc[0] as_of 2026-12-09T14:04:31.978545Z, probabilities 0.98/0.02/0.00. https://gamma-api.polymarket.com/events?slug=bank-of-canada-decision-in-december-20260908230600011 fetched 2026-12-09T14:27Z: hike25 0.9845 + hike50 0.0005 = 98.50, hold 0.016, cuts 0.0005+0.0005 = 0.10; market updatedAt 2026-12-09T14:26:32.082226Z.",
+      "disposition": "next_cycle"
+    }
+  ],
+  "flags_dispositioned": []
+}
