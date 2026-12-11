@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2026-12-11T09:36:03-05:00",
+  "snapshot_date": "2026-12-11",
+  "candidate_sha256": "a9b0057375271b1f7545daf64b61359186988704b4f466d09a55ca9ed74ee362",
+  "verdict": "APPROVED",
+  "executive_summary": "Independent six-check review of the 11 Dec 2026 09:15:44 ET refresh (candidate a9b00573). The frozen bytes hash exactly to candidate.sha256, are byte-identical to data/current.json, structural-flags.json is [], the worktree is clean, and publish.py --check reports a valid structure with no flags. Official policy reproduces on the primaries: the FOMC raised the target range 25bp to 4.00-4.25% on a 12-0 vote at 14:00 ET on 9 Dec with the December SEP (2027 median 4.6% from 4.1%, central tendency 4.6-4.9%, 2027 core PCE 2.7% from 2.5%, GDP 2.9/2.5, unemployment 4.1/4.2), after holding 3.75-4.00% on 28 Oct on a 10-2 vote with Cook and Hammack preferring +25bp; the BoC raised the overnight rate 25bp to 2.75% (Bank Rate 3.00%, deposit 2.70%) at 09:45 ET on 9 Dec, citing 2.2% Q3 growth, 2.4% over the first three quarters after revisions, less slack, October CPI at 3.1% (2.2% ex-gasoline), elevated producer and import prices and a Q4 tariff drag on exports. Next meetings verify as 27 Jan 2027 for both (FOMC 26-27 Jan; BoC 27 Jan with MPR). Pricing reproduces to the basis point at the frozen stamps and still matches at 09:35 ET, so this is reproduction, not post-snapshot drift: Kalshi Fed mids 0.645/0.335/0.025/0.005/0.005 (raw sum 1.015) normalize to 66.01/33.00/0.99 and BoC 0.735/0.255/0.015/0.015/0.015 (raw sum 1.035) to 26.09/71.01/2.90; Polymarket at 14:25Z prints 67.6/31.5/1.8 and 24.2/73.5/2.9 versus the frozen 67/31/2 and 24/73/3; BlueGamma SOFR OIS 58% hike/42% hold and CORRA OIS 24% hike/76% hold reproduce, including the disclosed 2.50% stale BoC anchor, and are correctly excluded from the score rather than averaged. November CPI (BLS, 10 Dec 08:30 ET) prints -0.1% m/m, 3.7% y/y, core +0.2% m/m and 2.9% y/y, exactly the FxStreet consensus carried in data.forecast, so the fed-d1 card, its zero surprise points and 'matching consensus' all verify. Scores recompute exactly: Fed drivers +7.0 (effective +7.0), market 5.98, composite 6.49; BoC drivers +4.0, market 1.81, composite 2.91. Calendar dates verify (StatCan Nov CPI 14 Dec, BLS PPI 15 Dec, Census advance retail 16 Dec, FOMC 26-27 Jan, BoC 27 Jan). Remaining items are four minor audit-note blemishes (a pre-decision bank-view article labelled post-decision with as_of two days late, a cross-venue max bucket gap understated at 1.0pp when its own figures give 2.0pp, two raw five-leg sums that do not add up, and two 'previous price' labels pointing at earlier prints without dates); none changes a dashboard number, a driver weight or a composite score.",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "pass",
+    "drivers": "pass",
+    "market_validation": "pass",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "minor",
+      "field": "consensus.boc.poll_summary",
+      "issue": "The summary opens 'Post-decision bank views split' and dates the entry as_of 2026-12-10, but the cited Canadian Mortgage Trends piece is a pre-decision preview published 7 Dec 2026 18:20 ET and last modified 8 Dec 2026; its text says the decision 'lands Wednesday at 9:45 a.m. ET'. The named calls themselves reproduce (CIBC and National Bank see a January pause, Scotiabank three quarter-point hikes to March, RBC two more after December) so economist_call 'split' stands; the timing label and as_of are wrong. This is the third consecutive round with a minor on this field, so fix it rather than re-word it.",
+      "evidence": "https://www.canadianmortgagetrends.com/2026/12/economists-expect-a-bank-of-canada-hike-wednesday-then-what/ fetched 2026-12-11T14:40Z: 'Published December 7, 2026 6:20 PM... Last modified: December 8, 2026'; 'The Bank is widely expected to raise its policy rate to 2.75%... should give the Bank room to hold in January... Scotiabank's Derek Holt... quarter-point hikes in December, January and March... RBC also has two more increases pencilled in after December'. Candidate: consensus.boc.poll_summary 'Post-decision bank views split: CIBC and National Bank see a January pause...'; consensus.boc.as_of '2026-12-10'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.fed.pricing.note",
+      "issue": "The note says the Polymarket cross-check has a 'max bucket gap 1.0pp', but against its own quoted Polymarket split (67/31/2) the hold buckets differ by 2.0pp (33.00 versus 31.00); the Fed side understates the cross-venue gap by half. The Kalshi probabilities themselves are exact.",
+      "evidence": "Candidate meetings.fed.pricing.probabilities 0.660099/0.330049/0.009852 and note 'Polymarket cross-check 67% / 31% / 2% ... (max bucket gap 1.0pp)'. Gaps: |33.00-31| = 2.00pp, |66.01-67| = 0.99pp, |0.99-2| = 1.01pp. Live gamma-api feed at 2026-12-11T14:25:50Z prints 25bp 0.665 + 50+ 0.0115 = 67.65 hike, 0.315 hold, 0.018 cut.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "betting.fed[0].note, betting.boc[0].note",
+      "issue": "Both notes quote a raw five-leg sum that does not equal the five legs listed in the same sentence: Fed legs 0.655+0.02+0.31+0.01+0.01 = 1.005, not 1.0095; BoC legs 0.225+0.015+0.73+0.02+0.01 = 1.000, not 1.007. The normalized probabilities are right, so this is a transcription/rounding inconsistency rather than a data error, but the audit note should add up.",
+      "evidence": "Candidate betting.fed[0].note 'Raw five-leg sum 1.0095 before normalization: 25bp increase 0.655, 50+ increase 0.02, no change 0.31, 25bp decrease 0.01, 50+ decrease 0.01'; betting.boc[0].note 'Raw five-leg sum 1.007 ... 0.225, 0.015, 0.73, 0.02, 0.01'. Live gamma-api at 14:25:50Z: Fed 0.665/0.0115/0.315/0.0095/0.0085 = 1.0095 (the unrounded venue numbers add to the stated sum; the rounded legs do not).",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.fed.dovish[0].market_validation",
+      "issue": "'0.640 last vs 0.710 previous price (11 Dec)' dates a 10 Dec print to 11 Dec: the Kalshi +25bp leg never traded at 0.71 on 11 Dec (its 11 Dec band is 0.63-0.66). More importantly the sequence is inverted - the leg rose from 0.66 to 0.74 in the two hours after the 08:30 ET CPI print and only gave it back later in the session, so 'the soft monthly pace trimmed January hike odds' describes the following drift, not the release reaction. The card's -2 weight and the 0.645 current level stand; reword to 'gave back the post-CPI pop' and date each leg.",
+      "evidence": "Kalshi candlesticks KXFEDDECISION-27JAN-H25 (fetched 2026-12-11T14:30Z): 2026-12-10T13:00Z close 0.66, 14:00Z close 0.71, 15:00Z close 0.74; 2026-12-11T14:00Z close 0.64, 15:00Z close 0.65. Polymarket 25bp token: 2026-12-10T13:00Z 0.695, 14:00Z 0.705, 20:00Z 0.685, 2026-12-11T14:00Z 0.665.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.boc.hawkish[0].market_validation",
+      "issue": "'Kalshi Jan-27 HOLD leg 0.790 previous price to 0.735 last (11 Dec)' pairs a 9 Dec evening print with an 11 Dec mid without saying so; the 11 Dec HOLD band has been 0.73/0.74 all session and 0.79 is the 9 Dec 18:00 ET close, not the prior session's close (10 Dec closed 0.73-0.75). The direction and level are right; date the two legs explicitly.",
+      "evidence": "Kalshi candlesticks KXCBDECISIONCANADA-27JAN27-HOLD (fetched 2026-12-11T14:30Z): 2026-12-09T23:00Z close 0.79; 2026-12-10T23:00Z close 0.73; 2026-12-11T14:00Z and 15:00Z bid/ask 0.73/0.74 (mid 0.735). Candidate text as quoted.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.boc.pricing.note",
+      "issue": "Prior-round fix confirmed: the 9 Dec review flagged the '5c wide on 0.8k-2.5k contracts' sentence as non-reproducing; the new note states 1-cent legs and 2,279/2,426/449-671 contracts, which matches the live book exactly. The other 9 Dec minors (BlueGamma 3.88% quote, fed-h6 previous value) are also gone.",
+      "evidence": "Kalshi KXCBDECISIONCANADA-27JAN27 at 2026-12-11T14:30Z: HOLD 0.73/0.74, H25 0.25/0.26, H25P/C25/C25P 0.01/0.02 (all 1c); volume_fp 2278.93 / 2425.88 / 619.25 / 670.98 / 448.64. Candidate note: 'All five legs are 1 cent wide; the book is thin (2,279 contracts on HOLD, 2,426 on H25, 449-671 on the tails)'.",
+      "disposition": "fixed"
+    }
+  ],
+  "flags_dispositioned": []
+}
