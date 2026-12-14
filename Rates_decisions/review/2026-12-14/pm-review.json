@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2026-12-14T09:39:10-05:00",
+  "snapshot_date": "2026-12-14",
+  "candidate_sha256": "8f06145d6a0001bbae28527ec88f978afbeab73cc52b75a8b9822e4fcd119bac",
+  "verdict": "REVISE",
+  "executive_summary": "Independent six-check review of the 14 Dec 2026 09:19:57 ET refresh (candidate 8f06145d), which replaces the 11 Dec APPROVED package. The frozen bytes hash exactly to candidate.sha256, equal data/current.json, structural-flags.json is [] and the worktree is clean; publish.py --check reports a valid structure with no flags. Verdict REVISE on two pricing-section statements that do not reproduce. (1) meetings.boc.pricing.note and notes report 'BlueGamma CORRA OIS prints 20% hike / 80% hold ... its +5bp move overstates hike odds versus Kalshi by 9.2pp'; the page, at its own as_of 2026-12-14T14:13:30Z (09:13:30 ET, 6.5 minutes before the freeze), prints 88% hold / 12% hike with a +3bp move from a stale 2.50% anchor, so the gap is -1.2pp (BlueGamma slightly BELOW Kalshi's 10.84% hike), not +9.2pp; because the page as_of precedes the candidate as_of this is a misread, not post-snapshot repricing. (2) drivers.fed.dovish[0].market_validation puts the +25bp leg at '0.64 at the 11 Dec close' (11 Dec closed 0.72; 0.64 was the 11 Dec 09:00 ET / 10 Dec close print) and describes 0.755 on 14 Dec as 'after the post-CPI pop fully faded', which contradicts the same document's 78.17% hike pricing and the 0.74 post-print high. Everything scored verifies on the primaries: FOMC raised the target range 25bp to 4.00-4.25% on a 12-0 vote on 9 Dec at 14:00 ET with the December SEP (2027 median 4.6% from 4.1%, central tendency 4.6-4.9%, 2027 core PCE 2.7% from 2.5%, GDP 2.9/2.5, unemployment 4.1/4.2); BoC raised to 2.75% (Bank Rate 3.00%, deposit 2.70%) on 9 Dec citing 2.2% Q3 growth, 2.4% over the first three quarters after revisions, less slack, October CPI 3.1% (2.2% ex-gasoline), elevated producer and import prices and a Q4 tariff drag; StatCan's 14 Dec November CPI prints 2.4% y/y (from 3.1%), -0.6% m/m (largest fall since Dec 2022), 2.0% ex-gasoline, CPI-median 2.0%, CPI-trim 1.7%, against a 2.6% Reuters-poll consensus; BLS November CPI prints -0.1% m/m, 3.7% y/y, core +0.2% m/m and 2.9% y/y. Pricing reproduces exactly at the frozen stamps and again at 09:28 ET: Kalshi Fed H25 0.755 / H26 0.015 / H0 0.205 / C25 0.005 / C26 0.005 (sum 0.985 -> 78.17/20.81/1.02) and BoC HOLD 0.895 / H25 0.105 (sum 1.015 -> 10.84/88.18/0.99); Polymarket at 14:27:50Z prints 77.53/21.19/1.28 and 11.28/87.48/1.24 versus the frozen 77.50/21.21/1.28 and 11.28/87.48/1.24; BlueGamma SOFR 74% hike, +18bp, 3.88% anchor reproduces. Drivers, consensus, calendar and scores recompute: Fed drivers +7 (effective +7), market 7.27, composite 7.13, band strong hike lean; BoC +2, 0.78, 1.39, band hold; calendar dates (PPI 15 Dec 08:30, Macklem speech 15 Dec 14:35, retail sales 16 Dec 08:30, FOMC 27 Jan 14:00, BoC 27 Jan 09:45) all confirm on primaries; the CNBC survey (29 respondents, two-thirds, 2027 year-end 4.3%) and the Canadian Mortgage Trends calls (CIBC and National Bank pause, Scotiabank three hikes to March, RBC two more) verify. Zero structural flags, so nothing to disposition; no escalation (no field carried a major in the two prior rounds).",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "fail",
+    "drivers": "pass",
+    "market_validation": "fail",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "major",
+      "field": "meetings.boc.pricing.note, notes",
+      "issue": "The BlueGamma CORRA cross-check is misquoted by 8pp and the conclusion drawn from it is inverted. Candidate says the page 'prints 20% hike / 80% hold (as of 14 Dec 2026)' with a '+5bp move' that 'overstates hike odds versus Kalshi by 9.2pp'. The page at its own as_of prints 88% hold / 12% hike, +3bp, from the stale 2.50% anchor, so the gap to Kalshi's 10.84% hike is -1.2pp (BlueGamma slightly below Kalshi), not +9.2pp. The page's as_of (2026-12-14T14:13:30Z = 09:13:30 ET) precedes the candidate's 09:19:56 ET stamp, so this is a reading error, not post-snapshot repricing. The same wrong figure and gap are repeated in notes ('CORRA OIS 20% ... explaining its 9.2pp hike gap').",
+      "evidence": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-canada-interest-rate-forecast fetched 2026-12-14T14:29Z: 'As of <time dateTime=\"2026-12-14T14:13:30\">14 Dec 2026</time>, overnight index swap pricing implies a 88% probability the Bank of Canada holds at the 27 Jan 2027 rate announcement, with a market-implied move of +3 bp from the current overnight rate of 2.50%'; badges Hike 12% / Hold 88% / Cut 0%; 'Last update: 11 Dec 2026'. Candidate meetings.boc.pricing.note: 'BlueGamma CORRA OIS prints 20% hike / 80% hold (as of 14 Dec 2026) but still anchors a 2.50% overnight rate ... its +5bp move overstates hike odds versus Kalshi by 9.2pp'; notes: 'CORRA OIS 20% ... explaining its 9.2pp hike gap'. The 11 Dec candidate itself recorded CORRA at 24% hike / 76% hold, so the 20/80 figure reproduces no reading.",
+      "disposition": "must_fix"
+    },
+    {
+      "severity": "major",
+      "field": "drivers.fed.dovish[0].market_validation",
+      "issue": "The CPI card's market path carries a wrong print date and then contradicts the document's own pricing. '0.64 at the 11 Dec close' is wrong: the Kalshi +25bp leg closed 11 Dec at 0.72; 0.64 was the 11 Dec 09:00 ET print and the 10 Dec close (0.63). The closing clause '0.755 mid at 09:14 ET on 14 Dec after the post-CPI pop fully faded' is self-contradictory: 0.755 is above the 0.74 post-print high and the pricing block records hike odds at 78.17% versus 66.01% on 11 Dec, i.e. the pop has not faded at all. This is the third consecutive round this field has appeared with a mis-dated or inverted Kalshi leg; the 11 Dec review asked for dated legs and a 'gave back the post-CPI pop' wording, and the rewrite got both dates wrong.",
+      "evidence": "Kalshi candlesticks KXFEDDECISION-27JAN-H25 fetched 2026-12-14T14:26Z: 2026-12-10 08:00 ET close 0.66, 10:00 ET 0.74, 19:00 ET 0.63; 2026-12-11 09:00 ET 0.64, 12:00 ET 0.67, 14:00 ET 0.69, 15:00 ET 0.73, 16:00 ET 0.74, 23:00 ET close 0.72; 2026-12-12 13:00 ET 0.76; 2026-12-14 09:00 ET 0.76, 10:00 ET 0.75 (live book 0.75/0.76). Candidate meetings.fed.pricing.probabilities.hike 0.781726 versus the 11 Dec candidate's 0.660099.",
+      "disposition": "must_fix"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.fed.pricing.note",
+      "issue": "The path sentence pairs the wrong timestamp with the right move: '0.64 (11 Dec 12:00 ET) to 0.73/0.74 (16:00 ET)'. The 12:00 ET candle closed 0.67; 0.64 was the 11 Dec 09:00 ET print (10 Dec close 0.63). The end points (0.73 at 15:00, 0.74 at 16:00) and 'held 0.75-0.76 into 14 Dec' do reproduce.",
+      "evidence": "Kalshi KXFEDDECISION-27JAN-H25 candlesticks fetched 2026-12-14T14:26Z: 2026-12-11 09:00 ET 0.64, 12:00 ET 0.67, 15:00 ET 0.73, 16:00 ET 0.74; 2026-12-14 09:00 ET 0.76, 10:00 ET 0.75.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.boc.dovish[0].data.previous",
+      "issue": "October core average is quoted as 2.0% but StatCan Table 4 prints CPI-median 2.0% and CPI-trim 1.8% for October, a two-measure average of 1.9%; the November card's own basis (median 2.0, trim 1.7) averages 1.85. Either state the two measures separately or use 1.9%.",
+      "evidence": "https://www150.statcan.gc.ca/n1/daily-quotidien/261116/t004a-eng.htm (October 2026 release) fetched 2026-12-14T14:33Z: CPI-median y/y 2.0%, CPI-trim y/y 1.8%. Candidate: 'previous: Oct 3.1% y/y, +0.2% m/m; core average 2.0%'. Headline 3.1% y/y and +0.2% m/m verify on https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.boc.dovish[0].market_validation",
+      "issue": "The bond leg is second-hand and slightly off the primary series: '2-year Canada yield -6.6bp to 3.110% after the release (Reuters)'. The BoC benchmark 2-year closed 3.15% on 11 Dec (3.19% on 10 Dec, 3.23% on 9 Dec), so a 3.110% print is -4bp; the -6.6bp move implies a 3.176% reference the primary series does not show. Label as via Reuters and date the observation.",
+      "evidence": "https://www.bankofcanada.ca/valet/observations/BD.CDN.2YR.DQ.YLD/json?start_date=2026-12-08 fetched 2026-12-14T14:31Z: 2026-12-09 3.23, 2026-12-10 3.19, 2026-12-11 3.15 (latest observation; no 14 Dec print yet). Candidate text as quoted.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.boc.dovish[0].data.forecast",
+      "issue": "The headline consensus (2.6% y/y, versus 3.1% prior) reproduces on Reuters-poll coverage, but the '-0.4% m/m' and 'CPI-trim 1.9%' legs could not be reproduced from any reachable source, and the attribution is a bare '(Reuters poll)' rather than a via-labelled, linked citation. Keep the 2.6% and either source the other two or drop them.",
+      "evidence": "Reuters poll as carried by advisor.ca / investmentexecutive.com ('Economists polled by Reuters expect an annual inflation rate of 2.6% in November, down from 3.1% in October, according to LSEG Data & Analytics'), retrieved 2026-12-14T14:37Z via search; advisor.ca returns 403 to direct fetch, reuters.com unreachable. Candidate: 'forecast: 2.6% y/y, -0.4% m/m (Reuters poll); CPI-trim 1.9%'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "consensus.boc.poll_summary, meeting.boc.pricing.note, betting notes",
+      "issue": "Prior-round fixes confirmed against the new bytes: the 11 Dec minor on this field (entry labelled post-decision with as_of 2026-12-10 for a 7-8 Dec pre-decision preview) is fixed - the text now reads 'Pre-decision bank views (published 7 Dec, updated 8 Dec)' with as_of 2026-12-08, and the named calls verify; the Fed 'max bucket gap 1.0pp' is now 0.7pp and reproduces; both betting notes' five-leg sums now add up (Fed 1.0135, BoC 1.006); boc-h1's validation legs are now dated.",
+      "evidence": "https://www.canadianmortgagetrends.com/2026/12/economists-expect-a-bank-of-canada-hike-wednesday-then-what/ fetched 2026-12-14T14:32Z: published 2026-12-07T18:20-05:00, modified 2026-12-08T11:48-05:00; CIBC (Grantham) 'should give the Bank room to hold in January'; National Bank (Schleich, Currie) 'a January pause is likelier than markets imply'; Scotiabank (Holt) 'quarter-point hikes in December, January and March'; 'RBC also has two more increases pencilled in after December'. Candidate betting.fed[0].note legs 0.7750+0.0105+0.2150+0.0065+0.0065 = 1.0135; BoC 0.1100+0.0035+0.8800+0.0065+0.0060 = 1.006. Gap check: Fed |78.17-77.50| 0.67, |20.81-21.21| 0.40, |1.02-1.28| 0.26; BoC |10.84-11.28| 0.44, |88.18-87.48| 0.70, |0.99-1.24| 0.25.",
+      "disposition": "fixed"
+    }
+  ],
+  "flags_dispositioned": []
+}
