@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-14T09:19:57-05:00",
-  "snapshot_date": "2026-12-14",
+  "as_of": "2026-12-16T09:16:08-05:00",
+  "snapshot_date": "2026-12-16",
   "version": 1,
   "timezone": "America/Toronto",
   "meetings": {
@@ -17,18 +17,18 @@
       },
       "pricing": {
         "probabilities": {
-          "hike": 0.781726,
-          "hold": 0.208122,
-          "cut": 0.010152
+          "hike": 0.79602,
+          "hold": 0.19403,
+          "cut": 0.00995
         },
         "probability_status": "available",
         "implied_rate_before": 4.125,
-        "implied_rate_after": 4.32,
+        "implied_rate_after": 4.324,
         "source": "Kalshi Jan-27 FOMC ladder (KXFEDDECISION-27JAN)",
         "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXFEDDECISION-27JAN",
-        "as_of": "2026-12-14T09:19:56-05:00",
+        "as_of": "2026-12-16T09:16:07-05:00",
         "observable_proxy": null,
-        "note": "January 27, 2027 ladder, fetched live. Normalized mids (raw sum 0.985): H25 0.755, H26 0.015, H0 0.205, C25 0.005, C26 0.005 -> 78.17% hike / 20.81% hold / 1.02% cut. Expected move +19.5bp from the 4.125% mid-point. Polymarket cross-check 78% / 21% / 1% at 2026-12-14T14:17:50.380224Z (max bucket gap 0.7pp). BlueGamma SOFR OIS prints 74% hike / 26% hold (as of 14 Dec 2026; forward-path last update 11 Dec 2026) but measures its +18bp move from a stale 3.88% funds anchor set before the Dec 9 hike; the 4.2pp hike gap is disclosed, not averaged. Kalshi is primary: second-stamped response and H25 volume 1.12M contracts with 662k open interest. The +25bp leg moved 0.64 (11 Dec 12:00 ET) to 0.73/0.74 (16:00 ET) and held 0.75-0.76 into 14 Dec."
+        "note": "January 27, 2027 ladder, fetched live. Normalized mids (raw sum 1.005): H25 0.785, H26 0.015, H0 0.195, C25 0.005, C26 0.005 -> 79.60% hike / 19.40% hold / 1.00% cut. Expected move +19.9bp from the 4.125% mid-point (implied 4.324%). Polymarket cross-check 78% / 20% / 1% at 2026-12-16T14:11:14.884246Z (max bucket gap 1.1pp). BlueGamma SOFR OIS prints 66% hike / 34% hold (page as of 16 Dec 2026; last update 15 Dec 2026) but measures its +17bp move from a 3.88% funds anchor set before the December 9 hike; the 13.6pp hike gap is disclosed, not averaged. Kalshi is primary: second-stamped response and H25 volume 1.40M contracts with 762k open interest. The +25bp leg moved 0.665 (10 Dec 08:29 ET) to 0.735 (10:00 ET), then 0.645 at 09:00 ET on 11 Dec and 0.72/0.74 at the 11 Dec close; it traded 0.775-0.805 on 15 Dec and held 0.78/0.79 into 16 Dec."
       }
     },
     "boc": {
@@ -44,18 +44,18 @@
       },
       "pricing": {
         "probabilities": {
-          "hike": 0.108374,
-          "hold": 0.881773,
-          "cut": 0.009852
+          "hike": 0.164103,
+          "hold": 0.825641,
+          "cut": 0.010256
         },
         "probability_status": "available",
         "implied_rate_before": 2.75,
-        "implied_rate_after": 2.775,
+        "implied_rate_after": 2.788,
         "source": "Kalshi Jan-27 BoC ladder (KXCBDECISIONCANADA-27JAN27)",
         "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXCBDECISIONCANADA-27JAN27",
-        "as_of": "2026-12-14T09:19:56-05:00",
+        "as_of": "2026-12-16T09:16:07-05:00",
         "observable_proxy": null,
-        "note": "January 27, 2027 ladder, fetched live. Normalized mids (raw sum 1.015, 1.5% overround): HOLD 0.895, H25 0.105, H25P 0.005, C25 0.005, C25P 0.005 -> 10.84% hike / 88.18% hold / 0.99% cut. Expected move +2.5bp from 2.75%. Polymarket cross-check 11% / 87% / 1% at 2026-12-14T14:17:50.380224Z (max bucket gap 0.7pp). BlueGamma CORRA OIS prints 20% hike / 80% hold (as of 14 Dec 2026) but still anchors a 2.50% overnight rate, pre-Dec 9, so its +5bp move overstates hike odds versus Kalshi by 9.2pp; disclosed, not averaged. The book is thin and wide: HOLD 0.89/0.90 (19,685 contracts), H25 0.09/0.12 (5,536), tails 0.00/0.01."
+        "note": "January 27, 2027 ladder, fetched live. Normalized mids (raw sum 0.975, 2.5% under-round): HOLD 0.805, H25 0.155, H25P 0.005, C25 0.005, C25P 0.005 -> 16.41% hike / 82.56% hold / 1.03% cut. Expected move +3.9bp from 2.75% (implied 2.788%). Polymarket cross-check 16% / 83% / 1% at 2026-12-16T14:15:13.896804Z (max bucket gap 0.0pp). BlueGamma CORRA OIS prints 16% hike / 84% hold (page as of 16 Dec 2026; last update 15 Dec 2026), its +4bp move still measured from a stale 2.50% overnight-rate anchor set before the December 9 hike; its hike print now sits 0.4pp from Kalshi, disclosed, not averaged. Book is thin and wide: HOLD 0.80/0.81 (28,320 contracts), H25 0.15/0.16 (24,944), tails 0.00/0.01."
       }
     }
   },
@@ -66,15 +66,15 @@
         "event_slug": "fed-decision-in-january-20260729233815502",
         "event_url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
         "probabilities": {
-          "cut": 0.0128,
-          "hold": 0.2121,
-          "hike": 0.775
+          "cut": 0.011,
+          "hold": 0.2041,
+          "hike": 0.785
         },
         "status": "available",
-        "as_of": "2026-12-14T14:17:50.380224Z",
-        "volume": "$14.4M",
-        "liquidity": "$2.0M",
-        "note": "January 27, 2027 FOMC event, post-decision. Outcome-price basis; oldest venue price timestamp 2026-12-14T14:17:50.380224Z, event updatedAt 2026-12-14T14:18:00.075815Z; not an order-book midpoint. Venue mids: 25bp increase 0.7750, 50+ increase 0.0105, no change 0.2150, 25bp decrease 0.0065, 50+ decrease 0.0065 (raw sum 1.0135); normalized 1.28/21.21/77.50 cut/hold/hike."
+        "as_of": "2026-12-16T14:11:14.884246Z",
+        "volume": "$18.3M",
+        "liquidity": "$1.9M",
+        "note": "January 27, 2027 FOMC event, post-decision. Outcome-price basis; oldest venue price timestamp 2026-12-16T14:11:14.884246Z, event updatedAt 2026-12-16T14:11:28.812846Z; not an order-book midpoint. Venue mids: 25bp increase 0.7750, 50+ increase 0.0135, no change 0.2050, 25bp decrease 0.0045, 50+ decrease 0.0065 (raw sum 1.0045); normalized 1.10/20.41/78.50 cut/hold/hike."
       }
     ],
     "boc": [
@@ -83,40 +83,40 @@
         "event_slug": "bank-of-canada-decision-in-january-2027",
         "event_url": "https://polymarket.com/event/bank-of-canada-decision-in-january-2027",
         "probabilities": {
-          "cut": 0.0124,
-          "hold": 0.8748,
-          "hike": 0.1128
+          "cut": 0.0101,
+          "hold": 0.8254,
+          "hike": 0.1646
         },
         "status": "available",
-        "as_of": "2026-12-14T14:17:50.380224Z",
-        "volume": "$40.9k",
-        "liquidity": "$18.9k",
-        "note": "January 27, 2027 BoC event, post-decision. Outcome-price basis; oldest venue price timestamp 2026-12-14T14:17:50.380224Z, event updatedAt 2026-12-14T14:18:00.075815Z; not an order-book midpoint. Venue mids: 25bp increase 0.1100, 50+ increase 0.0035, no change 0.8800, 25bp decrease 0.0065, 50+ decrease 0.0060 (raw sum 1.006); normalized 1.24/87.48/11.28 cut/hold/hike. Thin book."
+        "as_of": "2026-12-16T14:15:13.896804Z",
+        "volume": "$46.4k",
+        "liquidity": "$28.7k",
+        "note": "January 27, 2027 BoC event, post-decision. Outcome-price basis; oldest venue price timestamp 2026-12-16T14:15:13.896804Z, event updatedAt 2026-12-16T14:15:26.031148Z; not an order-book midpoint. Venue mids: 25bp increase 0.1600, 50+ increase 0.0035, no change 0.8200, 25bp decrease 0.0050, 50+ decrease 0.0050 (raw sum 0.9935); normalized 1.01/82.54/16.46 cut/hold/hike. Thin book."
       }
     ]
   },
   "consensus": {
     "fed": {
-      "economist_call": "split",
-      "expected_rate": null,
-      "expected_rate_label": "n/a (no January-specific call)",
+      "economist_call": "hike",
+      "expected_rate": 4.375,
+      "expected_rate_label": "4.25-4.50% (+25bp)",
       "poll_probabilities": null,
       "call_share": null,
-      "poll_summary": "CNBC Fed Survey of 29 respondents (Dec 8): two-thirds see a follow-up hike in either January or March; 2027 year-end funds rate seen at 4.3%, so the January call is split.",
-      "source": "CNBC Fed Survey",
-      "source_url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-      "as_of": "2026-12-08"
+      "poll_summary": "Reuters factbox (Dec 16): most Wall Street brokerages expect the next 25bp hike as early as January; Goldman moved its final hike call to January.",
+      "source": "Investing.com (Reuters factbox)",
+      "source_url": "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5089590",
+      "as_of": "2026-12-16"
     },
     "boc": {
-      "economist_call": "split",
-      "expected_rate": null,
-      "expected_rate_label": "n/a (views split)",
+      "economist_call": "hold",
+      "expected_rate": 2.75,
+      "expected_rate_label": "2.75% (hold)",
       "poll_probabilities": null,
       "call_share": null,
-      "poll_summary": "Pre-decision bank views (published 7 Dec, updated 8 Dec): CIBC and National Bank expected a January pause; Scotiabank projected quarter-point hikes in December, January and March, with RBC two more after December.",
-      "source": "Canadian Mortgage Trends",
-      "source_url": "https://www.canadianmortgagetrends.com/2026/12/economists-expect-a-bank-of-canada-hike-wednesday-then-what/",
-      "as_of": "2026-12-08"
+      "poll_summary": "Wealth Professional (Dec 15): economists expect the Bank of Canada to hold at 2.75% on January 27; CIBC, TD, BMO, RBC and Desjardins see a hold.",
+      "source": "Wealth Professional",
+      "source_url": "https://www.wealthprofessional.ca/news/industry-news/economists-expect-bank-of-canada-hold-as-inflation-falls-to-24/394255",
+      "as_of": "2026-12-15"
     }
   },
   "drivers": {
@@ -196,6 +196,56 @@
             "surprise": 0,
             "total": 2
           }
+        },
+        {
+          "id": "fed-h4",
+          "title": "Williams: further tightening likely next year, inflation 2% in 2029",
+          "summary": "Further-tightening guidance from an FOMC leader keeps a January hike on the table.",
+          "published_at": "2026-12-15",
+          "observed_at": "2026-12-15",
+          "source": "New York Fed",
+          "source_url": "https://newyorkfed.org/newsevents/speeches/2026/wil261215",
+          "data": {
+            "actual": "Further tightening likely appropriate next year; 2% inflation seen in 2029",
+            "forecast": "n/a",
+            "previous": "Prior outlook: 2% inflation in 2028",
+            "delta_label": "2% inflation target pushed out to 2029"
+          },
+          "reason": "Williams said recent data show inflation trends are not yet moving in the desired direction while the economy is, if anything, strengthening. He projects inflation at 2.5% in 2027, 2.25% in 2028 and 2% only in 2029, assuming some further tightening next year. Goldman moved its final hike call to January from March.",
+          "market_validation": "Kalshi Jan-27 +25bp leg mid 0.775 (13:00 ET) to 0.805 (15:00 ET) on 15 Dec, 0.79 at the 16:00 ET bar; Goldman Sachs shifted its final hike call to January from March after Williams' remarks (Reuters, 16 Dec).",
+          "direction": 1,
+          "weight": 2,
+          "weight_breakdown": {
+            "deviation": 1,
+            "importance": 1,
+            "surprise": 0,
+            "total": 2
+          }
+        },
+        {
+          "id": "fed-h5",
+          "title": "November retail sales flat; control group +0.7% beats +0.4%",
+          "summary": "Resilient core spending supports the Committee's case for another rate increase in January.",
+          "published_at": "2026-12-16",
+          "observed_at": "2026-12-16",
+          "source": "US Census Bureau",
+          "source_url": "https://www.census.gov/retail/marts/www/marts_current.pdf",
+          "data": {
+            "actual": "Headline 0.0% m/m, +6.2% y/y; control group +0.7%; ex-autos 0.0%",
+            "forecast": "0.0% headline; +0.4% control (consensus)",
+            "previous": "Oct +0.3% (revised); control +0.4%",
+            "delta_label": "Control +0.3pp beat; headline in line"
+          },
+          "reason": "Headline sales were unchanged as gasoline station receipts fell 5.3% on cheaper pump prices. The control group rose 0.7% versus 0.4% expected and ex-autos held flat versus a 0.1% decline expected, pointing to firm underlying consumption after October's upward revision to 0.3%.",
+          "market_validation": "Kalshi Jan-27 +25bp leg held a 0.78/0.79 book (0.785 mid) before and through the 08:30 ET release on 16 Dec; no measurable repricing.",
+          "direction": 1,
+          "weight": 1,
+          "weight_breakdown": {
+            "deviation": 0,
+            "importance": 1,
+            "surprise": 0,
+            "total": 1
+          }
         }
       ],
       "dovish": [
@@ -214,7 +264,7 @@
             "delta_label": "In line; softer monthly pace"
           },
           "reason": "Energy costs drove the first negative monthly headline print, and core cooled to 0.2% from 0.3%, though the annual core rate rose to 2.9% on base effects. Both matched consensus, so the release removed an upside risk without reversing the above-target inflation trend.",
-          "market_validation": "Kalshi Jan-27 +25bp leg 0.66 before the 08:30 ET print on 10 Dec, 0.74 by 10:00 ET, 0.64 at the 11 Dec close; 0.755 mid at 09:14 ET on 14 Dec after the post-CPI pop fully faded.",
+          "market_validation": "Kalshi Jan-27 +25bp leg 0.665 mid at 08:29 ET before the 10 Dec print, 0.735 by 10:00 ET, then 0.645 mid at 09:00 ET on 11 Dec and 0.72/0.74 at the 11 Dec close (KXFEDDECISION-27JAN-H25).",
           "direction": -1,
           "weight": 2,
           "weight_breakdown": {
@@ -292,12 +342,12 @@
           "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
           "data": {
             "actual": "Headline 2.4% y/y, -0.6% m/m; ex-gasoline 2.0%; CPI-median 2.0%, CPI-trim 1.7%",
-            "forecast": "2.6% y/y, -0.4% m/m (Reuters poll); CPI-trim 1.9%",
-            "previous": "Oct 3.1% y/y, +0.2% m/m; core average 2.0%",
+            "forecast": "2.6% y/y (Reuters poll)",
+            "previous": "Oct 3.1% y/y, +0.2% m/m; CPI-median 2.0%, CPI-trim 1.8%",
             "delta_label": "0.2pp downside miss; largest monthly fall since Dec 2022"
           },
           "reason": "Gasoline prices fell 13.6% m/m and 12-month growth slowed to 11.1% from 30.9%, pulling headline inside the Bank's 1-3% control band. Both core measures now sit at or below 2%, weakening the case for a January hike.",
-          "market_validation": "Kalshi Jan-27 hike leg 0.26 on 11 Dec to 0.11 at 09:14 ET on 14 Dec; 2-year Canada yield -6.6bp to 3.110% after the release (Reuters).",
+          "market_validation": "Kalshi Jan-27 hike leg 0.265 mid on 11 Dec to 0.11 at 09:14 ET on 14 Dec; Bank of Canada 2-year benchmark yield 3.15% on 11 Dec, 3.14% on 14 Dec and 3.13% on 15 Dec (valet BD.CDN.2YR.DQ.YLD).",
           "direction": -1,
           "weight": 4,
           "weight_breakdown": {
@@ -339,68 +389,54 @@
   "total_score": {
     "calculation": "Decision Score = 0.50 * clamp(Drivers Effective, -10, +10) + 0.50 * Consensus Score. Drivers apply calendar-day decay (<=7d x1, 8-14d x0.75, 15-30d x0.5, >30d x0.25); Consensus = 0.65 * Market (average of Kalshi and Polymarket) + 0.35 * Economist.",
     "fed": {
-      "base_total": 7,
-      "effective_total": 7,
+      "base_total": 10,
+      "effective_total": 10,
       "driver_band": "strong hike lean",
-      "market_consensus_score": 7.27,
-      "economist_consensus_score": null,
-      "consensus_score": 7.27,
-      "composite_total": 7.13,
+      "market_consensus_score": 7.41,
+      "economist_consensus_score": 7.5,
+      "consensus_score": 7.44,
+      "composite_total": 8.72,
       "band": "strong hike lean"
     },
     "boc": {
       "base_total": 2,
       "effective_total": 2,
       "driver_band": "hold",
-      "market_consensus_score": 0.78,
-      "economist_consensus_score": null,
-      "consensus_score": 0.78,
-      "composite_total": 1.39,
+      "market_consensus_score": 1.22,
+      "economist_consensus_score": 0.0,
+      "consensus_score": 0.79,
+      "composite_total": 1.4,
       "band": "hold"
     }
   },
   "calendar": [
     {
-      "date_toronto": "2026-12-15",
-      "datetime_toronto": "2026-12-15T08:30:00-05:00",
-      "datetime_utc": "2026-12-15T13:30:00Z",
+      "date_toronto": "2026-12-17",
+      "datetime_toronto": "2026-12-17T08:30:00-05:00",
+      "datetime_utc": "2026-12-17T13:30:00Z",
       "date_only": false,
       "currency": "USD",
-      "event": "November Producer Price Index",
+      "event": "Philadelphia Fed Manufacturing Survey",
       "impact": "MEDIUM",
       "importance": 2,
-      "forecast": "-0.1% m/m; core +0.2% (FxStreet)",
-      "previous": "Oct core +0.3% m/m, +5.0% y/y",
-      "source": "BLS",
-      "source_url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+      "forecast": "12.0 (FxStreet)",
+      "previous": "6.3 (Nov)",
+      "source": "Federal Reserve Bank of Philadelphia",
+      "source_url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos"
     },
     {
-      "date_toronto": "2026-12-15",
-      "datetime_toronto": "2026-12-15T14:35:00-05:00",
-      "datetime_utc": "2026-12-15T19:35:00Z",
-      "date_only": false,
-      "currency": "CAD",
-      "event": "Macklem speech: financial stability in the age of AI",
-      "impact": "MEDIUM",
-      "importance": 2,
-      "forecast": "unverified",
-      "previous": "n/a",
-      "source": "Bank of Canada",
-      "source_url": "https://www.bankofcanada.ca/2026/12/speech-tiff-macklem-governor-december-15-2026/"
-    },
-    {
-      "date_toronto": "2026-12-16",
-      "datetime_toronto": "2026-12-16T08:30:00-05:00",
-      "datetime_utc": "2026-12-16T13:30:00Z",
+      "date_toronto": "2026-12-23",
+      "datetime_toronto": "2026-12-23T08:30:00-05:00",
+      "datetime_utc": "2026-12-23T13:30:00Z",
       "date_only": false,
       "currency": "USD",
-      "event": "November Retail Sales",
-      "impact": "MEDIUM",
-      "importance": 2,
-      "forecast": "0.0% m/m (FxStreet)",
-      "previous": "Oct +0.2% m/m; control group +0.6%",
-      "source": "US Census Bureau",
-      "source_url": "https://www.census.gov/retail/index.html"
+      "event": "Personal Income and Outlays, November 2026 (core PCE)",
+      "impact": "HIGH",
+      "importance": 3,
+      "forecast": "core PCE +0.2% m/m (consensus)",
+      "previous": "Oct core PCE +3.3% y/y",
+      "source": "BEA",
+      "source_url": "https://www.bea.gov/news/schedule"
     },
     {
       "date_toronto": "2027-01-27",
@@ -411,7 +447,7 @@
       "event": "BoC rate decision and Monetary Policy Report",
       "impact": "HIGH",
       "importance": 3,
-      "forecast": "Kalshi 10.8% hike / 88.2% hold (09:19 ET)",
+      "forecast": "Kalshi 16.4% hike / 82.6% hold (09:16 ET)",
       "previous": "2.75% (Dec 9 +25bp)",
       "source": "Bank of Canada",
       "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
@@ -425,11 +461,11 @@
       "event": "FOMC rate decision",
       "impact": "HIGH",
       "importance": 3,
-      "forecast": "Kalshi 78.2% hike / 20.8% hold (09:19 ET)",
+      "forecast": "Kalshi 79.6% hike / 19.4% hold (09:16 ET)",
       "previous": "4.00-4.25% (Dec 9 +25bp)",
       "source": "Federal Reserve",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     }
   ],
-  "notes": "December 14, 2026 update after Canada's November CPI and the post-decision Fed repricing. The FOMC raised 25bp to 4.00-4.25% on a 12-0 vote on December 9 with a December SEP (2027 median 4.6%); the BoC raised 25bp to 2.75%. Statistics Canada reported November CPI at 2.4% y/y versus 2.6% expected, -0.6% m/m (largest fall since December 2022), 2.0% ex-gasoline, CPI-median 2.0% and CPI-trim 1.7%; Kalshi's January BoC hike probability fell from 26% on December 11 to 10.8%. Fed January hike pricing rose from 66.0% at the December 11 09:15 snapshot to 78.2%, with the +25bp leg moving 0.64 to 0.74 in the December 11 afternoon and holding 0.75-0.76 into December 14; no Fed policy statement was issued after December 9. Pricing refers to the January 27, 2027 meetings: Kalshi Fed 78.17/20.81/1.02 (raw sum 0.985) and BoC 10.84/88.18/0.99 (raw sum 1.015); Polymarket 78/21/1 and 11/87/1. BlueGamma SOFR OIS 74% and CORRA OIS 20% are disclosed, not averaged: the BoC page still anchors 2.50%, a pre-December 9 rate, explaining its 9.2pp hike gap; the Fed page's +18bp move uses a 3.88% anchor from before the hike, a 4.2pp gap. Consensus: the CNBC Fed Survey (29 respondents, December 8) is split on January; BoC bank calls are the pre-decision views published December 7-8."
+  "notes": "December 16, 2026 update after U.S. November PPI, the December 15 New York Fed and Bank of Canada remarks, and U.S. November retail sales. The FOMC raised 25bp to 4.00-4.25% on a 12-0 vote on December 9 with a December SEP (2027 median 4.6%); the BoC raised 25bp to 2.75%. BLS reported November PPI final demand -0.1% m/m (5.7% y/y) in line with consensus, while final demand less foods, energy and trade services rose 0.4% m/m (4.9% y/y); Census reported retail sales 0.0% m/m in line, control group +0.7% versus +0.4% expected and ex-autos 0.0% versus -0.1% expected. New York Fed President Williams said further tightening is likely appropriate next year and put 2% inflation in 2029; BoC Governor Macklem's December 15 remarks on AI and financial stability carried no January rate signal. Pricing refers to the January 27, 2027 meetings: Kalshi Fed 79.60/19.40/1.00 (raw sum 1.005) and BoC 16.41/82.56/1.03 (raw sum 0.975); Polymarket 78/20/1 and 16/83/1; BoC hike odds rose from 10.8% at the December 14 snapshot to 16.4%. BlueGamma SOFR OIS 66% hike / 34% hold and CORRA OIS 16% hike / 84% hold (pages as of 16 Dec 2026, last update 15 Dec 2026) are disclosed, not averaged: the Fed page's +17bp move uses a 3.88% funds anchor from before the December 9 hike, a 13.6pp hike gap; the BoC page still anchors 2.50%, though its 16% hike now matches Kalshi within 0.4pp. Consensus: a Reuters brokerages factbox (December 16) sees most forecasting the next Fed hike as early as January; Wealth Professional (December 15) reports economists expecting a BoC hold at 2.75%."
 }
