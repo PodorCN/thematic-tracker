@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2026-12-16T09:33:00-05:00",
+  "snapshot_date": "2026-12-16",
+  "candidate_sha256": "12942c8e2317a466bbf5d846cf6a4d859bcf1436e32ed827c7d0990f4b12cab0",
+  "verdict": "APPROVED",
+  "executive_summary": "Independent six-check review of the 2026-12-16 09:16:08 ET refresh (candidate 12942c8e). candidate.json hashes exactly to candidate.sha256 and is byte-identical to data/current.json; structural-flags.json is [], the worktree is clean and publish.py --check reports a valid structure with no flags. Official policy reproduces on the primaries: the Dec 9 FOMC statement (federalreserve.gov) raised the target range 25bp to 4.00-4.25% by a 12-0 vote, kept ample reserves, and said the action supports a timely return to 2%; the Dec 9 SEP prints 2027 median 4.6% (from 4.1%), central tendency 4.6-4.9%, longer run 3.4%, 2026 4.1%, core PCE 2026/2027/2028 3.3/2.7/2.3 (Sept 2.5 for 2027), PCE 3.7/2.4/2.2 (Sept 2.3); the BoC raised the overnight rate 25bp to 2.75% (Bank Rate 3.00%, deposit 2.70%), citing Q3 growth 2.2%, 2.4% over the first three quarters after upward revisions, less slack, and a Q4 slowdown as US tariffs drag exports; next meetings verify as Jan 27 2027 for both (FOMC Jan 26-27, BoC Jan 27 with MPR). New evidence verifies: Williams' Dec 15 NY Fed speech (further tightening likely appropriate next year; inflation 2-1/2% 2027, 2-1/4% 2028, 2% in 2029), Census advance November retail sales (0.0% m/m, +6.2% y/y, Oct revised up to 0.3%, gasoline stations -5.3%, ex-auto&gas +0.7%), November PPI (5.7% y/y, ex-food-energy-trade +0.4% m/m / 4.9% y/y, verified via third-party carriers because bls.gov blocks bots), and both consensus sources (Reuters Dec 16 factbox via investing.com: most brokerages see hikes as early as January, Goldman's final hike in January, CME FedWatch 80%; Wealth Professional Dec 15: economists expect a BoC hold at 2.75% with CIBC, TD, BMO, RBC and Desjardins). Pricing reproduces at the frozen stamps: Kalshi Jan-27 FOMC mids 0.785/0.015/0.195/0.005/0.005 (sum 1.005) normalize to 79.60/19.40/1.00 at 09:27 ET, 11 minutes after the freeze; Kalshi Jan-27 BoC HOLD 0.805 / H25 0.155 / tails 0.005 (sum 0.975) normalize to 16.41/82.56/1.03 at the 09:00 ET hour; Polymarket at 14:21-14:27Z matches to 0.05pp (Fed 78.50/20.41/1.10, BoC 16.46/82.54/1.01); BlueGamma SOFR 66% hike / +17bp / 3.88% anchor and CORRA 15% hike / +4bp / 2.50% anchor reproduce (candidate's 16%/0.4pp for CORRA is a 1pp misquote, minor). Scores recompute exactly: Fed drivers raw/effective +10, market 7.41, economist 7.5, consensus 7.44, composite 8.72, band strong hike lean; BoC drivers +2, market 1.22, economist 0.0, consensus 0.79, composite 1.40, band hold. Six Fed and four BoC drivers, all post-Dec 9 with no stale rows; every weight_breakdown sums to its weight; every title <= 12 words and every summary <= 22 words in one sentence. The 14 Dec REVISE majors are fixed: the CPI card's Kalshi path now matches the candlesticks (0.665 10 Dec 08:29 ET, 0.735 10:00 ET, 0.645 11 Dec 09:00 ET, 0.72/0.74 11 Dec close) and the BlueGamma CORRA misread is corrected in direction and magnitude (residual 1pp quote error only). Zero structural flags; no escalation (no field carried a major in both prior rounds). Findings are three minors only, none changing a dashboard number, weight or composite.",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "pass",
+    "drivers": "pass",
+    "market_validation": "pass",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "minor",
+      "field": "meetings.boc.pricing.note, notes",
+      "issue": "The BlueGamma CORRA cross-check is still misquoted by 1pp: candidate says 'prints 16% hike / 84% hold' and 'sits 0.4pp from Kalshi', but the page prints 15% hike / 85% hold, which is 1.4pp from Kalshi's 16.41%. The qualitative conclusion (still anchored to a stale 2.50% overnight rate, +4bp move, disclosed and not averaged) reproduces, and the 14 Dec major (8pp misquote with an inverted gap) is corrected in substance; the residue is a minor quote error on a disclosed, non-scored venue.",
+      "evidence": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-canada-interest-rate-forecast fetched twice 2026-12-16T14:27Z and 14:31Z: 'As of 16 Dec 2026, overnight index swap pricing implies a 85% probability the Bank of Canada holds at the 27 Jan 2027 rate announcement, with a market-implied move of +4 bp from the current overnight rate of 2.50%'; badges Hike 15% / Hold 85% / Cut 0%; 'Last update: 15 Dec 2026'. Candidate meetings.boc.pricing.note: 'BlueGamma CORRA OIS prints 16% hike / 84% hold ... its hike print now sits 0.4pp from Kalshi'; notes: 'CORRA OIS 16% hike / 84% hold ... its 16% hike now matches Kalshi within 0.4pp'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "calendar[0].source_url",
+      "issue": "The Philadelphia Fed Manufacturing Survey calendar row links a 404 page. The event details (Thu 17 Dec 2026 13:30 UTC / 08:30 ET, forecast 12.0, previous 6.3) reproduce on multiple calendars, but the cited URL returns 404; the live survey page is .../regional-economic-analysis/manufacturing-business-outlook-survey.",
+      "evidence": "GET https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos fetched 2026-12-16T14:30Z -> 'Error - 404 Federal Reserve Bank of Philadelphia'; the regional-economic-analysis index links 'Manufacturing Business Outlook Survey' to /surveys-and-data/regional-economic-analysis/manufacturing-business-outlook-survey. Third-party calendars (for-ex.news, myfxbook, fxblue) all print next release 17 Dec 2026 13:30 UTC, forecast 12, previous 6.3 (Nov actual 6.3 on 19 Nov).",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "notes",
+      "issue": "Notes describe November PPI as 'in line with consensus', but the release was a small miss: consensus was 5.8-5.9% y/y (actual 5.7%) and -0.2% m/m expected (actual -0.1%). Notes-only wording; no driver, weight or score depends on it.",
+      "evidence": "Candidate notes: 'BLS reported November PPI final demand -0.1% m/m (5.7% y/y) in line with consensus'. TradingView headline 'US NOV PPI FINAL DEMAND +5.7% Y/Y VS +5.8% EXPECTED AND +6.5% IN OCT'; investinglive 'US November PPI 5.7% vs 5.9% expected' and 'PPI final demand m/m ... vs -0.2 expected'; tradingeconomics shows PPI ex food/energy/trade 0.40% m/m and 4.90% y/y (matching the candidate's 0.4%/4.9%).",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.fed.dovish[0].market_validation",
+      "issue": "Prior-round major confirmed fixed against the new bytes and live candlesticks: the CPI card now dates each Kalshi leg correctly (0.665 mid at 10 Dec 08:29 ET before the print, 0.735 by 10:00 ET, 0.645 mid at 09:00 ET on 11 Dec, 0.72/0.74 at the 11 Dec close) instead of the old '0.64 at the 11 Dec close' and the self-contradictory 'pop fully faded' clause.",
+      "evidence": "Kalshi candlesticks KXFEDDECISION-27JAN-H25 fetched 2026-12-16T14:27Z: 12-10 08:00 ET bid/ask 0.66/0.67 (mid 0.665); 12-10 10:00 ET 0.73/0.74 (mid 0.735); 12-11 09:00 ET 0.64/0.65 (mid 0.645); 12-11 23:00 ET 0.72/0.74, last 0.72. Candidate text matches leg-for-leg.",
+      "disposition": "fixed"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.boc.dovish[0], meetings.fed.pricing.note",
+      "issue": "Prior-round minors confirmed fixed: the BoC CPI card's bond leg is now the primary BoC valet series (3.15% 11 Dec, 3.14% 14 Dec, 3.13% 15 Dec) instead of a second-hand Reuters retelling; the October comparison now states CPI-median 2.0% and CPI-trim 1.8% separately instead of a wrong 'core average 2.0%'; the unreproducible forecast legs are dropped, leaving '2.6% y/y (Reuters poll)'; and the Fed pricing note's path pairs the right dates (0.665 -> 0.735 on 10 Dec, 0.645 at 11 Dec 09:00 ET, 0.72/0.74 at the 11 Dec close, 0.775-0.805 on 15 Dec, 0.78/0.79 into 16 Dec).",
+      "evidence": "BoC Valet BD.CDN.2YR.DQ.YLD fetched 2026-12-16T14:29Z: 2026-12-09 3.23, 12-10 3.19, 12-11 3.15, 12-14 3.14, 12-15 3.13. Kalshi KXFEDDECISION-27JAN-H25 hourly candles 12-09..12-16: 12-15 range 0.775-0.805, 12-16 07:00-10:00 0.78/0.79. Wealth Professional (Dec 15) and prior StatCan release confirm the 2.6% poll and median/trim split.",
+      "disposition": "fixed"
+    }
+  ],
+  "flags_dispositioned": []
+}
