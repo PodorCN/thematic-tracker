@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2026-12-18T09:33:00-05:00",
+  "snapshot_date": "2026-12-18",
+  "candidate_sha256": "3df81b02f42e5335ea12e8d205df5fd183b7ecb05e96c21aedf668dd636cb136",
+  "verdict": "APPROVED",
+  "executive_summary": "Independent six-check review of the 2026-12-18 09:11:26 ET refresh (candidate 3df81b02). candidate.json hashes exactly to candidate.sha256 (3df81b02f42e...) and canonical(current.json) equals the candidate bytes (the on-disk current.json differs only by CRLF; publish.py --check reports structure valid / no structural flags); structural-flags.json is [], the worktree is clean, and operator commit 65dfe87 on origin/main touched only data/current.json plus the review bundle (candidate.json, candidate.sha256, structural-flags.json). Official policy reproduces on the primaries: the Dec 9 FOMC statement (federalreserve.gov) raised the target range 25bp to 4-4-1/4% on a 12-0 vote and kept ample reserves; the Dec 9 SEP medians show federal funds 2026 4.1 / 2027 4.6 (central tendency 4.6-4.9) / 2028 4.1 / longer run 3.4, core PCE 2027 2.7% and PCE 2.4% (Sept 2027 core 2.5%, PCE 2.3%); the BoC raised the overnight rate 25bp to 2.75% (Bank Rate 3%, deposit 2.70%) citing Q3 growth 2.2%, 2.4% over the first three quarters after revisions, less slack, a Q4 US-tariff export drag, and inflation too high with elevated producer/import price pressures; next meetings verify as Jan 26-27 2027 FOMC (decision Jan 27) and Jan 27 2027 BoC with MPR. Pricing reproduces exactly at the frozen Kalshi ladders: the live API at 14:26:38Z (09:26:38 ET, 15 minutes after the candidate as_of) prints the same mids the candidate used — Fed H25 0.81/0.82, H26 0.01/0.02, H0 0.17/0.18, C25/C26 0/0.01 (sum 1.015 -> 81.77/17.24/0.99, +20.4bp to 4.329%) and BoC HOLD 0.87/0.88, H25 0.12/0.13, H25P/C25/C25P 0/0.01 (sum 1.015 -> 12.81/86.21/0.99, +3.0bp to 2.780%); volumes match (Fed H25 1.55M contracts / 880k OI; BoC HOLD 30.9k / 17.1k). Polymarket pages at 14:24-14:26Z have re-priced <=0.5pp since the candidate's 14:04-14:08Z stamps (Fed 83.4/15.5/1.1 vs 83/16/1; BoC 12.1/86.8/1.0 vs 12/87/1) — post-snapshot drift inside rounding, not a read error. Scores recompute exactly: Fed 6 drivers raw/effective +10 / +8.25, market 7.8, economist 7.5, consensus 7.7, composite 7.97, band strong hike lean; BoC 4 drivers +2 / +0.5, market 0.89, economist 0.0, consensus 0.58, composite 0.54, band hold; every weight_breakdown sums to its weight, mean |weight| is 2.33 (Fed) and 3.0 (BoC), all drivers post-Dec 9 with no stale rows, all titles <=12 words and summaries <=22 words in one sentence, and the same-URL BoC split carries distinct facets. Consensus sources verify (Reuters Dec 16 factbox via investing.com: most brokerages see hikes as early as January, Goldman final hike in January; Wealth Professional Dec 15: economists expect a hold at 2.75% on Jan 27 with CIBC/TD/BMO/RBC/Desjardins). New notes evidence verifies: Bowman's Dec 16 speech (inflation more persistent than expected, energy and SI/AI-investment channels) plus the Reuters Q&A remark on seeing how the last 50bp affects financial conditions; US Dec 17 claims 181k vs ~194k (cyberattack-distorted), Philly Fed 2.3 vs 12.0, housing starts 1.191M, soft S&P Global flash PMIs (composite 51.3); StatCan Oct retail sales released today 08:30 ET (-1.0% m/m, core -0.7%, volume -1.3%, nine provinces down); BEA Dec 23 PCE and BLS Jan 8/Jan 13 dates verify. Freshness: candidate as_of is 22 minutes before this review (<90 min) and pricing is same-morning. No escalation: 2026-12-16 was APPROVED with zero critical/major findings, so no field carried a major in both prior rounds. Findings are five minors only (none changing a number, weight or composite); all six checks pass.",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "pass",
+    "drivers": "pass",
+    "market_validation": "pass",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "minor",
+      "field": "meetings.fed.pricing.note, meetings.boc.pricing.note, notes",
+      "issue": "The BlueGamma availability note does not reproduce at review time. Candidate says BlueGamma 'currently returns an 04 Dec 2026 dated page (96% for the 09 Dec FOMC)' and, for BoC, an '04 Dec 2026 dated page (80% for the 09 Dec BoC)', so it was not usable for January. The live pages fetched at review time print 18 Dec 2026 dated January-27 probabilities: Fed 79% hike / 21% hold / 0% cut with a +20bp move from a 3.88% anchor ('Last update: 17 Dec 2026'); BoC 19% hike / 81% hold / 0% cut with a +5bp move from a stale 2.50% overnight rate. The operator's fetch at 09:11 ET may have hit a stale cache, and the conclusion that BlueGamma is not a clean cross-check still holds (BoC anchor predates the Dec 9 hike to 2.75%; Fed 79% vs Kalshi 81.77% is a disclosed venue difference), but the '04 Dec page' description is not what the page serves now. Notes/note only; no scored field depends on it.",
+      "evidence": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/federal-reserve-interest-rate-forecast fetched 2026-12-18T14:37Z: 'Next meeting: 27 Jan 2027 ... Market-implied move: +20 bp ... Hike 79% Hold 21% Cut 0% ... As of 18 Dec 2026, overnight index swap pricing implies a 79% probability the Federal Reserve hikes at the 27 Jan 2027 FOMC meeting, with a market-implied move of +20 bp from the current federal funds rate of 3.88%'; 'Last update: 17 Dec 2026'. BoC page fetched 14:37Z: 'Current overnight rate 2.50% Next meeting: 27 Jan 2027 ... Market-implied move: +5 bp Hike 19% Hold 81% Cut 0% ... As of 18 Dec 2026 ... 81% probability the Bank of Canada holds at the 27 Jan 2027 rate announcement'. Candidate meetings.fed.pricing.note / meetings.boc.pricing.note / notes carry the 04 Dec 96%/80% wording. Bank of Canada policy rate page (via r.jina.ai) confirms 2.75% since 9 Dec 2026, so the BoC 2.50% anchor is stale.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "notes",
+      "issue": "Rounding slip in the notes' snapshot-to-snapshot comparison: notes say BoC hike odds 'fell from 16.4% to 12.9%' since December 16, but today's BoC hike probability is 12.81% (meetings.boc.pricing.probabilities.hike = 0.12808; normalized 0.13 / 1.015 = 12.81%), which rounds to 12.8%, not 12.9%. The Fed side ('79.6% to 81.8%') is correct. Notes-only; all totals use the unrounded 0.12808.",
+      "evidence": "Candidate notes: 'Fed hike odds rose from 79.6% to 81.8% and BoC hike odds fell from 16.4% to 12.9%'; candidate meetings.boc.pricing.probabilities.hike 0.12808 versus 2026-12-16 candidate 0.164103; Kalshi KXCBDECISIONCANADA-27JAN27 fetched 2026-12-18T14:26:51Z (HOLD 0.87/0.88, H25 0.12/0.13, tails 0.00/0.01, sum 1.015) normalizes to 12.81% hike.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "betting.fed[0], betting.boc[0]",
+      "issue": "The Polymarket pages re-priced slightly after the candidate's venue stamps, within rounding and well inside the 10pp threshold. Candidate Fed betting (as_of 2026-12-18T14:08:15Z) is 83/16/1; gamma-api at 14:24Z prints raw 25bp hike 0.825, 50+ hike 0.0115, hold 0.155, 25bp cut 0.0045, 50+ cut 0.0065 (sum 1.0025) = 83.4/15.5/1.1 after normalization (max bucket gap 0.5pp). Candidate BoC betting (as_of 14:04:14Z) is 12/87/1; gamma-api at 14:26Z prints hike25 0.12, hike50 0.003, hold 0.88, cut25 0.006, cut50 0.0045 (sum 1.0135) = 12.1/86.8/1.0 (max gap 0.2pp). This is page re-pricing after the snapshot, not an operator read error; next cycle should re-fetch and stamp the latest venue as_of.",
+      "evidence": "https://gamma-api.polymarket.com/events?slug=fed-decision-in-january-20260729233815502 fetched 2026-12-18T14:25Z: outcomePrices 0.825 (hike 25), 0.0115 (hike 50+), 0.155 (no change), 0.0045 (cut 25), 0.0065 (cut 50+), updatedAt 2026-12-18T14:24:11Z. https://gamma-api.polymarket.com/events?slug=bank-of-canada-decision-in-january-2027 fetched 14:26Z: 0.12, 0.003, 0.88, 0.006, 0.0045, updatedAt 2026-12-18T14:26:09Z. Candidate betting notes record 14:08:15Z (Fed 83/16/1, raw sum 1.003) and 14:04:14Z (BoC 12/87/1, raw sum 1.0135).",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "notes",
+      "issue": "The CME FedWatch third-party figure in notes ('a third-party recap put its Jan-27 hike probability at 80.4% on 17 Dec') has no source URL and could not be reproduced from any reachable recap at review time; cmegroup.com remains blocked from this host as the candidate discloses. The level is consistent with other accessible prints (~80%), and the number is disclosed as third-party in notes only, with no scored field depending on it; cite the recap URL or drop the figure next cycle.",
+      "evidence": "Candidate notes: 'CME FedWatch direct access is blocked from this host and a third-party recap put its Jan-27 hike probability at 80.4% on 17 Dec'. Web search for the 80.4% recap returned no matching page; accessible coverage shows 'Traders are pricing in an 80% chance the Fed hikes again in January' (Yahoo Finance, 16 Dec 2026) and BlueGamma's own 18 Dec OIS page (79% hike). Kalshi/Polymarket at review time print 81.8% / 83.4% hike.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "prior-round minors (2026-12-16): notes, calendar[0].source_url, meetings.boc.pricing.note",
+      "issue": "All three 2026-12-16 next_cycle minors are fixed in the new bytes: the 404 Philadelphia Fed calendar row is gone (calendar now starts at BEA Personal Income and Outlays, Dec 23); the notes now say November PPI was 'slightly below consensus at -0.1% m/m / 5.7% y/y versus -0.2% / 5.8-5.9%' instead of 'in line with consensus'; and the BlueGamma CORRA sentence with the 1pp quote error is no longer in the candidate (replaced by the availability note dispositioned above).",
+      "evidence": "Diff 2026-12-16 candidate vs 2026-12-18 candidate: calendar[0] changed from Philadelphia Fed Manufacturing Survey (philadelphiafed.org/.../mbos, 404) to BEA Personal Income and Outlays 2026-12-23T08:30-05:00; notes changed from 'November PPI ... in line with consensus' to 'November PPI was slightly below consensus at -0.1% m/m / 5.7% y/y versus -0.2% / 5.8-5.9%'; no 'BlueGamma CORRA OIS 15%/16%' text remains. Reuters/TradingView/investinglive prints (5.7% y/y vs 5.8-5.9% expected; -0.1% vs -0.2% m/m) confirm the corrected wording.",
+      "disposition": "fixed"
+    }
+  ],
+  "flags_dispositioned": []
+}
