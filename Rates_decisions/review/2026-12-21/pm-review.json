@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2026-12-21T09:36:00-05:00",
+  "snapshot_date": "2026-12-21",
+  "candidate_sha256": "25e0d2ad1be7e867bee59b7d1d419200de6fc0752d1b7d43c26bf7e6e24b15f1",
+  "verdict": "APPROVED",
+  "executive_summary": "Independent six-check review of the 2026-12-21 09:10:24 ET refresh (candidate 25e0d2ad). candidate.json hashes exactly to candidate.sha256 (25e0d2ad1be7e867...) and canonical(current.json) equals the candidate bytes (the checked-out current.json differs only by CRLF; git blob sha matches 25e0d2ad), structural-flags.json is [], the worktree is clean, publish.py --check reports structure valid / no structural flags, and operator commit 42bf3e9 touched only data/current.json plus the review bundle. Official policy reproduces on the primaries: the Dec 9 FOMC statement (federalreserve.gov) raised the target range 25bp to 4.00-4.25% on a 12-0 vote, kept ample reserves and said activity expands at a strong pace while inflation remains elevated; the Dec 9 SEP prints 2026 4.1 / 2027 4.6 (central tendency 4.6-4.9) / 2028 4.1 / longer run 3.4 (Sept 2027 4.1), core PCE 2026 3.3 / 2027 2.7 / 2028 2.3 (Sept 2.5) and PCE 2027 2.4 (Sept 2.3); the Oct 28 FOMC statement was 10-2 at 3.75-4.00%. The BoC (bankofcanada.ca) raised the overnight rate 25bp to 2.75% (Bank Rate 3.00%, deposit 2.70%), citing Q3 GDP +2.2%, 2.4% growth over the first three quarters after upward revisions, less slack, a Q4 slowdown as US tariffs drag exports, and inflation too high with elevated producer/import price pressures. Driver evidence verifies: Williams' Dec 15 NY Fed speech (further tightening likely appropriate next year; 2.5% 2027, 2.25% 2028, 2% only in 2029); Census Nov retail sales (0.0% m/m total, +6.2% y/y, ex-auto&gas +0.7%, Oct revised to +0.3%, gasoline stations -5.3%); BLS Nov CPI (-0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y); StatCan Nov CPI (2.4% y/y, -0.6% m/m, ex-gasoline 2.0%, CPI-median 2.0%, CPI-trim 1.7%, gasoline -13.6% m/m); calendar rows verify against BEA (Nov PCE 23 Dec 08:30 ET), BoC (SoD 23 Dec 13:30 ET), BLS (Jan 8 payrolls, Jan 13 CPI, 08:30 ET), FOMC Jan 26-27 2027 and BoC Jan 27 MPR. Pricing reproduces exactly from live ladders: Kalshi Jan-27 fetched 14:26Z (09:26 ET, 16 min after the candidate as_of) prints the same mids the candidate used - Fed H25 0.84/0.85, H26 0.01/0.02, H0 0.15/0.16, C25/C26 0/0.01 (sum 1.025 -> 83.90/15.12/0.98, implied 4.335, +21.0bp) and BoC HOLD 0.90/0.92, H25 0.09/0.10, tails 0.00/0.01 (sum 1.020 -> 9.80/89.22/0.98, implied 2.772, +2.2bp); 13:55-14:27Z one-minute candles confirm 0.845 / 0.91 mids around the 14:10Z stamp; volumes match (Fed H25 1.68M / 969k OI; BoC HOLD 31.7k / 17.9k). Cross-checks reproduce: PANews Dec 21 FedWatch 83.8%/16.2% (URL live), BlueGamma 21 Dec header 78% Fed / 21% BoC with 18 Dec footer; CondorEdge live at 14:26Z has moved to 86% (+22bp, 4.34%) from the note's 06:49 ET 84% (+21bp, 4.33%), consistent with later repricing and disclosed as non-scored; Polymarket live at 14:24Z drifted <=0.35pp from the 14:08Z stamps (minor below). Scores recompute exactly: Fed base 10 (raw +10 at cap) / effective 8.25 / market 8.04 / economist 7.5 / consensus 7.85 / composite 8.05 'strong hike lean'; BoC base 2 / effective 0.50 / market 0.69 / economist 0.0 / consensus 0.45 / composite 0.47 'hold'; every weight_breakdown sums to weight, mean|weight| 2.33 Fed / 3.0 BoC, no weight>=5, driver counts 6 Fed / 4 BoC inside targets, all driver dates >= Dec 9 last meeting, consensus as_of (16/15 Dec) inside the 7-day window, all titles <=12 words and summaries one sentence <=17 words. Freshness: candidate as_of 09:10:24 ET is 24 min before this review (limit 90). Prior two rounds (12-16, 12-18) were APPROVED with only minor findings; no escalation. Verdict APPROVED; all findings below are minor next-cycle or prior-round fixes.",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "pass",
+    "drivers": "pass",
+    "market_validation": "pass",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "minor",
+      "field": "betting.fed[0], betting.boc[0]",
+      "issue": "Polymarket pages re-priced slightly after the candidate's 14:08:19Z venue stamps. Live gamma-api at 14:24-14:25Z normalizes to Fed 84.7/14.4/1.0 and BoC 10.2/89.0/0.8 versus the candidate's 85/14/1 and 10/89/1 (max bucket gap 0.3pp). This is post-snapshot page repricing, not an operator read error; next cycle should re-fetch and stamp the latest venue as_of.",
+      "evidence": "https://gamma-api.polymarket.com/events?slug=fed-decision-in-january-20260729233815502 fetched 2026-12-21T14:25:44Z: outcomePrices 0.845 (hike25), 0.0105 (hike50+), 0.145 (no change), 0.0045 (cut25), 0.0055 (cut50+), sum 1.0105 -> 84.66/14.35/0.99, updatedAt 2026-12-21T14:24:20Z; candidate betting.fed[0] 0.85/0.14/0.01 at 14:08:19.420241Z. bank-of-canada-decision-in-january-2027 fetched 14:24:09Z: 0.10 (hike25), 0.0025 (hike50+), 0.895 (hold), 0.005 (cut25), 0.003 (cut50+), sum 1.0055 -> 10.19/89.01/0.80; candidate betting.boc[0] 0.10/0.89/0.01.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "notes, meetings.fed.pricing.note",
+      "issue": "The BlueGamma note's parenthetical 'its 18 Dec print (79%)' does not exactly match the live page at review time: the page headed 'As of 21 Dec 2026' prints Fed 78% hike / 22% hold (+19bp from 4.13%) and BoC 21% hike / 79% hold (+5bp from 2.75%), footer 'Last update: 18 Dec 2026', so the 78%/21% levels differ 1-2pp from the 12-18-recorded 79%/19%. The stale-table conclusion still holds from the footer and the 5.9pp gap to Kalshi (83.9%); notes-only wording.",
+      "evidence": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/federal-reserve-interest-rate-forecast fetched 2026-12-21T14:30Z: 'As of 21 Dec 2026 ... 78% probability the Federal Reserve hikes ... +19 bp from ... 4.13%'; 'Last update: 18 Dec 2026'. BoC page: 'As of 21 Dec 2026 ... 79% probability the Bank of Canada holds ... Hike 21% ... +5 bp from ... 2.75%'; footer 'Last update: 18 Dec 2026'. Candidate notes: 'its 78% Fed / 21% BoC hike levels match its 18 Dec page (79% / 19%)'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "notes, meetings.*.pricing.note, consensus.fed.source_url (prior-round 2026-12-18 minors)",
+      "issue": "Prior-round next_cycle minors confirmed fixed in the new bytes: the BlueGamma description now matches the live page (21 Dec header, 18 Dec footer, 78%/21% levels) instead of '04 Dec page'; the snapshot-to-snapshot rounding is corrected to 'from 12.8% to 9.8%' BoC and 'from 81.8% to 83.9%' Fed; and the third-party FedWatch figure now carries the PANews URL, printing 83.8% hike / 16.2% hold on 21 Dec.",
+      "evidence": "Candidate notes: 'Fed hike odds rose from 81.8% to 83.9% and BoC hike odds fell from 12.8% to 9.8%'; notes cite https://www.panews.io/articles/01a295f6-33d2-74b9-a2e7-3acaefcff0be fetched 2026-12-21T14:31Z: 'According to CME's FedWatch ... unchanged ... 16.2% ... 25-basis-point rate hike is 83.8%'. 2026-12-18 candidate values were 81.77% and 12.81%.",
+      "disposition": "fixed"
+    }
+  ],
+  "flags_dispositioned": []
+}
