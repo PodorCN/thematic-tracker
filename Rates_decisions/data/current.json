@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-18T09:11:26-05:00",
-  "snapshot_date": "2026-12-18",
+  "as_of": "2026-12-21T09:10:24-05:00",
+  "snapshot_date": "2026-12-21",
   "version": 1,
   "timezone": "America/Toronto",
   "meetings": {
@@ -17,18 +17,18 @@
       },
       "pricing": {
         "probabilities": {
-          "hike": 0.81773,
-          "hold": 0.17241,
-          "cut": 0.00985
+          "hike": 0.83902,
+          "hold": 0.15122,
+          "cut": 0.00976
         },
         "probability_status": "available",
         "implied_rate_before": 4.125,
-        "implied_rate_after": 4.329,
+        "implied_rate_after": 4.335,
         "source": "Kalshi Jan-27 FOMC ladder (KXFEDDECISION-27JAN)",
         "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXFEDDECISION-27JAN",
-        "as_of": "2026-12-18T09:11:26-05:00",
+        "as_of": "2026-12-21T09:10:10-05:00",
         "observable_proxy": null,
-        "note": "January 27, 2027 ladder, fetched live; as_of is the Kalshi API response Date header. Normalized mids (raw sum 1.015): H25 0.815, H26 0.015, H0 0.175, C25 0.005, C26 0.005 -> 81.77% hike / 17.24% hold / 0.99% cut. Expected move +20.4bp from the 4.125% mid-point (implied 4.329%). Polymarket cross-check 83/16/1 at 09:08 ET (max bucket gap 1.2pp). CME FedWatch page blocks automated access from this host; a third-party recap put its Jan-27 hike probability at 80.4% on 17 Dec. BlueGamma currently returns an 04 Dec 2026 dated page (96% for the 09 Dec FOMC), so it was not usable for January. Kalshi +25bp leg: 0.785 mid at the 16 Dec snapshot, 0.78/0.79 into 09:00 ET on 17 Dec, 0.825 mid by 10:00 ET on 17 Dec, 0.815 mid on 18 Dec. H25 volume 1.55M contracts, open interest 880k."
+        "note": "January 27, 2027 ladder, fetched live; as_of is the Kalshi API response Date header. Normalized mids (raw sum 1.025): H25 0.845, H26 0.015, H0 0.155, C25 0.005, C26 0.005 -> 83.90% hike / 15.12% hold / 0.98% cut. Expected move +21.0bp from the 4.125% mid-point (implied 4.335%). Polymarket cross-check 85/14/1 at 09:08 ET (max bucket gap 1.1pp). CondorEdge SOFR OIS at 06:49 ET: 84% hike (+21bp to 4.33%). CME FedWatch direct access is blocked from this host; a 21 Dec PANews recap of FedWatch puts the Jan-27 hike at 83.8% (https://www.panews.io/articles/01a295f6-33d2-74b9-a2e7-3acaefcff0be). BlueGamma's page is headed 'As of 21 Dec 2026' (78% hike / 22% hold, +19bp from 4.13%) but its table footer reads 'Last update: 18 Dec 2026' and the level matches its 18 Dec print (79%), so it lags the post-18 Dec repricing; 5.9pp below Kalshi. Kalshi +25bp leg: 0.815 mid at the 18 Dec snapshot, 0.845 mid at 09:10 ET. H25 volume 1.68M contracts, open interest 969k."
       }
     },
     "boc": {
@@ -44,18 +44,18 @@
       },
       "pricing": {
         "probabilities": {
-          "hike": 0.12808,
-          "hold": 0.86207,
-          "cut": 0.00985
+          "hike": 0.09804,
+          "hold": 0.89216,
+          "cut": 0.0098
         },
         "probability_status": "available",
         "implied_rate_before": 2.75,
-        "implied_rate_after": 2.78,
+        "implied_rate_after": 2.772,
         "source": "Kalshi Jan-27 BoC ladder (KXCBDECISIONCANADA-27JAN27)",
         "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXCBDECISIONCANADA-27JAN27",
-        "as_of": "2026-12-18T09:11:26-05:00",
+        "as_of": "2026-12-21T09:10:10-05:00",
         "observable_proxy": null,
-        "note": "January 27, 2027 ladder, fetched live; as_of is the Kalshi API response Date header. Normalized mids (raw sum 1.015): HOLD 0.875, H25 0.125, H25P 0.005, C25 0.005, C25P 0.005 -> 12.81% hike / 86.21% hold / 0.99% cut. Expected move +3.0bp from 2.75% (implied 2.780%). Polymarket cross-check 12/87/1 at 09:04 ET (max bucket gap 0.8pp). BlueGamma currently returns an 04 Dec 2026 dated page (80% for the 09 Dec BoC), so it was not usable for January. CORRA OIS proxies read higher than prediction markets: CondorEdge shows 2.81% for Jan 27 (77% hold / 23% hike) at 09:06 ET, macroedge 85/15 on 17 Dec; disclosed, not averaged. Book thin: HOLD 0.87/0.88 (volume 30.9k, open interest 17.1k), H25 0.12/0.13, tails 0.00/0.01."
+        "note": "January 27, 2027 ladder, fetched live; as_of is the Kalshi API response Date header. Normalized mids (raw sum 1.020): HOLD 0.910, H25 0.095, H25P 0.005, C25 0.005, C25P 0.005 -> 9.80% hike / 89.22% hold / 0.98% cut. Expected move +2.2bp from 2.75% (implied 2.772%). Polymarket cross-check 10/89/1 at 09:08 ET (max bucket gap 0.2pp). CORRA OIS reads far above the prediction markets: CondorEdge 2.81% for Jan 27 (77% hold / 23% hike, +6bp) at 06:49 ET and BlueGamma 21% hike / 79% hold (+5bp, page header 21 Dec but table 'Last update: 18 Dec 2026'). The Kalshi BoC book is thin: HOLD volume 31.7k contracts lifetime with 266 traded in 24h and open interest 17.9k, H25 41 in 24h. Disclosed, not averaged; no OIS number feeds the score. Book: HOLD 0.90/0.92, H25 0.09/0.10, tails 0.00/0.01."
       }
     }
   },
@@ -67,14 +67,14 @@
         "event_url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
         "probabilities": {
           "cut": 0.01,
-          "hold": 0.16,
-          "hike": 0.83
+          "hold": 0.14,
+          "hike": 0.85
         },
         "status": "available",
-        "as_of": "2026-12-18T14:08:15.556293Z",
-        "volume": "$20.7M",
-        "liquidity": "$2.3M",
-        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-18T14:08:15.556293Z; event updatedAt 2026-12-18T14:08:26.655642Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 1.003000 before normalization. Hold 16%, Hike 83%, Cut 1%."
+        "as_of": "2026-12-21T14:08:19.420241Z",
+        "volume": "$22.3M",
+        "liquidity": "$3.3M",
+        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-21T14:08:19.420241Z; event updatedAt 2026-12-21T14:08:30.21426Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 1.010500 before normalization. Hold 14%, Hike 85%, Cut 1%."
       }
     ],
     "boc": [
@@ -84,14 +84,14 @@
         "event_url": "https://polymarket.com/event/bank-of-canada-decision-in-january-2027",
         "probabilities": {
           "cut": 0.01,
-          "hold": 0.87,
-          "hike": 0.12
+          "hold": 0.89,
+          "hike": 0.1
         },
         "status": "available",
-        "as_of": "2026-12-18T14:04:14.037699Z",
-        "volume": "$47.3k",
-        "liquidity": "$30.5k",
-        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-18T14:04:14.037699Z; event updatedAt 2026-12-18T14:04:26.950735Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 1.013500 before normalization. Hold 87%, Hike 12%, Cut 1%."
+        "as_of": "2026-12-21T14:08:19.420241Z",
+        "volume": "$51.3k",
+        "liquidity": "$31.5k",
+        "note": "Outcome-price basis; oldest venue price timestamp 2026-12-21T14:08:19.420241Z; event updatedAt 2026-12-21T14:08:30.21426Z; not an order-book midpoint. Event settlement date checked in UTC/Toronto; settlement time is not the policy announcement time. Raw five-leg sum 1.005500 before normalization. Hold 89%, Hike 10%, Cut 1%."
       }
     ]
   },
@@ -392,20 +392,20 @@
       "base_total": 10,
       "effective_total": 8.25,
       "driver_band": "strong hike lean",
-      "market_consensus_score": 7.8,
+      "market_consensus_score": 8.04,
       "economist_consensus_score": 7.5,
-      "consensus_score": 7.7,
-      "composite_total": 7.97,
+      "consensus_score": 7.85,
+      "composite_total": 8.05,
       "band": "strong hike lean"
     },
     "boc": {
       "base_total": 2,
       "effective_total": 0.5,
       "driver_band": "hold",
-      "market_consensus_score": 0.89,
+      "market_consensus_score": 0.69,
       "economist_consensus_score": 0.0,
-      "consensus_score": 0.58,
-      "composite_total": 0.54,
+      "consensus_score": 0.45,
+      "composite_total": 0.47,
       "band": "hold"
     }
   },
@@ -419,10 +419,24 @@
       "event": "Personal Income and Outlays, November 2026 (core PCE)",
       "impact": "HIGH",
       "importance": 3,
-      "forecast": "core PCE +0.2% m/m (consensus)",
-      "previous": "Oct core PCE +3.3% y/y",
+      "forecast": "core PCE +0.2% m/m, 3.3% y/y (consensus)",
+      "previous": "Oct core PCE +0.3% m/m, 3.3% y/y",
       "source": "BEA",
       "source_url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "date_toronto": "2026-12-23",
+      "datetime_toronto": "2026-12-23T13:30:00-05:00",
+      "datetime_utc": "2026-12-23T18:30:00Z",
+      "date_only": false,
+      "currency": "CAD",
+      "event": "BoC Summary of Deliberations (December 9 decision)",
+      "impact": "MEDIUM",
+      "importance": 2,
+      "forecast": "n/a",
+      "previous": "December 9: +25bp to 2.75%",
+      "source": "Bank of Canada",
+      "source_url": "https://www.bankofcanada.ca/2026/12/publication-summary-of-deliberations-december-23-2026/"
     },
     {
       "date_toronto": "2027-01-08",
@@ -461,7 +475,7 @@
       "event": "BoC rate decision and Monetary Policy Report",
       "impact": "HIGH",
       "importance": 3,
-      "forecast": "Kalshi 12.8% hike / 86.2% hold (09:11 ET)",
+      "forecast": "Kalshi 9.8% hike / 89.2% hold (09:10 ET)",
       "previous": "2.75% (Dec 9 +25bp)",
       "source": "Bank of Canada",
       "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
@@ -475,11 +489,11 @@
       "event": "FOMC rate decision",
       "impact": "HIGH",
       "importance": 3,
-      "forecast": "Kalshi 81.8% hike / 17.2% hold (09:11 ET)",
+      "forecast": "Kalshi 83.9% hike / 15.1% hold (09:10 ET)",
       "previous": "4.00-4.25% (Dec 9 +25bp)",
       "source": "Federal Reserve",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     }
   ],
-  "notes": "December 18, 2026 update. Pricing: Kalshi January 27, 2027 ladders fetched live at 09:11 ET. Fed 81.77% hike / 17.24% hold / 0.99% cut (raw sum 1.015: H25 0.815, H26 0.015, H0 0.175, C25 0.005, C26 0.005); BoC 12.81% hike / 86.21% hold / 0.99% cut (raw sum 1.015: HOLD 0.875, H25 0.125, tails 0.005). Polymarket at 09:08 ET: Fed 83/16/1, BoC 12/87/1 (max bucket gaps 1.2pp and 0.8pp). Since the December 16 snapshot, Fed hike odds rose from 79.6% to 81.8% and BoC hike odds fell from 16.4% to 12.9%. BlueGamma returned an 04 Dec 2026 dated page (96% for the 09 Dec FOMC, 80% for the 09 Dec BoC), unusable for January; CME FedWatch direct access is blocked from this host and a third-party recap put its Jan-27 hike probability at 80.4% on 17 Dec. CORRA OIS proxies run above prediction markets: CondorEdge 2.81% for Jan 27 (77% hold / 23% hike) and macroedge 85/15 on 17 Dec; disclosed, not averaged. New information: Fed Vice Chair for Supervision Bowman (Dec 16) called inflation more persistent than expected, flagged energy and AI-investment channels, and said she wants to see the effect of the last 50bp before the next move; US Dec 17 data were mixed (initial claims 181k vs ~194k expected, lowest since 1969 but distorted by state UI-system cyberattacks; Philadelphia Fed 2.3 vs 12.0 expected; housing starts 1.191M vs 1.255M; S&P Global PMIs soft); Canada October retail sales fell 1.0% m/m (core -0.7%, volume -1.3%) versus -1.5% expected, with nine provinces down; November PPI was slightly below consensus at -0.1% m/m / 5.7% y/y versus -0.2% / 5.8-5.9%; Michigan sentiment (10:00 ET today) is after this snapshot. Driver set unchanged from the approved December 16 snapshot; calendar-day decay lowers Fed effective to 8.25 and BoC to 0.50. Consensus unchanged (Reuters factbox Dec 16; Wealth Professional Dec 15)."
+  "notes": "December 21, 2026 update. Pricing: Kalshi January 27, 2027 ladders fetched live at 09:10 ET. Fed 83.90% hike / 15.12% hold / 0.98% cut (raw sum 1.025: H25 0.845, H26 0.015, H0 0.155, C25 0.005, C26 0.005); BoC 9.80% hike / 89.22% hold / 0.98% cut (raw sum 1.020: HOLD 0.910, H25 0.095, tails 0.005). Polymarket at 09:08 ET / 09:08 ET: Fed 85/14/1, BoC 10/89/1 (max bucket gaps 1.1pp and 0.2pp). Since the December 18 snapshot, Fed hike odds rose from 81.8% to 83.9% and BoC hike odds fell from 12.8% to 9.8%. Second venues: CME FedWatch direct access is blocked from this host; a December 21 PANews recap of FedWatch (https://www.panews.io/articles/01a295f6-33d2-74b9-a2e7-3acaefcff0be) puts the Jan-27 hike at 83.8% (hold 16.2%). CondorEdge OIS at 06:49 ET prices Fed 84% (+21bp to 4.33%) and BoC 2.81% on Jan 27 (77% hold / 23% hike, +6bp). BlueGamma still prints an 'As of 21 Dec 2026' header but its table footer says 'Last update: 18 Dec 2026'; its 78% Fed / 21% BoC hike levels match its 18 Dec page (79% / 19%), so the OIS table appears not to have refreshed since then. BoC OIS (21-23% hike) sits 11-13pp above the 9.8% from Kalshi and 10% from Polymarket: the Kalshi BoC book is thin (HOLD 31.7k contracts lifetime and just 266 traded in 24h, open interest 17.9k, H25 41 in 24h) while CORRA OIS is the deeper venue. Disclosed, not averaged; the score uses the two prediction markets as documented. New information since the last snapshot: University of Michigan final December sentiment 56.4, a 10-month high (prelim 55.7, November 51.5), one-year inflation expectations 3.5% from 3.7% and five-year 3.2% from 3.3%. No new Fed or BoC principal communication appears on the NY Fed speech index, the Fed press-release list or the BoC press-release list after December 15 (Williams, Macklem); the last Fed press releases (Dec 17) were regulatory. Next inputs: November PCE and the Q3 GDP third estimate at 08:30 ET Dec 23 (BEA), Canada October GDP and the BoC Summary of Deliberations at 13:30 ET Dec 23; the Dec 8-9 FOMC minutes are not yet dated on the Fed calendar. Driver set unchanged from the approved December 18 snapshot; calendar-day decay leaves Fed effective at 8.25 and BoC at 0.50. Consensus unchanged (Reuters factbox Dec 16; Wealth Professional Dec 15)."
 }
