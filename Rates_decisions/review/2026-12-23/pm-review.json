@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2026-12-23T09:36:00-05:00",
+  "snapshot_date": "2026-12-23",
+  "candidate_sha256": "04355e5466032db6657498e10940dc42a3a33ef87b7d5ec5f4ab2f0c1859cd7f",
+  "verdict": "REVISE",
+  "executive_summary": "Independent six-check review of the 2026-12-23 09:12:46 ET refresh (candidate 04355e54). candidate.json hashes exactly to candidate.sha256 (04355e546603...), the committed blob of data/current.json equals the candidate bytes (worktree differs only by CRLF), structural-flags.json is [], the worktree is clean, publish.py --check reports structure valid / no structural flags, and operator commit ae08a70 touched only data/current.json plus the review bundle. Verdict REVISE on two numeric misstatements in the new November PCE card and the Fed pricing note; the live probabilities themselves reproduce. Everything else verifies on the primaries: the Dec 9 FOMC statement (federalreserve.gov) raised the target range 25bp to 4.00-4.25% on a 12-0 vote and kept ample reserves; the Dec 9 SEP prints 2027 median 4.6% (central tendency 4.6-4.9) vs 4.1 in September, 2027 core PCE 2.7 (2.5) and PCE 2.4 (2.3); the Oct 28 statement held 3.75-4.00 on a 10-2 vote (Cook, Hammack dissenting to hike); the BoC raised the overnight rate 25bp to 2.75% (Bank Rate 3.00%, deposit 2.70%) citing 2.2% Q3 growth, 2.4% over the first three quarters after upward revisions, less slack, a Q4 US-tariff export drag, inflation too high and elevated producer/import price pressures, with the next decision Jan 27 and MPR; BEA Nov PCE (08:30 ET today) prints +0.1% m/m / 3.8% y/y headline and +0.2% / 3.4% core (highest since Nov 2023; October revised to 3.9%/3.3%); the BEA Q3 GDP third estimate is unrevised at 4.3% (PCE price index 2.2%, core 2.6%); Census Nov retail sales 0.0% m/m, +6.2% y/y, control +0.7%, gasoline stations -5.3%; BLS Nov CPI -0.1% m/m / 3.7% y/y, core +0.2% / 2.9%; StatCan Nov CPI 2.4% y/y / -0.6% m/m (ex-gasoline 2.0%) and Oct GDP +0.2% after September's -0.3%, November advance -0.1%; Williams' 15 Dec NY Fed speech (2% only in 2029; 2.5% 2027, 2.25% 2028; some further tightening likely appropriate next year). Pricing reproduces at the candidate's own as_of: Kalshi one-minute bars at 14:12Z show Fed H25 0.86/0.87, H0 0.13/0.14, H26 0.01/0.02, C25/C26 0/0.01 (sum 1.025 -> 85.85/13.17/0.98, +21.5bp to 4.340%) and BoC HOLD 0.90/0.91, H25 0.09/0.11, tails 0/0.01 (sum 1.020 -> 10.29/88.73/0.98, +2.3bp to 2.773%); historical driver legs verified on the same series (Fed H25 0.595 at 14:00 to 0.680 at 15:00 on 9 Dec on 109,203 contracts; 0.775/0.805/0.79 on 15 Dec; 0.78/0.79 through the 16 Dec 08:30 print; 0.665 -> 0.735 on 10 Dec then 0.72/0.74 at the 11 Dec 18:00 close; BoC H25 0.265 on 11 Dec to 0.11 at 09:14 on 14 Dec). Polymarket at review time 87.8/11.4/0.8 Fed (candidate 88/11/1 at 09:11 ET) and 10.25/89.0/0.75 BoC (candidate 10/89/1 at 09:06 ET), drift <=0.4pp. Since the snapshot the thin BoC Kalshi book has re-priced (HOLD 0.90/0.91 -> 0.88/0.91, H25 0.09/0.11 -> 0.11/0.13; 10.3% -> 12.1% hike at 09:28 ET), a 1.8pp post-snapshot drift = minor/next_cycle. Scores recompute exactly: Fed 6 cards (5H/1D, raw +10 at the cap, effective 8.25, mean |w| 2.33), market 8.33, economist 7.5, consensus 8.04, composite 8.14 strong hike lean; BoC 4 cards (raw +2, effective 1.5), market 0.71, economist 0.0, consensus 0.46, composite 0.98 hold; the two December SEP cards are now one card, the Nov PCE card is added, BoC drivers unchanged. Consensus is current (Fed: Reuters factbox Dec 22 via Yahoo, most brokerages see at least two more 25bp hikes in 2027, most starting in January; BoC: mpamag Dec 21, Oxford Economics Dec 17 report and Desjardins hold 2.75% through 2027). Calendar rows verify (BoC Summary of Deliberations today 13:30 ET; BLS Jan 8 payrolls and Jan 13 CPI 08:30 ET; FOMC Jan 26-27 with decision Jan 27; BoC Jan 27 with MPR). The two majors: (1) the Fed pricing note and the PCE card both say the Kalshi +25bp leg was 0.815 mid at the 21 Dec snapshot; the 21 Dec snapshot recorded 0.845 (0.815 was the 18 Dec snapshot), so the two-day move is +2.0pp, not +5pp, and the note contradicts the same document's notes (83.9% -> 85.9%); (2) the PCE card's data.forecast states the Dow Jones/WSJ consensus as headline +0.1% m/m, but Dow Jones polled headline unchanged (0.0%) and +3.7% y/y, so +0.1% m/m was a 0.1pp beat and delta_label's 'in line m/m' is wrong for the headline. Freshness passes: as_of 09:12:46 ET sits ~22 minutes before this review.",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "fail",
+    "drivers": "fail",
+    "market_validation": "fail",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "major",
+      "field": "meetings.fed.pricing.note, drivers.fed.hawkish[4].market_validation",
+      "issue": "Wrong prior-snapshot baseline for the Kalshi +25bp leg. Both fields state the leg was 0.815 mid at the 21 Dec snapshot, 0.865 mid at 09:12 ET today (pricing note) and 0.815 mid at the 21 Dec snapshot to 0.855 at 09:06 ET on 23 Dec (PCE card). The 21 Dec frozen candidate recorded H25 0.845 (and closed its own note with 0.815 mid at the 18 Dec snapshot, 0.845 mid at 09:10 ET); 0.815 was the 18 Dec snapshot. The claimed two-day move is therefore +2.0pp, not +5.0pp, and the pricing note contradicts the same document's notes (Fed hike odds rose from 83.9% to 85.9%). Same class of mis-dated Kalshi leg that forced the 2026-12-14 REVISE.",
+      "evidence": "Rates_decisions/review/2026-12-21/candidate.json meetings.fed.pricing.note: Normalized mids (raw sum 1.025): H25 0.845 ... 0.815 mid at the 18 Dec snapshot, 0.845 mid at 09:10 ET; 2026-12-18 review records H25 0.81/0.82. Kalshi candlesticks KXFEDDECISION-27JAN-H25 period_interval=1 fetched 2026-12-23T14:32Z: 2026-12-21 14:04-14:12Z bid 0.84 / ask 0.85 (mid 0.845); 2026-12-23 14:06Z 0.85/0.86 (0.855), 14:12Z 0.86/0.87 (0.865), 14:28Z 0.86/0.87.",
+      "disposition": "must_fix"
+    },
+    {
+      "severity": "major",
+      "field": "drivers.fed.hawkish[4].data.forecast, drivers.fed.hawkish[4].data.delta_label",
+      "issue": "The new November PCE card writes the outcome into the consensus: data.forecast says Headline +0.1% m/m / 3.7% y/y; core +0.2% m/m / 3.3% y/y (Dow Jones, WSJ) and delta_label says Core 0.1pp above consensus on y/y; in line m/m. The Dow Jones poll expected headline prices unchanged (0.0% m/m) and +3.7% y/y, so the +0.1% m/m print was a 0.1pp beat, not in line; only core m/m was in line. This also misstates the basis of the card's surprise=0 weight.",
+      "evidence": "BEA Nov PCE release fetched 2026-12-23T14:22Z: PCE price index +0.1% m/m, +3.8% y/y; ex food and energy +0.2% m/m, +3.4% y/y. FXEmpire 23 Dec: Economists polled by Dow Jones had expected headline prices to be unchanged for the month and up 3.7% annually; Yahoo Finance 23 Dec: Monthly headline inflation also clocked in higher than expected at 0.1% versus expectations for no change; CNBC 23 Dec: 3.8% vs Dow Jones 3.7%, Dow Jones core consensus 3.3%.",
+      "disposition": "must_fix"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.boc.pricing.probabilities, meetings.boc.pricing.note",
+      "issue": "The Kalshi BoC ladder re-priced after the snapshot: at 09:28 ET the book is HOLD 0.88/0.91 and H25 0.11/0.13 (normalized 12.1% hike / 86.9% hold / 1.0% cut) versus the candidate's 10.29/88.73/0.98 at 09:12:45 ET, a 1.8pp gap. The page's as_of is ~16 minutes later than the candidate's, so this is post-snapshot repricing, not a read error; next cycle should re-fetch and stamp the latest venue as_of.",
+      "evidence": "Kalshi candlesticks KXCBDECISIONCANADA-27JAN27-HOLD/-H25 period_interval=1: 14:12-14:21Z HOLD 0.90/0.91, H25 0.09/0.11 (matches candidate); 14:24Z HOLD 0.88/0.90, H25 0.09/0.13; 14:28Z HOLD 0.88/0.91, H25 0.11/0.13. Live list endpoint fetched 2026-12-23T14:28:37Z: HOLD 0.88/0.91, H25 0.11/0.13, H25P/C25/C25P 0.00/0.01.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.fed.pricing.note, notes",
+      "issue": "The BlueGamma SOFR OIS cross-check no longer reproduces: candidate cites 82% hike / 18% hold, +20bp from 4.13% and a 3.9pp gap to Kalshi, while the live page (same As of 23 Dec 2026 header, footer Last update: 22 Dec 2026) prints 83% hike / 17% hold, +21bp from 4.13%, a 2.9pp gap. Likely an intraday page refresh between 09:12 and 09:29 ET rather than a misread; the stale-table disclosure still holds.",
+      "evidence": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/federal-reserve-interest-rate-forecast fetched 2026-12-23T14:29Z: Current federal funds rate 4.13% Next meeting: 27 Jan 2027 Market-implied move: +21 bp Hike 83% Hold 17% Cut 0% As of 23 Dec 2026 ... 83% probability ... +21 bp from ... 4.13%; Last update: 22 Dec 2026. BoC page same fetch: Hike 18% Hold 82% ... +4 bp matches candidate.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.boc.hawkish[0].market_validation",
+      "issue": "Carried-over BoC statement card mixes last-trade prints with mid quotes: HOLD leg 0.79 at the 9 Dec 18:00 ET close is the 18:00 last trade (book 0.75/0.78, mid 0.765), and 0.73-0.74 through 11 Dec is above the 11 Dec closing book 0.72/0.73 (mid 0.725). Direction and the 14 Dec 0.89 mid reproduce.",
+      "evidence": "Kalshi candlesticks KXCBDECISIONCANADA-27JAN27-HOLD: 2026-12-09 18:00 ET bid 0.75 / ask 0.78, price 0.79; 2026-12-11 16:00-18:00 ET bid 0.72 / ask 0.73; 2026-12-14 09:12-09:14 ET bid 0.88 / ask 0.90 (mid 0.89).",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "notes",
+      "issue": "The CME FedWatch figures (85% hike / 15% hold for Jan-27; 82.7% before the print) are still cited without a URL, as asked in the 2026-12-18 next_cycle minor. This round they do verify against Reuters coverage, so nothing is wrong with the numbers; add the article URL next cycle.",
+      "evidence": "Reuters via Yahoo Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists (22 Dec): Traders see an 85% chance of a rate hike in January, according to CME's FedWatch Tool - https://finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html; Reuters 23 Dec pre-print wrap: Fed funds futures imply an 82.7% probability of a 25bp increase ... according to CME Group's FedWatch tool; Reuters 23 Dec Traders bet on further Fed rate hikes in 2027 confirms traders added to January and March bets after the data.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "betting.fed[0], betting.boc[0], meetings.fed.pricing.note (prior-round 2026-12-21 minors)",
+      "issue": "Prior-round next_cycle minors confirmed fixed against the new bytes: the Polymarket entries were re-stamped (Fed as_of 14:11:01Z, BoC 14:06:42Z) and the live gamma-api reproduces them within 0.4pp; the BlueGamma parenthetical that misdescribed the page is gone and the note now matches the header/footer split; the FedWatch figure carries the Reuters attribution.",
+      "evidence": "gamma-api events fed-decision-in-january-20260729233815502 (updatedAt 2026-12-23T14:24:53Z, 0.875 hike25 + 0.0085 hike50+ -> 87.8/11.4/0.8) vs candidate 88/11/1; bank-of-canada-decision-in-january-2027 (updatedAt 14:26:52Z, 0.10 hike25 + 0.0025 hike50+ -> 10.25/89.0/0.75) vs candidate 10/89/1; 2026-12-21 candidate minor text absent from 2026-12-23 candidate.",
+      "disposition": "fixed"
+    }
+  ],
+  "flags_dispositioned": []
+}
