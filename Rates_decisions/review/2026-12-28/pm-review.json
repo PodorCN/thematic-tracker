@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2026-12-28T09:36:00-05:00",
+  "snapshot_date": "2026-12-28",
+  "candidate_sha256": "7728e8facfd920ea1917debb776da0874f16456e6b07c3bb3d263a3fa6b362a1",
+  "verdict": "APPROVED",
+  "executive_summary": "Independent six-check review of the 2026-12-28 09:10:07 ET snapshot (candidate 7728e8fa). candidate.json hashes exactly to candidate.sha256 (7728e8facfd9...), canonical(data/current.json) equals the candidate bytes, structural-flags.json is [], the worktree is clean, operator commit 2771ca7 touched only data/current.json plus the review bundle, and publish.py --check reports structure valid / no structural flags. Pricing reproduces at the candidate's own as_of: Kalshi one-minute candlesticks put the Jan-27 Fed ladder at 14:05-14:07Z at H25 0.885 (0.88/0.89), H26 0.015, H0 0.105, C25 0.005, C26 0.005 (raw sum 1.015; normalized 88.67 hike / 10.35 hold / 0.98 cut; expected 4.347%), and the BoC ladder at 14:01-14:06Z at HOLD 0.885, H25 0.115, H25P 0.005, C25 0.005, C25P 0.005 (raw sum 1.015; 11.82 / 87.19 / 0.99; expected 2.780%). Polymarket minute history at 14:04Z (Fed) and 14:02Z (BoC) reproduces 89/10/1 and 12/88/0 with raw five-leg sums 1.0075 and 1.0085. Scoring recomputes exactly: Fed base 10, effective 6.75, market 8.56, economist 7.5, consensus 8.19, composite 7.47 (strong hike lean); BoC base 2, effective 0.00, market 0.89, economist 0.0, consensus 0.58, composite 0.29 (hold); mean |weight| 2.33 Fed / 3.00 BoC, every weight_breakdown sums, no driver predates the 2026-12-09 meeting. Official policy verified on the primaries: the Dec 9 FOMC statement raised the target range 25bp to 4 to 4-1/4 percent on a 12-0 vote with ample reserves and inflation elevated; the Dec SEP prints a 2027 median of 4.6% (central tendency 4.6-4.9), 2027 core PCE 2.7% and PCE 2.4%, 2026 4.1%, against September 4.1 / 2.5 / 2.3; the BoC raised the overnight rate 25bp to 2.75% (Bank Rate 3%, deposit 2.70%), and the Dec 23 Summary of Governing Council deliberations records a clear consensus, stimulus no longer needed, with members prepared to assess incoming information before further adjustments. Second venues match the disclosed figures: BlueGamma SOFR OIS headed 'As of 28 Dec 2026' at 77% hike / 23% hold / +19bp with a 'Last update: 24 Dec 2026' footer at capture (79/21 and +20bp by 09:35 ET), BlueGamma CORRA 'As of 24 Dec 2026' 9/91 at +2bp, CME FedWatch about 85% (Reuters 24 Dec; Seoul Economic Daily 28 Dec), newsfailures.com futures monitor 85% on 28 Dec, 3.7pp below the Kalshi book. Calendar entries check out on primaries: FOMC minutes Dec 30 14:00 ET (three-week rule), BLS Jan 8 Employment Situation and Jan 13 CPI, StatCan Canada CPI Jan 18, BoC BOS and CSCE Jan 18, Fed Jan 26-27 and BoC Jan 27 next decisions, and TSX closed Dec 28 in lieu of Boxing Day with US markets open. Prior-round minors fixed: the BoC cross-check gap label is now 0.99pp (cut bucket) and the Reuters factbox poll_summary now reproduces the source wording. Remaining items are minor and next-cycle only, so no escalation applies.",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "pass",
+    "drivers": "pass",
+    "market_validation": "pass",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "minor",
+      "field": "meetings.boc.pricing.note, betting.boc[0], betting.fed[0] (prior-round 2026-12-25 minor)",
+      "issue": "Prior-round minor confirmed fixed against the new bytes: the BoC Polymarket cross-check now reports the largest bucket gap as 0.99pp in the cut bucket instead of the old 1.6pp hike-bucket label, and both Polymarket entries were re-stamped (Fed 14:04:13Z, BoC 14:02:15Z) with values that reproduce.",
+      "evidence": "Candidate meetings.boc.pricing.note 'Polymarket cross-check 12/88/0 at 09:02 ET (largest bucket gap 0.99pp, cut bucket)' vs probabilities cut 0.00985 and betting.boc[0].probabilities cut 0; data-api.polymarket.com/v2/prices-history fetched 2026-12-28T14:30Z: BoC at 14:02Z hold 0.885 / hike25 0.12 (normalized 88.06 / 11.94 / 0), Fed at 14:04Z no-change 0.105, 25bp increase 0.885, 50+ increase 0.0085 (raw sum 1.0075).",
+      "disposition": "fixed"
+    },
+    {
+      "severity": "minor",
+      "field": "consensus.fed.poll_summary (prior-round 2026-12-25 minor)",
+      "issue": "The paraphrase is gone: the factbox lead is now quoted in the source's own terms ('many global brokerages expect ... at least two more 25-basis-point rate hikes in 2027 ... with most forecasting increases as early as January'), so the 'most' modifier no longer attaches to the two-hike claim.",
+      "evidence": "finance.yahoo.com/economy/policy/articles/factbox-wall-st-brokerages-expect-122155060.html fetched 2026-12-28: 'Dec 22 (Reuters) - Many global brokerages expect the US Federal Reserve to deliver at least two more 25-basis-point rate hikes in 2027 as inflation stays above the central bank's target, with most forecasting increases as early as January'; candidate consensus.fed.poll_summary 'Reuters factbox (Dec 22): many global brokerages expect at least two more 25bp hikes in 2027, with most forecasting the next increase as early as January.'",
+      "disposition": "fixed"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.fed.pricing.note, notes, drivers.fed.hawkish[4].market_validation",
+      "issue": "The CME FedWatch and futures-monitor figures are still quoted without URLs, now for a fourth consecutive round (flagged 2026-12-18, 2026-12-23, 2026-12-25). They are now attributed to named outlets and every number checks out, but a reader cannot follow a link; add the three URLs or drop the figures next cycle.",
+      "evidence": "Reuters 24 Dec gold wrap (aib.ie Reuters syndication, 24/12/2026): 'Traders are now pricing in an 85% chance of a US rate hike in January, up from 83% before the inflation data, according to CME's FedWatch Tool'; en.sedaily.com/world/2026/12/28 'FedWatch Puts January Hike Odds at 85%', published 2026.12.28; newsfailures.com/fed-rate-odds fetched 2026-12-28T14:31Z: 'Prices of December 28, 2026, delayed ... 85% hike, 15% no change ... +21 bp'; candidate note cites Reuters (24 Dec), Seoul Economic Daily (28 Dec) and newsfailures.com with no URLs.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "notes",
+      "issue": "The wrap-up sentence 'No Fed or BoC principal communication' drops the December 15 qualifier that the 2026-12-25 snapshot carried ('No Fed or BoC principal communication since December 15 (Williams; Macklem)'), so it reads as if no principal has spoken since the December 9 decision. The Dec 15 Macklem speech is a financial-stability/AI speech with no policy-rate content, so leaving it off the driver set is right; only the dating needs 'since December 15' restored next cycle.",
+      "evidence": "2026-12-25 candidate notes 'No Fed or BoC principal communication since December 15 (Williams; Macklem)'; bankofcanada.ca/2026/12/financial-stability-in-the-age-of-ai/ fetched via r.jina.ai 2026-12-28: Governor Tiff Macklem, Greater Vancouver Board of Trade, December 15 2026, full text contains no occurrence of 'policy rate'; 2026-12-28 candidate notes: 'No Fed or BoC principal communication (the Fed Board speeches page was last updated December 18 with a Vice Chair for Supervision Bowman speech ...)'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "notes",
+      "issue": "The Boxing Day observance is attributed to 'the Bank of Canada calendar'; that page did not render its holiday table from this host, while the exchange calendar confirms the closure. Attribute the market closure to TMX/TSX rather than the central-bank calendar next cycle.",
+      "evidence": "bankofcanada.ca/about/holiday-calendar/ fetched through r.jina.ai 2026-12-28 returned navigation only, no holiday rows; TMX Group release (investors.tmx.com, 2 Dec 2026): 'TSX, TSXV, TSX Alpha Exchange and Montreal Exchange will be closed ... Monday, December 28, 2026, in lieu of Boxing Day'; tsx.com trading calendar: 'In Lieu of Boxing Day - Monday, December 28, 2026'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.fed.pricing.probabilities, betting.fed[0], meetings.fed.pricing.note",
+      "issue": "Venues drifted after the snapshot's own as_of: Kalshi H25 moved from 0.88/0.89 to 0.89/0.90 (normalized hike 88.67 -> 88.78), the live Polymarket hold leg reads 0.105 against the candidate's rounded 0.10, and the BlueGamma Fed page moved from 77% hike / +19bp to 79% / +20bp by 09:35 ET. All of it is post-as_of repricing inside one tenth of a point on the primary book, not a read error; re-stamp at the freshest venue as_of next cycle.",
+      "evidence": "api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXFEDDECISION-27JAN at 2026-12-28T14:26Z: H25 0.89/0.90, H26 0.01/0.02, H0 0.10/0.11, C25 0.00/0.01, C26 0.00/0.01 (raw sum 1.025); gamma-api fed-decision-in-january-20260729233815502 at 14:26:19Z: no change 0.105, 25 bps increase 0.885, 50+ 0.0085; bluegamma.io federal-reserve page at 14:33Z: 'Hike 79% Hold 21% Cut 0% ... +20 bp ... As of 28 Dec 2026' vs the candidate note's 77% / 23% / +19bp.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.fed.pricing.note, notes",
+      "issue": "Display rounding: the Fed cut share is printed as '0.98% cut' while the stored 0.00985 rounds to 0.99%; the BoC note prints 0.99% for the identical value. Cosmetic only, no effect on any stored probability or score.",
+      "evidence": "Candidate probabilities.cut 0.00985; note text '88.67% hike / 10.35% hold / 0.98% cut' vs BoC note '11.82% hike / 87.19% hold / 0.99% cut' for the same 0.00985; recomputed cut share = 0.010/1.015 = 0.9852%.",
+      "disposition": "next_cycle"
+    }
+  ],
+  "flags_dispositioned": []
+}
