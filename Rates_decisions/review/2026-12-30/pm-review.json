@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2026-12-30T09:39:36-05:00",
+  "snapshot_date": "2026-12-30",
+  "candidate_sha256": "114f49e0084c5cfe88bf7637931c64237cff69ec7901df63a6724fccf16110e7",
+  "verdict": "APPROVED",
+  "executive_summary": "Independent six-check review of the 2026-12-30 09:35:07 ET snapshot (candidate 114f49e0). candidate.json hashes exactly to candidate.sha256 (114f49e0084c...), canonical(data/current.json) and canonical(candidate.json) match the same digest, structural-flags.json is [], publish.py --check reports structure valid / no structural flags, verify_data_only_changes.py passes (4 changed paths on a87d836..b9131af), and escalation is not triggered (2026-12-25 and 2026-12-28 were both APPROVED with zero major findings). Pricing reproduces at the candidate's own as_of: Kalshi live API at 14:37:43-44Z and 1-min candlesticks at 14:27-14:37Z confirm the Fed Jan-27 ladder H25 0.86/0.87 (0.865), H26 0.01/0.02 (0.015), H0 0.13/0.14 (0.135), C25/C26 0.00/0.01 (raw sum 1.025; normalized 85.85% hike / 13.17% hold / 0.98% cut; expected 4.340%, +21.5bp; H25 vol 2.93M / OI 1.49M) and the BoC Jan-27 ladder HOLD 0.93/0.94 (0.935), H25 0.05/0.06 (0.055), tails 0.00/0.01 (raw sum 1.005; normalized 5.97% hike / 93.03% hold / 1.00% cut; expected 2.762%, +1.2bp; HOLD vol 39.5k / OI 22.4k, H25 vol 46.4k / OI 36.6k). Polymarket v2 prices-history at 2026-12-30T14:27:00Z reproduces raw five-leg sums 1.011500 (Fed: 87.05/12.36/0.59 -> 87/12/1) and 1.001500 (BoC: 4.44/95.36/0.20 -> 5/95/0 via fetch_betting.mjs largest-remainder rounding). BlueGamma Fed matches exactly (87% hike / 13% hold, +22bp, As of 30 Dec 2026, footer Last update: 29 Dec 2026); CNBC Briefing Room (Dec 30, CME FedWatch 85%), predictionmarketspicks.com (84% / 86.5% / 87.5%) and Anadolu Agency (Dec 29, 81.5% CME / 89% Kalshi) all return HTTP 200 and match. Official policy verified on primaries: Dec 9 FOMC +25bp to 4.00-4.25% (12-0), Dec SEP 2027 median 4.6% / core PCE 2.7% / PCE 2.4%, Fed speeches last updated Dec 18 (no key principal since Williams Dec 15), BoC Dec 9 +25bp to 2.75% and Dec 23 deliberations, Dec 30 14:00 ET FOMC minutes upcoming; BEA Nov PCE (+0.1% / 3.8%, core +0.2% / 3.4%), StatCan Nov CPI (2.4% / -0.6%), Census Nov retail sales (0.0% / control +0.7%), and NY Fed Williams Dec 15 all verify. New driver boc-d3 accurately captures Governor Macklem's Dec 28 18:12 ET Global News interview ('fair assessment' further 2027 hikes unlikely) with Kalshi repricing verified on 60m candlesticks (0.115 -> 0.085 -> 0.055, -6.0pp); Global News misprinted Jan 28 while candidate rightly retains Jan 27. Scores recompute exactly (Fed base 10, eff 6.25 after fed-h3 15d decay step, mkt 8.28, econ 7.5, cons 8.01, comp 7.13 strong hike lean; BoC base -1, eff -2.0, mkt 0.38, econ 0.0, cons 0.25, comp -0.88 hold). Zero critical/major findings; six minor next_cycle items noted for citation tightness and cross-check gap labels (BlueGamma BoC 10% vs 11%, BoC bucket gap 1.96pp hold vs 1.00pp hike, CMT sibling URL & 2027 path split, RatesQuant Dec 10 factbox date, PMP 'Dec 30 9:00 AM' header, 'our foot' wording).",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "pass",
+    "drivers": "pass",
+    "market_validation": "pass",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "minor",
+      "field": "meetings.fed.pricing.note, notes (prior-round 2026-12-28 minors)",
+      "issue": "Prior-round minors confirmed fixed against the new bytes: CME FedWatch and second-venue monitors now carry working HTTPS URLs (CNBC, predictionmarketspicks.com, Anadolu Agency); the 'since December 15' qualifier is restored for Fed principal communications; venues are freshly stamped for Dec 30; and display rounding matches stored probabilities (Fed 0.00976 -> 0.98%, BoC 0.00995 -> 1.00%). The Dec 28 Boxing Day calendar attribution is retired as markets are open.",
+      "evidence": "HTTP 200 verified for https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html ('85% probability of a 25-basis-point hike'), https://predictionmarketspicks.com/tools/fed-rate-tracker/january-2027 ('86.5% / 87.5% / 84.0%'), and https://mobil.aa.com.tr/en/economy/odds-of-january-fed-rate-hike-climb-to-89-as-inflation-concerns-persist/4174182 ('81.5%'); candidate notes read 'No Fed principal communication since Williams on December 15'; federalreserve.gov/newsevents/speech/2026-speeches.htm shows 'Last Update: December 18, 2026'.",
+      "disposition": "fixed"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.boc.pricing.note, notes",
+      "issue": "The BoC Polymarket cross-check states 'largest bucket gap 1.00pp, hike bucket', which misstates both the magnitude and the bucket. Against stored betting.boc[0] (0.05/0.95/0.00) and Kalshi (0.0597/0.93035/0.00995), the largest bucket gap is 1.96pp in the hold bucket (cut 1.00pp, hike 0.97pp). Cosmetic text only; no effect on stored probabilities or scores.",
+      "evidence": "Candidate meetings.boc.pricing.probabilities = {hike: 0.0597, hold: 0.93035, cut: 0.00995} vs betting.boc[0].probabilities = {hike: 0.05, hold: 0.95, cut: 0}; recomputed |diff|*100 = {hike: 0.97, hold: 1.96, cut: 1.00}. Candidate note text: 'largest bucket gap 1.00pp, hike bucket'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.fed.pricing.note, notes",
+      "issue": "The Fed Polymarket cross-check labels the largest bucket gap '1.15pp, hike bucket', whereas the hold bucket gap is marginally wider at 1.17pp (|13.171 - 12.00| vs |85.854 - 87.00|). Cosmetic 0.02pp label blemish with no score impact.",
+      "evidence": "Candidate meetings.fed.pricing.probabilities = {hike: 0.85854, hold: 0.13171, cut: 0.00976} vs betting.fed[0].probabilities = {hike: 0.87, hold: 0.12, cut: 0.01}; recomputed |diff|*100 = {hike: 1.15, hold: 1.17, cut: 0.02}.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.boc.pricing.note, notes",
+      "issue": "BlueGamma CORRA OIS fetched at 14:31:47Z (page dateTime 2026-12-30T14:31:29, 15s before Kalshi's 14:31:44Z stamp) showed 10% hike / 90% hold (+3bp from 2.75%), 1pp below the candidate's 11% hike / 89% hold (+3bp), making the gap to Kalshi 4.0pp rather than 5.0pp. Secondary disclosure venue only; likely an intraday refresh or cache skew, not averaged into scores.",
+      "evidence": "Direct fetch of https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-canada-interest-rate-forecast (Date: Wed, 30 Dec 2026 14:31:47 GMT): 'dateTime\":\"2026-12-30T14:31:29\"', 'Hike 10% Hold 90% Cut 0%', 'Market-implied move: +3 bp', 'As of 30 Dec 2026', 'Last update: 29 Dec 2026'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "consensus.boc.poll_summary, consensus.boc.source_url",
+      "issue": "The Jan 27 hold consensus is accurate (TD, CIBC, Desjardins, National Bank, RBC and BMO all expect a hold on Jan 27), but the National Bank 'January hold with a final hike in April' detail resides on CMT's sibling Newsdesk brief rather than the linked overview URL, and the overview opens by noting 4 of the Big Six expect at least one more hike later in 2027 (omitting RBC/BMO/Scotiabank's later-2027 calls). Cite the sibling URL and note the later-2027 split next cycle.",
+      "evidence": "https://www.canadianmortgagetrends.com/2026/12/housing-and-interest-rate-forecasts-for-2027/ states 'Four of the Big Six expect at least one more increase' and names Desjardins/TD/CIBC at 2.75% through 2027 without mentioning April; National Bank's Jan-hold/April-hike detail is at https://www.canadianmortgagetrends.com/newsdesk/2026/12/29/national-bank-sees-boc-holding-rates-until-april/ (Dec 29, 3:47 PM).",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "consensus.fed.as_of, consensus.fed.poll_summary",
+      "issue": "RatesQuant's page update timestamp is Dec 29 (for Goldman's Dec 27 restatement), while the underlying 16-firm Reuters factbox table is dated Dec 10. All counts match (11 of 16 net hikes in 2027; HSBC, Wells Fargo, Standard Chartered unchanged; Citi net cuts), and leaving call_share=null is correct because net-2027 counts differ from January-27 calls. Clarify the underlying Dec 10 factbox date next cycle.",
+      "evidence": "https://ratesquant.com/news/wall-street-fed-forecasts-after-hike-barclays-morgan-stanley-2027-hikes header reads 'Updated Dec 29, 2026, 12:20 AM EST' while table caption reads 'Selected 2027 Fed calls after the December hike (Reuters factbox, Dec 10; Goldman updated Dec 16 and Dec 27)'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.fed.pricing.note, drivers.boc.dovish[2].reason",
+      "issue": "Two tiny attribution blemishes: predictionmarketspicks.com displays 'Last updated Dec 30, 9:00 AM EST' rather than 'Dec 29 close' (values 84% / 86.5% / 87.5% match), and boc-d3.reason writes 'a foot off the gas' in single quotes where Global News prints 'our foot off the gas'. Non-material.",
+      "evidence": "predictionmarketspicks.com/tools/fed-rate-tracker/january-2027 fetched 2026-12-30T14:24:41Z prints 'Last updated Dec 30, 9:00 AM EST' above the 86.5% / 87.5% / 84.0% comparison table; globalnews.ca/news/12208495/bank-of-canada-no-more-interest-hikes-tiff-macklem/ prints 'we've just taken our foot off the gas'.",
+      "disposition": "next_cycle"
+    }
+  ],
+  "flags_dispositioned": []
+}
