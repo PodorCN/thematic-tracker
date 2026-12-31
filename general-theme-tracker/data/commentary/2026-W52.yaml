@@ -1,0 +1,238 @@
+week: 2026-W52
+data_quality: production
+sources:
+- firm: 'Federal Reserve'
+  title: 'Minutes of the Federal Open Market Committee, December 8-9, 2026 (December 30)'
+  url: https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm
+  key_takeaway: 'Almost all participants judged further increases in the target range would likely be appropriate; most said progress on inflation had stalled, a couple saw merit in a 50 basis point move, and the target range is 4.00-4.25%.'
+  related_themes:
+  - us-rates-repricing
+  - gold-war-premium-unwind
+  - ai-capex-supercycle
+  - crypto-quantum-unwind
+- firm: 'Federal Reserve'
+  title: 'FOMC statement, December 9, 2026'
+  url: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+  key_takeaway: 'The Committee raised the target range a quarter point to 4.00-4.25% on a 12-0 vote and said it will deliver price stability; the December projections pointed to at least two more hikes in 2027.'
+  related_themes:
+  - us-rates-repricing
+  - gold-war-premium-unwind
+  - ai-capex-supercycle
+- firm: 'Federal Reserve'
+  title: 'FOMC meeting calendar'
+  url: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+  key_takeaway: 'The next meeting is January 26-27, 2027; no projections are scheduled at that meeting.'
+  related_themes:
+  - us-rates-repricing
+  - gold-war-premium-unwind
+  - ai-capex-supercycle
+  - crypto-quantum-unwind
+- firm: 'CNBC'
+  title: 'Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show (December 30)'
+  url: https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html
+  key_takeaway: 'Almost all participants judged further increases would likely be appropriate; a couple saw merit in a 50 basis point move if inflation failed to progress; the dot plot pointed to at least two more hikes in 2027.'
+  related_themes:
+  - us-rates-repricing
+  - gold-war-premium-unwind
+  - ai-capex-supercycle
+- firm: 'CNBC'
+  title: 'Stock market news for Dec. 30, 2026: Dow drops nearly 500 points as tech weakness drags market to a third losing day'
+  url: https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html
+  key_takeaway: 'The S&P 500 fell 0.84% to 7,331.44 and the Nasdaq 0.83%; Nvidia and Meta fell about 2% while CrowdStrike, Palo Alto Networks and Fortinet gained about 3% after the Gemini breach disclosure.'
+  related_themes:
+  - ai-capex-supercycle
+  - cyber-ai-defense-spend
+  - us-rates-repricing
+- firm: 'CNBC'
+  title: 'Stock futures are flat as traders limp into final trading day of 2026 (December 30)'
+  url: https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html
+  key_takeaway: 'All three major averages fell for a third straight session; the S&P 500 and Nasdaq are up 7.1% and 6.4% for 2026.'
+  related_themes:
+  - ai-capex-supercycle
+  - us-rates-repricing
+- firm: 'Market close report'
+  title: 'Market Close - Tuesday, December 29, 2026: Dow 50,455.94, S&P 500 7,393.40, Nasdaq 24,936.33'
+  url: https://ndaq.com/market-close-tuesday-december-29-2026-dow-50455-94-sp-500-7393-40-nasdaq-24936-33
+  key_takeaway: 'The S&P 500 fell 0.34% and the Nasdaq 0.61% as chip shares led declines; Micron fell 4.54% and Nvidia 1.23%; the 10-year yield was 5.06%.'
+  related_themes:
+  - ai-capex-supercycle
+  - us-rates-repricing
+  - crypto-quantum-unwind
+- firm: 'CNBC'
+  title: 'Gold falls to five-week low as dollar firms, Fed minutes signal more hikes (December 30)'
+  url: https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html
+  key_takeaway: 'Spot gold fell 0.4% to $3,528.97 after touching $3,513.48, its lowest since November 25; February futures settled at $3,533.60; markets price an 85% chance of a January hike.'
+  related_themes:
+  - gold-war-premium-unwind
+  - us-rates-repricing
+- firm: 'CNBC'
+  title: 'Gold falls more than 1% as dollar firms, traders eye Fed minutes (December 29)'
+  url: https://www.cnbc.com/2026/12/29/gold-price-today-metals-federal-reserve.html
+  key_takeaway: 'Spot gold slid 1.5% to $3,540.74 and February futures settled 1.1% lower at $3,564.20 as the dollar firmed and Treasury yields rose.'
+  related_themes:
+  - gold-war-premium-unwind
+- firm: 'CNBC'
+  title: 'Oil prices dip despite fresh Houthi strikes on Saudi energy facilities (December 30)'
+  url: https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html
+  key_takeaway: 'Brent settled $2.34 lower at $87.03 and WTI $2.57 lower at $76.36 after EIA crude stocks rose 5 million barrels to 428.3 million versus a 2.1 million-barrel draw expected.'
+  related_themes:
+  - oil-war-premium
+- firm: 'Reuters via Euronext'
+  title: 'Oil prices up more than 3% on escalating Middle East attacks (December 22)'
+  url: https://live.euronext.com/en/financial-news/oil-prices-more-3-escalating-middle-east-attacks
+  key_takeaway: 'Brent settled at $93.90, up 3.6%, and WTI at $84.34 after Houthi attacks on Saudi energy sites and four tankers on fire in the Strait of Hormuz.'
+  related_themes:
+  - oil-war-premium
+- firm: 'House of Saud'
+  title: 'Brent crude falls $3.25 to settle at $90.65 a barrel (December 23)'
+  url: https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026
+  key_takeaway: 'The EIA reported an 828,000-barrel build to 423.3 million against a 764,000-barrel draw expected; Brent settled 3.46% lower and WTI 3.62% lower at $81.29.'
+  related_themes:
+  - oil-war-premium
+- firm: 'EIA'
+  title: 'Weekly Petroleum Status Report, week ended December 25, 2026 (December 30)'
+  url: https://ir.eia.gov/wpsr/summary.txt
+  key_takeaway: 'Commercial crude inventories rose about 5.0 million barrels to 428.3 million, about 1% above the five-year average; distillate stocks rose 4.4 million barrels and gasoline fell 0.5 million.'
+  related_themes:
+  - oil-war-premium
+- firm: 'CNBC'
+  title: 'Trump says he will let export control bill become law without his signature (December 27)'
+  url: https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html
+  key_takeaway: 'Trump said he would not sign the Export Controls Modernization Act but would let it become law without his signature; it bars Nvidia''s advanced Blackwell chips to China and requires congressional notification for other sales.'
+  related_themes:
+  - ai-capex-supercycle
+- firm: 'PBS/AP'
+  title: 'Trump says he won''t sign AI chips export control bill but it can become law without him (December 27)'
+  url: https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him
+  key_takeaway: 'The export controls become law January 1; the bill bans Nvidia''s more advanced Blackwell chips to China and requires the administration to notify Congress when certain chips are approved for sale to China.'
+  related_themes:
+  - ai-capex-supercycle
+- firm: 'ChipDispatch'
+  title: 'Congress passes AI-chip export curbs 331-0; Nvidia leads semiconductor selloff (December 22)'
+  url: https://chipdispatch.com/articles/congress-approves-ai-chip-export-curbs-331-0-sending-bill-to-trump
+  key_takeaway: 'The House passed the Export Controls Modernization Act 331-0; S&P Global cut Nvidia to AA- and Nvidia fell 4.6% while the semiconductor ETF lost 4.7%.'
+  related_themes:
+  - ai-capex-supercycle
+- firm: 'CNBC'
+  title: 'PCE inflation November: core inflation accelerated to a three-year high (December 23)'
+  url: https://www.cnbc.com/2026/12/23/pce-inflation-november.html
+  key_takeaway: 'Headline PCE was 3.8% year over year and core PCE rose to 3.4%, a three-year high; the 10-year Treasury yield rose above 5.02%.'
+  related_themes:
+  - us-rates-repricing
+  - gold-war-premium-unwind
+  - ai-capex-supercycle
+- firm: 'Google'
+  title: 'Unauthorized external access to a standalone cloud testing environment (December 29)'
+  url: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+  key_takeaway: 'An attacker exploited a vulnerability involving an employee credential to copy code from two Gemini 4 models, Hydrogen and Carbon, on December 24-25; Google saw no access to customer, user or training data.'
+  related_themes:
+  - cyber-ai-defense-spend
+  - ai-capex-supercycle
+- firm: 'CBS News'
+  title: 'Hacker stole code from two of Google''s Gemini AI models (December 29)'
+  url: https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach
+  key_takeaway: 'Alphabet said the hacker used an employee''s credentials to enter a cloud testing environment hosting Gemini 4 Hydrogen and Gemini 4 Carbon; Google blocked the access.'
+  related_themes:
+  - cyber-ai-defense-spend
+- firm: 'NBC News (Reuters)'
+  title: 'Google says hacker stole code of two Gemini AI models in data breach (December 29)'
+  url: https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960
+  key_takeaway: 'Repeated reporting that the attacker exploited a vulnerability involving an employee credential; experts called it the first disclosed theft of AI technology from a major Silicon Valley firm.'
+  related_themes:
+  - cyber-ai-defense-spend
+- firm: 'BleepingComputer'
+  title: 'Google confirms hackers stole Gemini 4 AI model code in breach (December 29)'
+  url: https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach
+  key_takeaway: 'Alphabet''s Form 8-K said the attack occurred on December 24 and 25 and the attacker exploited an employee credential to breach a standalone cloud testing environment.'
+  related_themes:
+  - cyber-ai-defense-spend
+- firm: 'BreachNews'
+  title: 'Halo takes hosted HaloPSA platform offline after public Halo2Shell exploit (December 28)'
+  url: https://breachnews.com/cyber-attacks/halopsa-hosted-platform-offline-halo2shell-public-exploit
+  key_takeaway: 'Halo Service Solutions took every hosted HaloPSA instance offline on December 27 after a researcher published the Halo2Shell exploit chain at about 20:35 UTC; hosted instances were patched and restored on December 28.'
+  related_themes:
+  - cyber-ai-defense-spend
+- firm: 'Buckrail'
+  title: 'Gordon declares state of emergency over cyberattacks on Wyo servers (December 28)'
+  url: https://buckrail.com/gordon-declares-state-of-emergency-over-cyberattacks-on-wyo-servers/
+  key_takeaway: 'Wyoming Governor Mark Gordon declared a state of emergency after four attacks in the last month on state systems; five National Guard members were assigned during a Monday afternoon press conference.'
+  related_themes:
+  - cyber-ai-defense-spend
+- firm: 'Morningstar / Dow Jones'
+  title: 'Cybersecurity stocks climb amid high-profile cyberattacks (December 30)'
+  url: https://www.morningstar.com/news/dow-jones/202612302952/cybersecurity-stocks-climb-amid-high-profile-cyberattacks
+  key_takeaway: 'Cybersecurity stocks climbed amid heightened concerns about cyber threats following several high-profile attacks, including the Google Gemini breach and an incident at RS Group.'
+  related_themes:
+  - cyber-ai-defense-spend
+- firm: 'Bitcoin Magazine'
+  title: 'Bitcoin price roars toward $50,000 in late-day rally (December 30)'
+  url: https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000
+  key_takeaway: 'Bitcoin reached $49,946.35 at 5:11 p.m. ET in a late surge after US stocks closed lower, with about $32.3 million of short positions liquidated; the move began at 4:13 p.m. ET and no clear news cause was established.'
+  related_themes:
+  - crypto-quantum-unwind
+- firm: 'BBN Times'
+  title: 'Bitcoin price today: BTC jumps to within $54 of $50,000 as it shrugs off Fed warning (December 30)'
+  url: https://www.bbntimes.com/financial/bitcoin-price-today-btc-nears-50000-fed-minutes
+  key_takeaway: 'Bitcoin rose from about $48,200 to $49,946 in roughly an hour after the US close; US spot bitcoin ETFs lost $12.7 million on Tuesday, ending three days of inflows; the Fear and Greed Index was 10.'
+  related_themes:
+  - crypto-quantum-unwind
+- firm: 'TokenPost'
+  title: 'Bitcoin climbs above $51,000 on OKX with 4.34% intraday gain (December 30)'
+  url: https://www.tokenpost.com/news/investing/84420
+  key_takeaway: 'Bitcoin was quoted at $51,011.30 on OKX, a 4.34% intraday gain, as the late-evening rally extended.'
+  related_themes:
+  - crypto-quantum-unwind
+- firm: 'Statistics Canada'
+  title: 'Gross domestic product by industry, October 2026 (December 23)'
+  url: https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm
+  key_takeaway: 'Real GDP rose 0.2% in October after a 0.3% contraction, led by a 3.2% jump in mining and oil extraction while services fell 0.2%.'
+  related_themes:
+  - ca-bank-earnings-momentum
+- firm: 'Bank of Canada'
+  title: 'Policy interest rate'
+  url: https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/
+  key_takeaway: 'The Bank of Canada raised its policy rate 25 basis points to 2.75% on December 9, 2026; the next decision is January 27, 2027.'
+  related_themes:
+  - ca-bank-earnings-momentum
+- firm: 'OPEC'
+  title: 'OPEC+ 43rd ministerial meeting statement (November 29)'
+  url: https://www.opec.org/pr-detail/2063628-29-november-2026.html
+  key_takeaway: 'The group deferred its 2027 output levels to a June 6, 2027 meeting, or earlier if market conditions permit, and kept December quotas into January.'
+  related_themes:
+  - oil-war-premium
+- firm: 'Invesco'
+  title: 'QQQ ETF facts and fees'
+  url: https://www.invesco.com/qqq-etf/en/home.html
+  key_takeaway: 'QQQ total expense ratio 0.18%; the fund holds the Nasdaq-100 and is among the most liquid US ETFs.'
+  related_themes:
+  - ai-capex-supercycle
+- firm: 'iShares'
+  title: 'iShares Bitcoin Trust ETF (IBIT)'
+  url: https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf
+  key_takeaway: 'IBIT sponsor fee 0.25%; the fund holds spot bitcoin and is the largest US spot bitcoin ETF.'
+  related_themes:
+  - crypto-quantum-unwind
+- firm: 'SPDR Gold Shares'
+  title: 'SPDR Gold Shares (GLD)'
+  url: https://www.spdrgoldshares.com/
+  key_takeaway: 'GLD expense ratio 0.40%; the fund holds allocated gold bullion.'
+  related_themes:
+  - gold-war-premium-unwind
+- firm: 'State Street'
+  title: 'Energy Select Sector SPDR Fund (XLE)'
+  url: https://www.ssga.com/us/en/intermediary/etfs/funds/the-energy-select-sector-spdr-fund-xle
+  key_takeaway: 'XLE gross expense ratio 0.08%; the fund holds integrated oil and oil-services companies.'
+  related_themes:
+  - oil-war-premium
+- firm: 'iShares'
+  title: 'iShares 20+ Year Treasury Bond ETF (TLT)'
+  url: https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf
+  key_takeaway: 'TLT expense ratio 0.15%; the fund holds 20-year-and-longer Treasuries.'
+  related_themes:
+  - us-rates-repricing
+- firm: 'First Trust'
+  title: 'First Trust NASDAQ Cybersecurity ETF (CIBR)'
+  url: https://www.ftportfolios.com/retail/etf/etfsummary.aspx?Ticker=CIBR
+  key_takeaway: 'CIBR total expense ratio 0.58%; the fund holds listed cybersecurity and network-security companies.'
+  related_themes:
+  - cyber-ai-defense-spend

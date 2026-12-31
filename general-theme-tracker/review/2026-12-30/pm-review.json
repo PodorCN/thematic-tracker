@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "reviewer-profile-gemini-helium",
+  "operator": "gemini-helium-writer",
+  "reviewed_at": "2026-12-30T21:22:30-05:00",
+  "snapshot_date": "2026-12-30",
+  "candidate_sha256": "38441c7f5542ccd821876fb37cb4a598d82a717935f687ff9c9e2f40c99a28fe",
+  "verdict": "APPROVED",
+  "executive_summary": "Independent single-pass PM review (round-1 rework re-review) of the frozen 2026-12-30 (2026-W52) General Theme Tracker candidate (sha256 38441c7f5542ccd821876fb37cb4a598d82a717935f687ff9c9e2f40c99a28fe, byte-identical to candidate.sha256 and evidence/handoff.md; structural-flags.json = []; publish.py --check --week 2026-W52 and npm run validate both exit 0; git status lists only data/*/2026-W52 and review/2026-12-30/). Reviewer identity disclosure: although the task prompt expected gemini-4-neon, this cron session ran under gemini-helium inside the separate reviewer profile and fresh session; signed honestly as reviewer-profile-gemini-helium so model-separation policy can be verified by the user before publishing. Round-1 blocker resolved: only theme_oil_war_premium.yaml was edited since round 1 (mtime 21:20:12 vs 20:12:55 for the other six themes), and themes[oil-war-premium].events[2], chain[2], and body_text now accurately state that Dec 29 Brent ($89.37, -0.87%) and WTI ($78.93, -1.20%) settled lower BEFORE the late Houthi attack claims (~19:30-19:40 UTC settlement vs ~20:41 UTC claim, corroborated live by Gold Dollar Daily, Admiral Markets, Finance Daily US, and AInvest), with events[2].type updated to macro and events[2].source attributing both Yahoo BZ=F/CL=F closes and CNBC. All six checks pass. Quantitative recomputation from evidence/raw/*.json and evidence/closes.json reproduces all 21 returns (max error 0.000049pp), 21 excess spreads (max error 0.000049pp), 559 rebased series points (max error 0.000050), 30 event return pairs (max error 0.000048pp), 7 proxy closes (0.00000 diff), 7 20-session volume ratios (QQQ 0.69497 -> 0.695 rounded to 0.70x), 9 market-strip entries, and prose spot checks (^TNX/^TYX/^FVX, CIBR record $124.30/+1.35%/+3.03%, CRWD +3.41%, PANW +3.00%, FTNT +3.27%, IBIT +0.70%, BTC-USD +6.96%, NVDA, MU, QQQ, GLD, XLE, TLT, ZEB.TO 1M -1.98% vs TSX +1.05%). Live web checks confirm Dec 30 Brent $87.03 (-2.62%) / WTI $76.36 (-3.26%) / EIA +5.0M bbl to 428.3M, Dec 8-9 FOMC minutes verbatim quotes ('almost all participants', '50 basis points', 'stalled'), SPX 7,331.44 (-0.84%), spot gold $3,528.97 / low $3,513.48 / Feb futures $3,533.60, Google's Dec 24-25 Gemini 4 Hydrogen/Carbon breach, and Dec 30 cyber close moves. Nine non-blocking minor findings are logged as next_cycle (zero critical/major). User confirmation is still required to publish.",
+  "checks": {
+    "excess_math": "pass",
+    "timing_source": "pass",
+    "freshness": "pass",
+    "readability": "pass",
+    "theme_noise": "pass",
+    "proxy_tradability": "pass"
+  },
+  "findings": [
+    {
+      "severity": "minor",
+      "field": "themes[gold-war-premium-unwind].events[1].title",
+      "issue": "Imprecise comparison after October revision: states 'headline PCE held at 3.8%', whereas the cited Dec 23 CNBC report notes October headline PCE was revised higher to 3.9% (3.8% matched the prior unrevised October print, edging down 0.1pp from revised 3.9%).",
+      "evidence": "candidate themes[gold-war-premium-unwind].events[1].title: 'headline PCE held at 3.8%'; evidence/sources/cnbc_pce_1223.txt: 'October's inflation figure was revised higher to 3.9%.'",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "themes[oil-war-premium].events[1].event_time_utc, themes[oil-war-premium].events[2].event_time_utc, themes[oil-war-premium].events[3].event_time_utc",
+      "issue": "Timestamp hygiene: EIA inventory events stamp 21:00:00Z (equity close) despite naming the 10:30 a.m. ET (15:30:00Z) release in return_window; events[2] stamps 21:00:00Z matching the equity return_window while crude settled ~19:30-19:40 UTC and Houthi claims broke ~20:41 UTC.",
+      "evidence": "candidate themes[oil-war-premium].events[1].event_time_utc='2026-12-23T21:00:00Z', events[2]='2026-12-29T21:00:00Z', events[3]='2026-12-30T21:00:00Z' (events[1] and [3] cite 'EIA release 10:30 a.m. ET').",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "themes[oil-war-premium].summary",
+      "issue": "Precision polish: says 'Houthi attacks on Saudi energy sites failed to lift prices', conflating the Dec 22 attacks (which lifted crude to $93.90) with the unverified late Dec 29 claimed attacks shrugged off on Dec 30.",
+      "evidence": "candidate themes[oil-war-premium].summary: 'Houthi attacks on Saudi energy sites failed to lift prices.' vs body_text 'the Houthis claimed attacks' and explainer 'not independently verified'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "themes[gold-war-premium-unwind].summary",
+      "issue": "Minor rounding gap between spot close and intraday low: says 'more than 37% below its January record', echoing CNBC verbatim, while quoted spot $3,528.97 is -36.92% below $5,594.82 (intraday low $3,513.48 is -37.20%).",
+      "evidence": "candidate themes[gold-war-premium-unwind].summary: 'more than 37% below its January record'; live CNBC https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html ('over 37% from January's record high of $5,594.82'); 3528.97/5594.82-1=-36.92%, 3513.48/5594.82-1=-37.20%.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "themes[us-rates-repricing].depends_on[0..1]",
+      "issue": "Inconsistent if_bull/if_bear polarity: for inverse proxy TLT, depends_on uses if_bull for rising-yield/thesis-confirming outcomes (bearish for TLT) rather than asset outcomes as used in gold-war-premium-unwind.",
+      "evidence": "candidate themes[us-rates-repricing].depends_on[0].if_bull='The Fed signals another hike and the 10-year holds above 5.00%.' vs themes[gold-war-premium-unwind].depends_on[0].if_bull='The Fed pauses and the dollar softens.'",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "themes[gold-war-premium-unwind].chain[2].detail, themes[oil-war-premium].chain[3].detail",
+      "issue": "Chain traceability hygiene: two chain details cite S&P 500 daily returns (-0.34%, -0.84%) absent from the same theme's body_text or events prose (note: oil chain[2] no longer cites S&P 500 after round-1 rework). All cited figures match closes.json.",
+      "evidence": "gold chain[2]: 'while the S&P 500 lost 0.34%' (2026-12-28->2026-12-29 ^GSPC -0.3447%); oil chain[3]: 'and the S&P 500 0.84%' (2026-12-29->2026-12-30 ^GSPC -0.8380%).",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "themes[crypto-quantum-unwind].explainer",
+      "issue": "Imprecise data-series label for BTC-USD quote: the $51,374 (+6.96%) quote comes from Yahoo meta.regularMarketPrice stamped 2026-12-31T01:02:27Z (8:02 p.m. ET Dec 30), while the daily bar for 2026-12-30 was patched from that snapshot; timing mismatch vs IBIT's 16:00 ET close is already disclosed.",
+      "evidence": "evidence/raw/BTC_USD.json meta.regularMarketPrice=51374.23, regularMarketTime=2026-12-31T01:02:27+00:00; closes.json BTC-USD['2026-12-30']=[51374.23,...], BTC-USD['2026-12-31']=[51374.23046875,...].",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "themes[ai-capex-supercycle].events[2].url, themes[ca-bank-earnings-momentum].events[2].url",
+      "issue": "Source URL hygiene: chipdispatch.com returned HTTP 403 on writer fetch (prefer linking primary clerk.house.gov Roll Call 382), and ca-bank events[2] links a raw Yahoo JSON API endpoint rather than a human-readable page.",
+      "evidence": "candidate ai-capex-supercycle.events[2].url='https://chipdispatch.com/articles/congress-approves-ai-chip-export-curbs-331-0-sending-bill-to-trump'; ca-bank-earnings-momentum.events[2].url='https://query1.finance.yahoo.com/v8/finance/chart/ZEB.TO?period1=1761955200&period2=1798848000&interval=1d&events=div%2Csplits'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "evidence/sources/fed_fomccalendars.txt",
+      "issue": "Evidence capture truncation: fed_fomccalendars.txt is 16,002 bytes and truncates before the 2027 meetings table (standalone evidence/handoff.md is now present and matches the new SHA). Jan 26-27 2027 FOMC date was corroborated live in round 1.",
+      "evidence": "evidence/sources/fed_fomccalendars.txt size=16002 bytes; evidence/handoff.md lists sha256 '38441c7f5542ccd821876fb37cb4a598d82a717935f687ff9c9e2f40c99a28fe'.",
+      "disposition": "next_cycle"
+    }
+  ],
+  "flags_dispositioned": []
+}

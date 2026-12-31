@@ -1,0 +1,355 @@
+schema_v: 1
+id: gold-war-premium-unwind
+week: '2026-W52'
+title: 'Gold: Five-Week Low as Fed Stays Hawkish'
+status: Continuing
+status_note: 'Continuing: GLD fell 2.74% on the week to $322.23 as spot gold hit a five-week low on more-hike minutes.'
+conviction: Med
+horizon: 'Tactical 2-8w'
+created_at: '2026-10-27'
+updated_at: '2026-12-30'
+data_quality: production
+summary: |-
+  Gold's war hedge keeps failing. GLD returned -2.74% over one week against -0.64% for the S&P 500, -2.99% over one month and -18.69% this year, closing at $322.23. Spot gold fell 0.4% to $3,528.97 on December 30 and touched $3,513.48, its lowest since November 25; February futures settled at $3,533.60. The Fed's December minutes showed almost all officials expect more hikes and the dollar held near a 22-month high. Gold is more than 37% below its January record and set for its worst year since 2013. Continuing means real rates and the dollar set the price.
+chain:
+- when: 'Dec 9'
+  label: 'The Fed raised rates and its 2027 path'
+  detail: 'The target range rose to 4.00-4.25% and the median projection put the funds rate at 4.6% at the end of 2027.'
+- when: 'Dec 23'
+  label: 'Core PCE hit a three-year high of 3.4%'
+  detail: 'Core PCE rose to 3.4% and headline PCE was 3.8%; GLD still rose 0.49% while the S&P 500 gained 0.82%.'
+- when: 'Dec 29'
+  label: 'Yields rose and gold fell 1.5%'
+  detail: 'Spot gold fell 1.5% to $3,540.74 and GLD fell 1.45% while the S&P 500 lost 0.34%.'
+- when: 'Dec 30'
+  label: 'The Fed minutes confirmed more hikes'
+  detail: 'Spot gold slipped 0.4% to $3,528.97, near a five-week low, and GLD fell 0.62%.'
+body_text: |-
+  GLD closed at $322.23 on December 30, down 0.62%, 2.74% lower over one week against a 0.64% fall for the S&P 500, 2.99% lower over one month and 18.69% lower this year.
+
+  The trigger is the rate path and the dollar, not war risk. Spot gold fell 1.5% to $3,540.74 on December 29 as Treasury yields rose and February futures settled 1.1% lower at $3,564.20. On December 30 the Fed's December minutes showed almost all officials expect further rate increases; spot gold slipped 0.4% to $3,528.97 after touching $3,513.48, its lowest since November 25, and GLD fell 0.62% while the S&P 500 fell 0.84%. The dollar index held near a 22-month high and markets priced an 85% chance of a January hike (CME via CNBC).
+
+  The prior expectation was that war headlines would restore a haven bid. The marginal change is that sticky inflation and a firm dollar keep real yields rising. The competing explanation is year-end portfolio selling. So what: watch the January 13 CPI and January 27 FOMC.
+explainer: |-
+  Snapshot uses December 30 US closes (21:00 UTC). GLD returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns; GLD's price approximates one-tenth of an ounce of gold. 1W anchors December 23, 1M November 30, YTD December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; GLD's December 30 volume was 0.73x, so it fails. Spot gold, its 0.4% decline to $3,528.97, the $3,513.48 low, the $3,533.60 February futures settlement, the 22-month dollar high and the 85% January-hike odds are from CNBC's December 30 gold report; CNBC's $3,533.60 settlement differs by $3.50 from the Yahoo GC=F close of $3,530.10 used in the market strip. The December 29 spot and futures levels are from CNBC's December 29 gold report. Spot gold is a 24-hour quote and is not the return series.
+performance:
+  proxy_ticker: GLD
+  proxy_price: 322.23
+  currency: USD
+  return_type: price
+  ret_1w: -2.7406
+  ret_1m: -2.9866
+  ret_ytd: -18.6924
+  benchmark_ticker: ^GSPC
+  benchmark_name: S&P 500
+  benchmark_ret_1w: -0.637
+  benchmark_ret_1m: -0.1809
+  benchmark_ret_ytd: 7.0987
+  excess_1w: -2.1036
+  excess_1m: -2.8057
+  excess_ytd: -25.7911
+  as_of_utc: '2026-12-30T21:00:00Z'
+  source: 'Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=1761955200&period2=1798848000&interval=1d&events=div%2Csplits'
+  benchmark_rationale: |-
+    The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return.
+series:
+- date: '2026-09-08'
+  proxy: 100.0
+  benchmark: 100.0
+- date: '2026-09-09'
+  proxy: 100.9081
+  benchmark: 99.5157
+- date: '2026-09-10'
+  proxy: 99.1594
+  benchmark: 98.9337
+- date: '2026-09-11'
+  proxy: 99.7623
+  benchmark: 99.7845
+- date: '2026-09-14'
+  proxy: 98.2788
+  benchmark: 99.3023
+- date: '2026-09-15'
+  proxy: 98.6065
+  benchmark: 98.8559
+- date: '2026-09-16'
+  proxy: 98.0036
+  benchmark: 98.4139
+- date: '2026-09-17'
+  proxy: 99.6598
+  benchmark: 99.534
+- date: '2026-09-18'
+  proxy: 100.3628
+  benchmark: 99.7
+- date: '2026-09-21'
+  proxy: 99.6648
+  benchmark: 101.1882
+- date: '2026-09-22'
+  proxy: 100.0876
+  benchmark: 101.1875
+- date: '2026-09-23'
+  proxy: 98.2888
+  benchmark: 100.4237
+- date: '2026-09-24'
+  proxy: 97.9911
+  benchmark: 100.3989
+- date: '2026-09-25'
+  proxy: 98.4214
+  benchmark: 100.9108
+- date: '2026-09-28'
+  proxy: 94.5437
+  benchmark: 100.1325
+- date: '2026-09-29'
+  proxy: 95.7896
+  benchmark: 99.9651
+- date: '2026-09-30'
+  proxy: 95.2767
+  benchmark: 99.7136
+- date: '2026-10-01'
+  proxy: 95.757
+  benchmark: 99.9079
+- date: '2026-10-02'
+  proxy: 95.1016
+  benchmark: 100.6412
+- date: '2026-10-05'
+  proxy: 94.954
+  benchmark: 101.3088
+- date: '2026-10-06'
+  proxy: 95.6344
+  benchmark: 101.895
+- date: '2026-10-07'
+  proxy: 94.0358
+  benchmark: 101.6713
+- date: '2026-10-08'
+  proxy: 94.7213
+  benchmark: 101.1968
+- date: '2026-10-09'
+  proxy: 96.2123
+  benchmark: 101.7987
+- date: '2026-10-12'
+  proxy: 95.6044
+  benchmark: 101.7426
+- date: '2026-10-13'
+  proxy: 95.4843
+  benchmark: 101.7193
+- date: '2026-10-14'
+  proxy: 94.0633
+  benchmark: 100.5919
+- date: '2026-10-15'
+  proxy: 95.7445
+  benchmark: 100.9193
+- date: '2026-10-16'
+  proxy: 95.5694
+  benchmark: 99.8165
+- date: '2026-10-19'
+  proxy: 94.989
+  benchmark: 100.2243
+- date: '2026-10-20'
+  proxy: 94.4786
+  benchmark: 100.5089
+- date: '2026-10-21'
+  proxy: 94.8039
+  benchmark: 101.0901
+- date: '2026-10-22'
+  proxy: 92.3146
+  benchmark: 99.8685
+- date: '2026-10-23'
+  proxy: 91.7167
+  benchmark: 99.3505
+- date: '2026-10-26'
+  proxy: 92.0194
+  benchmark: 100.0424
+- date: '2026-10-27'
+  proxy: 93.1352
+  benchmark: 100.6396
+- date: '2026-10-28'
+  proxy: 93.4429
+  benchmark: 100.9182
+- date: '2026-10-29'
+  proxy: 92.207
+  benchmark: 100.6108
+- date: '2026-10-30'
+  proxy: 89.0073
+  benchmark: 98.7822
+- date: '2026-11-02'
+  proxy: 90.4758
+  benchmark: 98.2782
+- date: '2026-11-03'
+  proxy: 89.8779
+  benchmark: 98.6369
+- date: '2026-11-04'
+  proxy: 93.1877
+  benchmark: 100.1968
+- date: '2026-11-05'
+  proxy: 93.9383
+  benchmark: 95.8326
+- date: '2026-11-06'
+  proxy: 93.1952
+  benchmark: 96.134
+- date: '2026-11-09'
+  proxy: 94.949
+  benchmark: 98.3895
+- date: '2026-11-10'
+  proxy: 92.4047
+  benchmark: 98.0115
+- date: '2026-11-11'
+  proxy: 91.3565
+  benchmark: 99.2945
+- date: '2026-11-12'
+  proxy: 88.7847
+  benchmark: 98.9429
+- date: '2026-11-13'
+  proxy: 88.9248
+  benchmark: 98.5424
+- date: '2026-11-16'
+  proxy: 88.2943
+  benchmark: 96.6517
+- date: '2026-11-17'
+  proxy: 88.1817
+  benchmark: 95.6605
+- date: '2026-11-18'
+  proxy: 85.3573
+  benchmark: 95.4403
+- date: '2026-11-19'
+  proxy: 83.8537
+  benchmark: 93.5142
+- date: '2026-11-20'
+  proxy: 80.774
+  benchmark: 90.055
+- date: '2026-11-23'
+  proxy: 83.3133
+  benchmark: 94.3136
+- date: '2026-11-24'
+  proxy: 81.4195
+  benchmark: 93.8434
+- date: '2026-11-25'
+  proxy: 81.9198
+  benchmark: 93.6048
+- date: '2026-11-27'
+  proxy: 83.6586
+  benchmark: 95.0996
+- date: '2026-11-30'
+  proxy: 83.0957
+  benchmark: 95.7153
+- date: '2026-12-01'
+  proxy: 82.7129
+  benchmark: 96.4903
+- date: '2026-12-02'
+  proxy: 83.9112
+  benchmark: 96.452
+- date: '2026-12-03'
+  proxy: 85.765
+  benchmark: 96.5135
+- date: '2026-12-04'
+  proxy: 86.7883
+  benchmark: 95.0942
+- date: '2026-12-07'
+  proxy: 86.6557
+  benchmark: 94.1229
+- date: '2026-12-08'
+  proxy: 86.2128
+  benchmark: 94.573
+- date: '2026-12-09'
+  proxy: 88.2393
+  benchmark: 94.5859
+- date: '2026-12-10'
+  proxy: 84.5942
+  benchmark: 91.8297
+- date: '2026-12-11'
+  proxy: 85.2572
+  benchmark: 92.0851
+- date: '2026-12-14'
+  proxy: 83.8987
+  benchmark: 91.0219
+- date: '2026-12-15'
+  proxy: 84.8419
+  benchmark: 89.8344
+- date: '2026-12-16'
+  proxy: 83.8312
+  benchmark: 90.885
+- date: '2026-12-17'
+  proxy: 84.8569
+  benchmark: 93.7849
+- date: '2026-12-18'
+  proxy: 83.556
+  benchmark: 95.1497
+- date: '2026-12-21'
+  proxy: 82.8805
+  benchmark: 95.773
+- date: '2026-12-22'
+  proxy: 82.4777
+  benchmark: 95.3678
+- date: '2026-12-23'
+  proxy: 82.8855
+  benchmark: 96.1546
+- date: '2026-12-24'
+  proxy: 83.1682
+  benchmark: 96.8386
+- date: '2026-12-28'
+  proxy: 82.3126
+  benchmark: 96.6828
+- date: '2026-12-29'
+  proxy: 81.1168
+  benchmark: 96.3495
+- date: '2026-12-30'
+  proxy: 80.6139
+  benchmark: 95.5421
+proxies:
+- ticker: GLD
+  name: 'SPDR Gold Shares'
+  type: ETF
+  region: 'US'
+  expense: '0.40% expense ratio (State Street/World Gold Trust Services; unchanged from the approved W44 bundle)'
+  liquidity_note: 'December 30 volume 6.0 million shares, 0.73x its prior 20-session mean; the largest physically backed gold ETF.'
+  why_represents: 'Holds allocated gold bullion, so it tracks the spot price the war premium sits on.'
+  tracking_gap: 'It trades on US hours while spot gold trades nearly 24 hours, so overnight moves are delayed, and its premium to NAV can widen in stress. Issuer: https://www.spdrgoldshares.com/'
+events:
+- event_time_utc: '2026-12-09T19:00:00Z'
+  title: 'The Fed raised the target range a quarter point to 4.00-4.25% and projected a 4.6% funds rate for end-2027; GLD rose 2.35% while the S&P 500 was flat.'
+  source: 'Federal Reserve FOMC statement and projections (December 9, 2026); Yahoo Finance closes'
+  url: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+  type: policy
+  proxy_ret: 2.3505
+  benchmark_ret: 0.0136
+  return_window: 'event-day (2026-12-08 to 2026-12-09 completed common-session closes; decision at 2:00 p.m. ET)'
+- event_time_utc: '2026-12-23T13:30:00Z'
+  title: 'November core PCE inflation rose to 3.4%, a three-year high, and headline PCE held at 3.8%; GLD rose 0.49% while the S&P 500 gained 0.82%.'
+  source: 'BEA Personal Income and Outlays, November 2026 (8:30 a.m. ET); CNBC; Yahoo Finance closes'
+  url: https://www.cnbc.com/2026/12/23/pce-inflation-november.html
+  type: macro
+  proxy_ret: 0.4944
+  benchmark_ret: 0.8249
+  return_window: 'event-day (2026-12-22 to 2026-12-23 completed common-session closes; release at 8:30 a.m. ET)'
+- event_time_utc: '2026-12-29T21:00:00Z'
+  title: 'Spot gold slid 1.5% to $3,540.74 and February futures settled 1.1% lower at $3,564.20 as the dollar firmed and Treasury yields rose; GLD fell 1.45%.'
+  source: 'CNBC gold report (December 29, 2026); Yahoo Finance closes'
+  url: https://www.cnbc.com/2026/12/29/gold-price-today-metals-federal-reserve.html
+  type: macro
+  proxy_ret: -1.4528
+  benchmark_ret: -0.3447
+  return_window: 'event-day (2026-12-28 to 2026-12-29 completed common-session closes)'
+- event_time_utc: '2026-12-30T21:00:00Z'
+  title: 'Gold fell to a five-week low as the dollar held near a 22-month high and the Fed''s minutes showed almost all officials expect further hikes; spot gold fell 0.4% to $3,528.97 and GLD lost 0.62%.'
+  source: 'CNBC gold report (December 30, 2026); Federal Reserve minutes; Yahoo Finance closes'
+  url: https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html
+  type: macro
+  proxy_ret: -0.6199
+  benchmark_ret: -0.838
+  return_window: 'event-day (2026-12-29 to 2026-12-30 completed common-session closes)'
+depends_on:
+- event_name: 'FOMC decision'
+  due_date: '2027-01-27T19:00:00Z'
+  why_matters: 'The January meeting tests the 4.6% 2027 path; no projections are scheduled at this meeting. Calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm'
+  if_bull: 'The Fed pauses and the dollar softens.'
+  if_bear: 'Another hike is signalled and real yields rise again.'
+- event_name: 'US CPI, December'
+  due_date: '2027-01-13T13:30:00Z'
+  why_matters: 'Core inflation at 3.4% keeps the rate path in focus; BLS schedule: https://www.bls.gov/schedule/news_release/cpi.htm'
+  if_bull: 'Core CPI cools and gold retakes $3,650.'
+  if_bear: 'Core CPI stays firm and gold breaks below $3,500.'
+theme_vs_noise:
+  persistence: true
+  breadth: true
+  volume_confirm: false
+  falsifiable_catalyst: true
+  repricing_logic: true
+  score: 4
