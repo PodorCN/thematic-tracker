@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "independent-pm",
+  "operator": "rates-decisions-writer",
+  "reviewed_at": "2027-01-01T09:28:09-05:00",
+  "snapshot_date": "2027-01-01",
+  "candidate_sha256": "44ac805a0f64246bf69944c77e1d84ee1022e2adfa92e2ab0a1b2e07162fe2b0",
+  "verdict": "REVISE",
+  "executive_summary": "Independent six-check review of the 2027-01-01 09:11:34 ET snapshot (candidate 44ac805a0f64). Hash verification passes (candidate.json bytes == candidate.sha256 == canonical(data/current.json) == 44ac805a0f64246bf69944c77e1d84ee1022e2adfa92e2ab0a1b2e07162fe2b0), structural-flags.json is [], publish.py --check reports structure valid / no structural flags, verify_data_only_changes.py passes on 7c6f2df..c52e9e5 (4 paths), and escalation is not triggered (2026-12-28 and 2026-12-30 were both APPROVED with zero critical/major findings). Freshness passes (~17 min old at review), official policy checks pass on primaries (Dec 9 FOMC +25bp 12-0, Dec SEP 2027 4.6%/2.7%, Dec 30 FOMC minutes text, Dec 9 BoC +25bp to 2.75%, Dec 23 BoC deliberations, Williams Dec 15, Macklem Dec 28, Fed speeches last updated Dec 18), and all headline pricing reproduces at the snapshot as_of (Kalshi Fed 90.64%/8.37%/0.99% at 14:08Z, live 14:25:55Z unchanged; Kalshi BoC 7.96%/91.04%/1.00% verified on 14:08Z 1m candles and detail endpoint; Polymarket Fed 92/7/1 raw sum 1.004500 and BoC 8/92/0 live 0.998500; BlueGamma Fed 95%/+24bp and BoC 91% hold/+2bp; BTCC/CME FedWatch 87.3%; CondorEdge 88%/12%; rateprobability.com/boc 8.8%/+2.2bp cached; WatchTower 40%/61%; TradingEconomics 45%/55%). Scores recompute exactly (Fed base 10, eff 5.50, mkt 8.86, econ 7.50, cons 8.38, comp 6.94 lean hike; BoC base -1, eff -2.00, mkt 0.58, econ 0.00, cons 0.38, comp -0.81 hold). VERDICT: REVISE on three major findings across drivers and market_validation: (1) notes misattributes stale Dec 29 BoC bond yields (+3bp to 3.27%, +4bp to 3.74%) to the Dec 31 oil spike, missing the actual Dec 31 surge of +10bp to 3.33% (2Y) and +11bp to 3.83% (10Y) from Dec 30 closes of 3.23%/3.72%; (2) fed-h1 (upgraded w4->w5, surprise 1->2), meetings.fed.pricing.note, and notes attribute the Dec 30-Jan 1 +4.0pp/+4.8pp Kalshi and +2.3pp CME FedWatch move to the Dec 30 FOMC minutes, when FedWatch stayed flat at 85%, US 2Y eased ~2bp, and Kalshi H25 stayed flat at 0.865 through 17:00 ET Dec 30 (only +1.0pp at 18:00 ET on 352 contracts) — 75% of the Kalshi move and 100% of the FedWatch move occurred Dec 31-Jan 1 during the Iran/oil shock; (3) that Dec 31 oil/geopolitical shock (WTI +5.7% to ~$80.7, Brent +5.6% to ~$89, US 2Y/10Y +14.4bp, CA 2Y +10bp/10Y +11bp) is omitted from drivers[] despite driving most of the Dec 31 repricing across both banks. Do not publish; fix these three items, re-freeze --force, and submit for re-review.",
+  "checks": {
+    "official_policy": "pass",
+    "pricing": "pass",
+    "drivers": "fail",
+    "market_validation": "fail",
+    "freshness": "pass",
+    "decision_usefulness": "pass"
+  },
+  "findings": [
+    {
+      "severity": "major",
+      "field": "notes",
+      "issue": "Stale Dec 29 Government of Canada benchmark bond yields are misattributed to the Dec 31 oil spike, understating the Dec 31 bond-market move by 7bp on both the 2-year and 10-year tenors. notes states 'a December 31 oil spike ... Canada 2-year yield +3bp to 3.27%, 10-year +4bp to 3.74%, USD/CAD 1.4430.' In fact, 3.27% (+3bp vs Dec 24's 3.24%) and 3.74% (+4bp vs Dec 24's 3.70%) were the Dec 29 closes; yields fell on Dec 30 and surged far more on Dec 31. Replace with the official Dec 31 BoC Valet closes (and add the Dec 31 US Treasury jump for cross-market context).",
+      "evidence": "Bank of Canada Valet API fetched 2027-01-01: BD.CDN.2YR.DQ.YLD = 2026-12-24 3.24%, 2026-12-29 3.27%, 2026-12-30 3.23%, 2026-12-31 3.33% (+10bp d/d); BD.CDN.10YR.DQ.YLD = 2026-12-24 3.70%, 2026-12-29 3.74%, 2026-12-30 3.72%, 2026-12-31 3.83% (+11bp d/d); FXUSDCAD = 2026-12-30 1.4426, 2026-12-31 1.4434. Candidate notes quotes 3.27%/3.74% (matching moneyglobe.com's Dec 29 rows displayed beneath a Dec 31 timestamp). CNBC Dec 31 (https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html): US 2Y +14.4bp to 4.983%, 10Y +14.4bp to 5.20%.",
+      "disposition": "must_fix"
+    },
+    {
+      "severity": "major",
+      "field": "drivers.fed.hawkish[0].market_validation, drivers.fed.hawkish[0].weight, meetings.fed.pricing.note, notes",
+      "issue": "Broken causality and confounded market_validation: fed-h1 was upgraded from weight 4 (surprise 1) to weight 5 (surprise 2) using the Dec 30 09:31 ET to Jan 1 09:08 ET window (+4.0pp Kalshi, +4.8pp normalized hike odds, +2.3pp CME FedWatch), while deleting the original Dec 9 statement repricing (0.595 to 0.680, +8.5pp on 109,203 contracts). Both meetings.fed.pricing.note and notes attribute the Fed move to the Dec 30 FOMC minutes. Multiple independent witnesses show the Dec 30 minutes left FedWatch unchanged and US short-end yields lower, while 75% of the Kalshi move and 100% of the FedWatch move hit on Dec 31-Jan 1 during the Iran/oil spike. Restore the Dec 9 repricing in fed-h1.market_validation, isolate the actual Dec 30 post-minutes move, remove the minutes-only causal attribution in pricing.note and notes, and re-justify fed-h1's surprise=2 / weight=5 (and observed_at=2026-12-09 decay vs Dec 30 minutes date).",
+      "evidence": "Kalshi KXFEDDECISION-27JAN-H25 candlesticks fetched 2027-01-01: 12-30 18:59Z (13:59 ET) 0.86/0.87; flat 0.86/0.87 across 19:00Z-22:00Z (14:00-17:00 ET, 3h post-minutes); 12-30 23:00Z (18:00 ET) 0.87/0.88 on vol 352; then 12-31 15:00Z 0.88/0.89 (vol 99,092), 16:00Z 0.89/0.90 (vol 32,888), 01-01 09:00Z 0.90/0.91 (vol 36,405). CME FedWatch: 85% before Dec 30 minutes (CNBC, CME Group video) and unchanged at 85% after (https://en.sedaily.com/world/2026/12/31/fed-officials-back-more-rate-hikes-in-2027-float-half-point, https://www.stocktitan.net/articles/fed-minutes-december-2026-january-rate-decision), rising to 87.3% only on Dec 31 (https://btcc.com/en-US/news/flash-article/169338). CNBC Dec 30 (https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html): US 2Y eased ~2bp to 4.845% and 10Y flat at 5.064% post-minutes. Also inside fomcminutes20261209.htm, the Desk Survey of Market Expectations modal path cited March 2027 (not January) for the next hike.",
+      "disposition": "must_fix"
+    },
+    {
+      "severity": "major",
+      "field": "drivers.fed.hawkish, drivers.boc.hawkish",
+      "issue": "Missing dominant Dec 31 market driver: the Dec 31 oil and geopolitical shock (NYT report that the US is weighing renewed major strikes on Iran plus seven tanker fires in the Strait of Hormuz; WTI +5.7% to ~$80.7, Brent +5.6% to ~$89) drove a sharp global bond selloff and the bulk of the Dec 31 hike-odds repricing across both banks, yet it appears only as a BoC side note in notes and has no driver card in either bank (contrary to Rates_decisions/AGENT.md §3.4 next-meeting admission test). Add a concise Dec 31 oil/Iran-risk driver card (with verified wire URL, observed_at 2026-12-31, and accurate Dec 31 bond/Kalshi/FedWatch repricing) for Fed — and assess BoC too — while keeping raw unclamped sum(direction*weight) and effective_total strictly within [-10, +10] (e.g., if reverting fed-h1 to weight 4 frees +1 headroom or consolidating carried cards).",
+      "evidence": "Dec 31 oil/Iran reports: https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/ (Brent +6.05% $89.42, WTI +6% $80.95 at 10:15Z), https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html (US 2Y +14.4bp, 10Y +14.4bp), https://www.aa.com.tr/en/economy/oil-prices-extend-gains-to-over-5-as-iran-reports-7-tanker-fires-in-strait-of-hormuz/4176887 (Brent +5.6% $89, WTI +5.7% $80.70). BoC Valet Dec 31: 2Y +10bp (3.23%->3.33%), 10Y +11bp (3.72%->3.83%). Kalshi BoC H25 60m candles: 12-31 01:00Z 0.05/0.06 -> 12-31 21:00Z 0.08/0.09 (vol 1,027) -> 01-01 14:00Z 0.07/0.08. Candidate drivers.fed.hawkish contains only Dec 9, Dec 15, and Dec 23 items; drivers.boc.hawkish contains only Dec 9 items.",
+      "disposition": "must_fix"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.boc.pricing.note, meetings.fed.pricing.note, notes (prior-round 2026-12-30 minors)",
+      "issue": "Three prior-round minors confirmed fixed against the new bytes: BoC Polymarket largest bucket gap is now correctly reported as 1.00pp (cut bucket; hold gap 0.96pp); Fed Polymarket largest bucket gap is now correctly reported as 1.37pp (hold bucket; hike gap 1.36pp); BlueGamma CORRA OIS is freshly stamped for Dec 31 (91% hold / 9% hike, +2bp, footer 30 Dec 2026) and matches the live page verbatim.",
+      "evidence": "Candidate Fed probs {0.9064, 0.08374, 0.00985} vs Poly {0.92, 0.07, 0.01} -> |diff|*100 = {1.36, 1.374, 0.015}; BoC probs {0.0796, 0.91045, 0.00995} vs Poly {0.08, 0.92, 0.00} -> {0.04, 0.955, 0.995}; BlueGamma BoC fetched 2027-01-01T14:09:45Z shows 'As of 31 Dec 2026', 'Hike 9% Hold 91% Cut 0%', '+2 bp', 'Last update: 30 Dec 2026'.",
+      "disposition": "fixed"
+    },
+    {
+      "severity": "minor",
+      "field": "consensus.boc.source_url, consensus.boc.poll_summary",
+      "issue": "Carried from 2026-12-30: the National Bank 'January hold with a final hike in April' detail resides on CMT's sibling Newsdesk brief rather than the linked overview URL, and the overview notes 4 of the Big Six expect at least one more hike later in 2027 (omitting RBC/BMO/Scotiabank later-2027 calls). Add the sibling URL and note the later-2027 split next cycle.",
+      "evidence": "https://www.canadianmortgagetrends.com/2026/12/housing-and-interest-rate-forecasts-for-2027/ fetched 2027-01-01 reads 'Four of the Big Six expect at least one more increase' and names Desjardins/TD/CIBC at 2.75% without mentioning National Bank's April call (sibling URL linked on page: 'National Bank sees BoC holding rates until April').",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "consensus.fed.as_of, consensus.fed.poll_summary",
+      "issue": "Carried from 2026-12-30: RatesQuant's page update stamp is Dec 29 (for Goldman's Dec 27 restatement), while the underlying 16-firm Reuters factbox table is dated Dec 10. Clarify the Dec 10 underlying table date next cycle.",
+      "evidence": "https://ratesquant.com/news/wall-street-fed-forecasts-after-hike-barclays-morgan-stanley-2027-hikes fetched 2027-01-01 prints 'Dec 10, 2026, 8:10 AM EST • Updated Dec 29, 2026, 12:20 AM EST' and key point 'Update Dec 29: Goldman Sachs...'.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "drivers.boc.dovish[2].reason",
+      "issue": "Carried from 2026-12-30: boc-d3.reason quotes 'a foot off the gas' where Global News prints 'our foot off the gas'. Non-material quote blemish.",
+      "evidence": "https://globalnews.ca/news/12208495/bank-of-canada-no-more-interest-hikes-tiff-macklem/ fetched 2027-01-01 reads \"we've just taken our foot off the gas\".",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "meetings.fed.pricing.note, notes, calendar[3]",
+      "issue": "Minor citation and timestamp precision items: (a) CondorEdge displays 'updated Jan 1, 2027' / 'Synced 2027-01-01 14:21 UTC' rather than '31 Dec' (88% hike / 12% hold matches); (b) btcc.com prints 'Dec 31, 2026, 22:05' with no inline 'UTC' label; (c) WatchTower Terminal and TradingEconomics BoC outlier citations omit URLs (both verify verbatim); (d) calendar[3] BoC Business Outlook Survey / CSCE is marked date_only=true with null times even though the linked BoC release page explicitly lists 11:30 (ET).",
+      "evidence": "condoredge.com/central-banks/fedwatch extracted 2027-01-01: 'Live SSR Data Digest & Citation Table Synced 2027-01-01 14:21 UTC'; btcc.com/en-US/news/flash-article/169338 extracted: 'coinness Dec 31, 2026, 22:05'; bankofcanada.ca/2027/01/release-business-outlook-survey-and-canadian-survey-of-consumer-expectations-january-18-2027/ extracted: 'January 18, 2027 ... 11:30 (ET)'. WatchTower (40%/61%, 2.85%) and TradingEconomics (45%/55%, 2.86%) verified via search snippets.",
+      "disposition": "next_cycle"
+    }
+  ],
+  "flags_dispositioned": []
+}
