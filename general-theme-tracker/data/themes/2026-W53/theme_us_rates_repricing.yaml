@@ -1,0 +1,371 @@
+schema_v: 1
+id: us-rates-repricing
+week: 2026-W53
+title: 'US Rates: 10-Year Ends 2026 at 5.20%'
+status: Continuing
+status_note: 'Continuing: the 10-year closed at 5.200%, up 14.4 bp as Brent jumped 7.1%; TLT fell 1.74% to $77.79 on 1.78x volume.'
+conviction: Med
+horizon: Tactical 2-8w
+created_at: '2026-09-30'
+updated_at: '2027-01-01'
+data_quality: production
+summary: US borrowing costs ended 2026 at the year's high. TLT returned -2.36% over one week against -2.22% for the S&P 500, -4.56% over one month and -10.75% in 2026, closing at $77.79. The 10-year Treasury yield closed at 5.200% on December 31, up 14.4 basis points as Brent jumped 7.1% on a report that President Trump was weighing new strikes on Iran; the 30-year was 5.581% and the 2-year 4.983%. The Fed's December minutes pointed to more hikes. Continuing means the term-premium trade is intact; watch the January 13 CPI and January 27 FOMC.
+chain:
+- when: Dec 9
+  label: The Fed raised rates and its 2027 path
+  detail: The target range rose to 4.00-4.25% and the median projection put the funds rate at 4.6% at the end of 2027.
+- when: Dec 23
+  label: Core PCE hit a three-year high
+  detail: November core PCE was 3.4%; the 10-year held above 5% and TLT was flat.
+- when: Dec 30
+  label: Fed minutes confirmed a bias to more hikes
+  detail: Minutes said almost all officials expect further increases; the 10-year closed at 5.056% and TLT fell 0.35%.
+- when: Dec 31
+  label: Oil's jump lifted the 10-year to 5.200%
+  detail: Brent rose 7.1% on a report of new Iran strikes; the 10-year closed at 5.200% and TLT fell 1.74%.
+- when: Dec 31
+  label: The 10-year ends 2026 at 5.20%
+  detail: The 10-year ended a calendar year above 5.1% for the first time since 2000; TLT is 10.75% lower in 2026.
+body_text: |-
+  TLT closed at $77.79 on December 31, down 1.74%, 2.36% lower over one week against a 2.22% fall for the S&P 500, 4.56% lower over one month and 10.75% lower in 2026. The 10-year Treasury yield closed at 5.200% on the Yahoo index, up 14.4 basis points; the 30-year was 5.581% and the 5-year 5.031%.
+
+  The trigger is a fresh oil shock. The New York Times reported late on December 30 that President Trump was weighing major new strikes on Iran; Brent settled 7.1% higher at $90.33 on December 31 and the 2-year yield rose to 4.983%. That adds to the Fed's December minutes, which showed almost all officials expect further increases and some saw merit in a 50-basis-point move, and to November core PCE of 3.4%. Markets price an 85% chance of a January hike (CME via CNBC).
+
+  The prior expectation was that slower growth would pull yields lower. The marginal change is that energy risk now adds to inflation pressure. The competing explanation is thin holiday trading. So what: the January 13 CPI and January 27 FOMC decide the 5% test.
+explainer: 'Snapshot uses December 31 US closes (21:00 UTC). TLT returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns; TLT pays monthly distributions the price series omits. 1W anchors December 24, 1M November 30, and YTD the last session of 2026 (December 31), so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Yields are Yahoo index closes (^TNX, ^TYX, ^FVX) in percent; a basis point is 0.01 percentage point. The Treasury market closed at 2:00 p.m. ET on December 31. Volume confirmation needs 1.25 times the prior 20 sessions; TLT''s December 31 volume was 1.78x, so it passes. The 85% January-hike odds are CME FedWatch via CNBC, which notes the 10-year ended a calendar year above 5.1% for the first time since 2000. The New York Times report was published late on December 30; CNBC reported it and said the Pentagon declined to comment. The 2027 path is the median in the Fed''s December projections: https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm'
+performance:
+  proxy_ticker: TLT
+  proxy_price: 77.79
+  currency: USD
+  return_type: price
+  ret_1w: -2.3597
+  ret_1m: -4.5639
+  ret_ytd: 0.0
+  benchmark_ticker: ^GSPC
+  benchmark_name: S&P 500
+  benchmark_ret_1w: -2.2248
+  benchmark_ret_1m: -1.0772
+  benchmark_ret_ytd: 0.0
+  excess_1w: -0.1349
+  excess_1m: -3.4867
+  excess_ytd: 0.0
+  as_of_utc: '2026-12-31T21:00:00Z'
+  source: Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits
+  benchmark_rationale: The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return.
+series:
+- date: '2026-09-08'
+  proxy: 100.0
+  benchmark: 100.0
+- date: '2026-09-09'
+  proxy: 99.4282
+  benchmark: 99.5157
+- date: '2026-09-10'
+  proxy: 98.2725
+  benchmark: 98.9337
+- date: '2026-09-11'
+  proxy: 98.382
+  benchmark: 99.7845
+- date: '2026-09-14'
+  proxy: 98.455
+  benchmark: 99.3023
+- date: '2026-09-15'
+  proxy: 98.1874
+  benchmark: 98.8559
+- date: '2026-09-16'
+  proxy: 98.3942
+  benchmark: 98.4139
+- date: '2026-09-17'
+  proxy: 99.4891
+  benchmark: 99.534
+- date: '2026-09-18'
+  proxy: 98.8443
+  benchmark: 99.7
+- date: '2026-09-21'
+  proxy: 99.5134
+  benchmark: 101.1882
+- date: '2026-09-22'
+  proxy: 99.4526
+  benchmark: 101.1875
+- date: '2026-09-23'
+  proxy: 97.8832
+  benchmark: 100.4237
+- date: '2026-09-24'
+  proxy: 96.618
+  benchmark: 100.3989
+- date: '2026-09-25'
+  proxy: 96.4964
+  benchmark: 100.9108
+- date: '2026-09-28'
+  proxy: 95.6448
+  benchmark: 100.1325
+- date: '2026-09-29'
+  proxy: 95.1703
+  benchmark: 99.9651
+- date: '2026-09-30'
+  proxy: 94.6229
+  benchmark: 99.7136
+- date: '2026-10-01'
+  proxy: 94.5377
+  benchmark: 99.9079
+- date: '2026-10-02'
+  proxy: 94.2579
+  benchmark: 100.6412
+- date: '2026-10-05'
+  proxy: 93.8078
+  benchmark: 101.3088
+- date: '2026-10-06'
+  proxy: 94.0146
+  benchmark: 101.895
+- date: '2026-10-07'
+  proxy: 93.8565
+  benchmark: 101.6713
+- date: '2026-10-08'
+  proxy: 94.7324
+  benchmark: 101.1968
+- date: '2026-10-09'
+  proxy: 94.8662
+  benchmark: 101.7987
+- date: '2026-10-12'
+  proxy: 94.9513
+  benchmark: 101.7426
+- date: '2026-10-13'
+  proxy: 95.3406
+  benchmark: 101.7193
+- date: '2026-10-14'
+  proxy: 95.9732
+  benchmark: 100.5919
+- date: '2026-10-15'
+  proxy: 97.2871
+  benchmark: 100.9193
+- date: '2026-10-16'
+  proxy: 97.3844
+  benchmark: 99.8165
+- date: '2026-10-19'
+  proxy: 96.6667
+  benchmark: 100.2243
+- date: '2026-10-20'
+  proxy: 97.4818
+  benchmark: 100.5089
+- date: '2026-10-21'
+  proxy: 97.6156
+  benchmark: 101.0901
+- date: '2026-10-22'
+  proxy: 99.4404
+  benchmark: 99.8685
+- date: '2026-10-23'
+  proxy: 98.9538
+  benchmark: 99.3505
+- date: '2026-10-26'
+  proxy: 99.3674
+  benchmark: 100.0424
+- date: '2026-10-27'
+  proxy: 99.3066
+  benchmark: 100.6396
+- date: '2026-10-28'
+  proxy: 98.528
+  benchmark: 100.9182
+- date: '2026-10-29'
+  proxy: 99.1363
+  benchmark: 100.6108
+- date: '2026-10-30'
+  proxy: 99.562
+  benchmark: 98.7822
+- date: '2026-11-02'
+  proxy: 99.4282
+  benchmark: 98.2782
+- date: '2026-11-03'
+  proxy: 98.674
+  benchmark: 98.6369
+- date: '2026-11-04'
+  proxy: 99.4647
+  benchmark: 100.1968
+- date: '2026-11-05'
+  proxy: 99.6715
+  benchmark: 95.8326
+- date: '2026-11-06'
+  proxy: 99.6594
+  benchmark: 96.134
+- date: '2026-11-09'
+  proxy: 99.708
+  benchmark: 98.3895
+- date: '2026-11-10'
+  proxy: 98.3942
+  benchmark: 98.0115
+- date: '2026-11-11'
+  proxy: 98.4428
+  benchmark: 99.2945
+- date: '2026-11-12'
+  proxy: 96.983
+  benchmark: 98.9429
+- date: '2026-11-13'
+  proxy: 96.5693
+  benchmark: 98.5424
+- date: '2026-11-16'
+  proxy: 96.5693
+  benchmark: 96.6517
+- date: '2026-11-17'
+  proxy: 96.7762
+  benchmark: 95.6605
+- date: '2026-11-18'
+  proxy: 97.5912
+  benchmark: 95.4403
+- date: '2026-11-19'
+  proxy: 97.7494
+  benchmark: 93.5142
+- date: '2026-11-20'
+  proxy: 99.0876
+  benchmark: 90.055
+- date: '2026-11-23'
+  proxy: 99.3796
+  benchmark: 94.3136
+- date: '2026-11-24'
+  proxy: 99.1363
+  benchmark: 93.8434
+- date: '2026-11-25'
+  proxy: 100.0487
+  benchmark: 93.6048
+- date: '2026-11-27'
+  proxy: 98.8686
+  benchmark: 95.0996
+- date: '2026-11-30'
+  proxy: 99.1606
+  benchmark: 95.7153
+- date: '2026-12-01'
+  proxy: 97.1776
+  benchmark: 96.4903
+- date: '2026-12-02'
+  proxy: 97.0803
+  benchmark: 96.452
+- date: '2026-12-03'
+  proxy: 97.1655
+  benchmark: 96.5135
+- date: '2026-12-04'
+  proxy: 97.944
+  benchmark: 95.0942
+- date: '2026-12-07'
+  proxy: 98.09
+  benchmark: 94.1229
+- date: '2026-12-08'
+  proxy: 97.7859
+  benchmark: 94.573
+- date: '2026-12-09'
+  proxy: 98.6253
+  benchmark: 94.5859
+- date: '2026-12-10'
+  proxy: 99.2093
+  benchmark: 91.8297
+- date: '2026-12-11'
+  proxy: 99.4891
+  benchmark: 92.0851
+- date: '2026-12-14'
+  proxy: 100.1703
+  benchmark: 91.0219
+- date: '2026-12-15'
+  proxy: 100.1582
+  benchmark: 89.8344
+- date: '2026-12-16'
+  proxy: 99.3187
+  benchmark: 90.885
+- date: '2026-12-17'
+  proxy: 98.0292
+  benchmark: 93.7849
+- date: '2026-12-18'
+  proxy: 97.7372
+  benchmark: 95.1497
+- date: '2026-12-21'
+  proxy: 97.2993
+  benchmark: 95.773
+- date: '2026-12-22'
+  proxy: 97.1776
+  benchmark: 95.3678
+- date: '2026-12-23'
+  proxy: 97.1898
+  benchmark: 96.1546
+- date: '2026-12-24'
+  proxy: 96.9221
+  benchmark: 96.8386
+- date: '2026-12-28'
+  proxy: 96.9221
+  benchmark: 96.6828
+- date: '2026-12-29'
+  proxy: 96.6545
+  benchmark: 96.3495
+- date: '2026-12-30'
+  proxy: 96.3139
+  benchmark: 95.5421
+- date: '2026-12-31'
+  proxy: 94.635
+  benchmark: 94.6842
+proxies:
+- ticker: TLT
+  name: iShares 20+ Year Treasury Bond ETF
+  type: ETF
+  region: US
+  expense: 0.15% expense ratio (iShares; issuer page checked 2026-12-18)
+  liquidity_note: December 31 volume 55.4 million shares, 1.78x its prior 20-session mean; the main long-duration Treasury ETF.
+  why_represents: 'Holds 20-year-and-longer Treasuries, so its price falls when long yields rise: the inverse expression of the theme.'
+  tracking_gap: 'It is an inverse proxy: a rising-yield thesis is expressed by falling TLT, and the fund''s duration falls as bonds age. Issuer: https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf'
+events:
+- event_time_utc: '2026-12-09T19:00:00Z'
+  title: The Fed raised the target range a quarter point to 4.00-4.25% and projected a 4.6% funds rate for end-2027; TLT rose 0.86% and the S&P 500 was flat.
+  source: Federal Reserve FOMC statement and projections (December 9, 2026); Yahoo Finance closes
+  url: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+  type: policy
+  proxy_ret: 0.8584
+  benchmark_ret: 0.0136
+  return_window: event-day (2026-12-08 to 2026-12-09 completed common-session closes; decision at 2:00 p.m. ET)
+- event_time_utc: '2026-12-23T13:30:00Z'
+  title: November core PCE rose to 3.4%, a three-year high; the 10-year yield held above 5% and TLT was flat while the S&P 500 gained 0.82%.
+  source: BEA Personal Income and Outlays, November 2026 (8:30 a.m. ET); CNBC; Yahoo Finance closes
+  url: https://www.cnbc.com/2026/12/23/pce-inflation-november.html
+  type: macro
+  proxy_ret: 0.0125
+  benchmark_ret: 0.8249
+  return_window: event-day (2026-12-22 to 2026-12-23 completed common-session closes; release at 8:30 a.m. ET)
+- event_time_utc: '2026-12-29T21:00:00Z'
+  title: The 10-year Treasury yield rose to 5.064% as chip shares fell; TLT lost 0.28% while the S&P 500 slipped 0.34%.
+  source: Market close report (December 29, 2026); Yahoo Finance closes
+  url: https://ndaq.com/market-close-tuesday-december-29-2026-dow-50455-94-sp-500-7393-40-nasdaq-24936-33
+  type: macro
+  proxy_ret: -0.2761
+  benchmark_ret: -0.3447
+  return_window: event-day (2026-12-28 to 2026-12-29 completed common-session closes)
+- event_time_utc: '2026-12-30T19:00:00Z'
+  title: The Fed's December minutes showed almost all officials expect further rate increases; the 10-year closed at 5.056% and TLT fell 0.35% while the S&P 500 lost 0.84%.
+  source: Federal Reserve FOMC minutes of December 8-9, 2026; CNBC; Yahoo Finance closes
+  url: https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm
+  type: macro
+  proxy_ret: -0.3524
+  benchmark_ret: -0.838
+  return_window: event-day (2026-12-29 to 2026-12-30 completed common-session closes; minutes released 2:00 p.m. ET)
+- event_time_utc: '2026-12-31T21:00:00Z'
+  title: A report that President Trump weighed new Iran strikes lifted Brent 7.1% and the 10-year Treasury yield to 5.200%; TLT fell 1.74% while the S&P 500 fell 0.90%.
+  source: CNBC Treasury market report (December 31, 2026); The New York Times report via CNBC (late December 30); Yahoo Finance closes
+  url: https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html
+  type: macro
+  proxy_ret: -1.7431
+  benchmark_ret: -0.8979
+  return_window: event-day (2026-12-30 to 2026-12-31 completed common-session closes; Treasury market closed at 2:00 p.m. ET)
+depends_on:
+- event_name: First session after the US strikes on Iran
+  due_date: '2027-01-04T14:30:00Z'
+  why_matters: Treasury markets were closed early on December 31 and shut on January 1 when President Trump announced strikes on Iran; the January 4 session is the first yield test of the strike risk.
+  if_bull: The 10-year holds above 5.20% and TLT extends its slide.
+  if_bear: The 10-year falls back below 5.10% as havens are bought.
+- event_name: FOMC decision
+  due_date: '2027-01-27T19:00:00Z'
+  why_matters: 'The next test of the 4.6% 2027 path; no projections are scheduled at this meeting, so the statement and press conference carry it. Calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm'
+  if_bull: The Fed signals another hike and the 10-year holds above 5.00%.
+  if_bear: The Fed pauses and the 10-year breaks below 4.80%.
+- event_name: US CPI, December
+  due_date: '2027-01-13T13:30:00Z'
+  why_matters: 'Inflation decides whether the long end re-prices higher; BLS schedule: https://www.bls.gov/schedule/news_release/cpi.htm'
+  if_bull: Core CPI stays near 3% and term premium rebuilds.
+  if_bear: Core CPI cools and long yields keep falling.
+theme_vs_noise:
+  persistence: true
+  breadth: true
+  volume_confirm: true
+  falsifiable_catalyst: true
+  repricing_logic: true
+  score: 5

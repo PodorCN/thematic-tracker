@@ -1,20 +1,20 @@
 {
-  "snapshot_date": "2026-12-30",
-  "week": "2026-W52",
+  "snapshot_date": "2027-01-01",
+  "week": "2026-W53",
   "themes": [
     {
       "schema_v": 1,
       "id": "ai-capex-supercycle",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "title": "AI Capex: Curbs and Rates Close In",
       "status": "Continuing",
-      "status_note": "Continuing: QQQ fell 1.13% on the week to $669.63 as export curbs neared and the Fed minutes pointed to more hikes.",
+      "status_note": "Continuing: QQQ fell 1.06% to $662.52 and 2.69% on the week as the chip export law arrived and oil lifted yields.",
       "conviction": "Med",
       "horizon": "Cyclical 3-12m",
       "created_at": "2026-07-06",
-      "updated_at": "2026-12-30",
+      "updated_at": "2027-01-01",
       "data_quality": "production",
-      "summary": "AI stocks lagged into year-end. QQQ returned -1.13% over one week against -0.64% for the S&P 500, +1.74% over one month and +9.01% this year, closing at $669.63. Chip exporters face the Export Controls Modernization Act taking effect January 1, and the Fed's December minutes showed almost all officials expect further rate rises. On December 29 Micron fell 4.54% and Nvidia 1.23%; on December 30 Nvidia lost 2.46% while the S&P 500 fell 0.84%. Continuing means policy and discount rates now cap the trade; watch the January 1 effective date and Nvidia's February results.",
+      "summary": "AI stocks ended the year under pressure. QQQ returned -2.69% over one week against -2.22% for the S&P 500, +0.66% over one month and +7.85% in 2026, closing at $662.52. The Export Controls Modernization Act, which bars Nvidia's advanced Blackwell chips to China, becomes law without the president's signature around January 1, and Beijing has promised countermeasures. On December 31 QQQ fell 1.06% and Micron 2.61% as oil's jump lifted yields. Continuing means policy and discount rates still cap the trade; watch China's January 10 rare-earth deadline and Nvidia's February results.",
       "chain": [
         {
           "when": "Dec 17",
@@ -22,46 +22,46 @@
           "detail": "Nvidia rose 11.75% on a report Anthropic sought about $17 billion for chips; QQQ gained 4.45%."
         },
         {
-          "when": "Dec 21",
-          "label": "The House passed export curbs",
-          "detail": "The House approved the Export Controls Modernization Act 331-0; Nvidia fell 4.60% in the next session."
-        },
-        {
           "when": "Dec 27",
           "label": "Export curbs became law without a signature",
           "detail": "Trump let the bill become law unsigned; it bars Nvidia's Blackwell chips to China from January 1."
         },
         {
-          "when": "Dec 29",
-          "label": "Chips fell before the law took effect",
-          "detail": "Micron fell 4.54% and Nvidia 1.23% while QQQ slipped 0.58% and the S&P 500 0.34%."
-        },
-        {
           "when": "Dec 30",
           "label": "Fed minutes added rate pressure",
           "detail": "Nvidia fell 2.46% and QQQ 0.75% as officials signalled more hikes and the S&P 500 fell 0.84%."
+        },
+        {
+          "when": "Dec 31",
+          "label": "Chips fell again as oil lifted yields",
+          "detail": "Nvidia fell 1.33%, Micron 2.61% and QQQ 1.06% while the S&P 500 lost 0.90%."
+        },
+        {
+          "when": "Jan 1",
+          "label": "The chip law arrives as China warns",
+          "detail": "The export law becomes law around January 1; Beijing promises countermeasures and weighs rare-earth curbs."
         }
       ],
-      "body_text": "QQQ closed at $669.63 on December 30, down 0.75%, 1.13% lower over one week against a 0.64% fall for the S&P 500, 1.74% higher over one month and 9.01% higher this year.\n\nThe pressure is policy and discount rates. The House passed the Export Controls Modernization Act 331-0 on December 21, and on December 27 President Trump let it become law without his signature; it bars Nvidia's advanced Blackwell chips to China from January 1. On December 29 Micron fell 4.54% and Nvidia 1.23% while QQQ slipped 0.58%. On December 30 the Fed's December minutes showed almost all officials expect further rate rises, and Nvidia fell 2.46% and Micron 1.98% while QQQ lost 0.75% against a 0.84% fall for the S&P 500. Alphabet fell 1.23% after saying an intruder copied code from two Gemini 4 models.\n\nThe prior expectation was that demand would keep the trade rising. The marginal change is that export policy and a higher discount rate now bite in the same week. The competing explanation is year-end tax-loss selling. So what: watch the January 1 effective date and Nvidia's February results.",
-      "explainer": "Snapshot uses December 30 completed 16:00 ET closes for the NYSE and Nasdaq and the Toronto close of the same date. QQQ returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 23, 1M November 30, YTD December 31, 2025, each the last common session on or before the calendar date. Volume confirmation needs 1.25 times the prior 20 sessions; QQQ's December 30 volume was 0.70x, so it fails. The bill passed the House 331-0 on December 21 after the Senate cleared it on December 20; the president neither signed nor vetoed it, so it takes effect January 1. The December 30 moves followed the Fed's minutes of the December 8-9 meeting, released at 2:00 p.m. ET. Micron's December 29 decline came as chip shares fell ahead of the export law (market close report, December 29).",
+      "body_text": "QQQ closed at $662.52 on December 31, down 1.06%, 2.69% lower over one week against a 2.22% fall for the S&P 500, 0.66% higher over one month and 7.85% higher in 2026.\n\nThe pressure is policy and discount rates. The Export Controls Modernization Act, passed 331-0 in the House on December 21, became law without President Trump's signature on December 27 and takes effect around January 1; it bars Nvidia's advanced Blackwell chips to China, and Beijing has promised countermeasures. On December 30 the Fed's minutes showed almost all officials expect further rate increases and Nvidia fell 2.46%. On December 31, after a report that President Trump was weighing new strikes on Iran lifted oil and Treasury yields, Nvidia fell 1.33%, Micron 2.61% and QQQ 1.06% while the S&P 500 lost 0.90%. Nvidia ended 2026 down 27.69%.\n\nThe prior expectation was that demand would keep the trade rising. The marginal change is that export policy and a higher discount rate bite together. The competing explanation is tax-loss selling. So what: watch China's rare-earth deadline on January 10 and Nvidia's February results.",
+      "explainer": "Snapshot uses December 31 completed 16:00 ET closes for the NYSE and Nasdaq. QQQ returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; QQQ's December 31 volume was 0.82x, so it fails. The bill passed the House 331-0 on December 21 after the Senate cleared it; the president neither signed nor vetoed it, so it becomes law around January 1 (Reuters). Beijing said it would take resolute countermeasures; Reuters reported China is weighing broader rare-earth export restrictions, and its pause on wider rare-earth controls carries a January 10 deadline (InvestingLive). Nvidia's 2026 decline is from Yahoo closes.",
       "performance": {
         "proxy_ticker": "QQQ",
-        "proxy_price": 669.63,
+        "proxy_price": 662.52,
         "currency": "USD",
         "return_type": "price",
-        "ret_1w": -1.1266,
-        "ret_1m": 1.7443,
-        "ret_ytd": 9.0052,
+        "ret_1w": -2.6908,
+        "ret_1m": 0.664,
+        "ret_ytd": 0,
         "benchmark_ticker": "^GSPC",
         "benchmark_name": "S&P 500",
-        "benchmark_ret_1w": -0.637,
-        "benchmark_ret_1m": -0.1809,
-        "benchmark_ret_ytd": 7.0987,
-        "excess_1w": -0.4896,
-        "excess_1m": 1.9252,
-        "excess_ytd": 1.9065,
-        "as_of_utc": "2026-12-30T21:00:00Z",
-        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=1761955200&period2=1798848000&interval=1d&events=div%2Csplits",
+        "benchmark_ret_1w": -2.2248,
+        "benchmark_ret_1m": -1.0772,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": -0.466,
+        "excess_1m": 1.7412,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
         "benchmark_rationale": "The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return."
       },
       "series": [
@@ -464,6 +464,11 @@
           "date": "2026-12-30",
           "proxy": 93.2165,
           "benchmark": 95.5421
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 92.2267,
+          "benchmark": 94.6842
         }
       ],
       "proxies": [
@@ -473,7 +478,7 @@
           "type": "ETF",
           "region": "US",
           "expense": "0.18% total expense ratio (Invesco; issuer page checked 2026-12-18)",
-          "liquidity_note": "December 30 volume 29.6 million shares, 0.70x its prior 20-session mean; among the most liquid US ETFs.",
+          "liquidity_note": "December 31 volume 34.2 million shares, 0.82x its prior 20-session mean; among the most liquid US ETFs.",
           "why_represents": "Holds the Nasdaq-100, the large-cap technology and AI-linked complex where capex expectations are priced.",
           "tracking_gap": "It is a broad index proxy, not a pure AI basket: it includes consumer and healthcare names and caps weights, so it understates a chip-only move. Issuer: https://www.invesco.com/qqq-etf/en/home.html"
         }
@@ -520,16 +525,6 @@
           "return_window": "next-session (2026-12-24 to 2026-12-28 completed common-session closes; post made December 27)"
         },
         {
-          "event_time_utc": "2026-12-29T21:00:00Z",
-          "title": "Chip shares fell ahead of the January 1 export law; Micron lost 4.54% and Nvidia 1.23% while QQQ slipped 0.58% and the S&P 500 fell 0.34%.",
-          "source": "Market close report (December 29, 2026); Yahoo Finance closes",
-          "url": "https://ndaq.com/market-close-tuesday-december-29-2026-dow-50455-94-sp-500-7393-40-nasdaq-24936-33",
-          "type": "policy",
-          "proxy_ret": -0.582,
-          "benchmark_ret": -0.3447,
-          "return_window": "event-day (2026-12-28 to 2026-12-29 completed common-session closes)"
-        },
-        {
           "event_time_utc": "2026-12-30T19:00:00Z",
           "title": "The Fed's December minutes showed almost all participants expect further rate increases; Nvidia fell 2.46% and QQQ 0.75% while the S&P 500 fell 0.84%.",
           "source": "Federal Reserve FOMC minutes of December 8-9, 2026; CNBC; Yahoo Finance closes",
@@ -538,14 +533,24 @@
           "proxy_ret": -0.7544,
           "benchmark_ret": -0.838,
           "return_window": "event-day (2026-12-29 to 2026-12-30 completed common-session closes; minutes released 2:00 p.m. ET)"
+        },
+        {
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "Chip shares fell with the broader market as oil's jump lifted yields: Nvidia lost 1.33%, Micron 2.61% and QQQ 1.06% while the S&P 500 fell 0.90%.",
+          "source": "CNBC market report (December 31, 2026); Reuters (December 31, 2026); Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+          "type": "macro",
+          "proxy_ret": -1.0618,
+          "benchmark_ret": -0.8979,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes)"
         }
       ],
       "depends_on": [
         {
-          "event_name": "Export Controls Modernization Act takes effect",
-          "due_date": "2027-01-01",
-          "why_matters": "The bill becomes law January 1 without the president's signature, bars Nvidia's advanced Blackwell chips to China and presses allies to restrict equipment; Beijing has threatened retaliation.",
-          "if_bull": "China's response is muted and chip shares recover.",
+          "event_name": "China's rare-earth export pause deadline",
+          "due_date": "2027-01-10",
+          "why_matters": "China's suspension of its broader rare-earth export controls carries a January 10 deadline; Reuters reported Beijing is weighing a possible outright ban if the chip law takes effect. Source: https://www.tradingview.com/news/forexlive:ad6ed2328094b:0-china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/",
+          "if_bull": "Beijing renews the pause quietly and chip shares recover.",
           "if_bear": "China restricts rare-earth exports and chip shares fall again."
         },
         {
@@ -558,7 +563,7 @@
         {
           "event_name": "Nvidia fiscal 2027 fourth-quarter results",
           "due_date": "2027-02-24",
-          "why_matters": "Projected late-February report; Nvidia had not announced the date as of December 30 (last year's Q4 report was February 25). It is the next test of data-center demand after the export bill and the rating cut.",
+          "why_matters": "Projected late-February report; Nvidia had not announced the date as of January 1 (last year's Q4 report was February 25). It is the next test of data-center demand after the export bill and the rating cut.",
           "if_bull": "Data-center revenue beats and capex orders hold.",
           "if_bear": "Guidance shows orders being deferred and the AI trade de-rates again."
         }
@@ -575,16 +580,16 @@
     {
       "schema_v": 1,
       "id": "ca-bank-earnings-momentum",
-      "week": "2026-W52",
+      "week": "2026-W53",
       "title": "Canadian Banks: Still No Margin Relief",
       "status": "Dead",
-      "status_note": "Dead: ZEB rose 0.39% on the week to C$69.19 but is still 1.98% lower on the month against a 1.05% gain for the TSX.",
+      "status_note": "Dead: ZEB fell 1.04% to C$68.47 on December 31 and is 3.00% lower on the month against a 0.64% gain for the TSX.",
       "conviction": "Low",
       "horizon": "Cyclical 3-12m",
       "created_at": "2026-08-27",
-      "updated_at": "2026-12-30",
+      "updated_at": "2027-01-01",
       "data_quality": "production",
-      "summary": "The rate-hike margin thesis still has not paid. ZEB returned +0.39% over one week against +0.12% for the S&P/TSX Composite, -1.98% over one month against +1.05%, and +18.68% this year, closing at C$69.19. The Bank of Canada raised its policy rate to 2.75% on December 9, yet the six-bank basket trails the index by 3.04 points over one month. Dead means five dividend raises and two rate hikes have not lifted the group; watch first-quarter results in February.",
+      "summary": "The rate-hike margin thesis still has not paid. ZEB returned -1.11% over one week against -0.81% for the S&P/TSX Composite, -3.00% over one month against +0.64%, and +17.44% in 2026, closing at C$68.47. The Bank of Canada raised its policy rate to 2.75% on December 9, yet the six-bank basket trails the index by 3.64 points over one month. Dead means five dividend raises and two rate hikes have not lifted the group; watch first-quarter results in February.",
       "chain": [
         {
           "when": "Dec 9",
@@ -597,31 +602,31 @@
           "detail": "Mining rose 3.2% and services fell 0.2%; ZEB rose 0.97% while the TSX rose 0.92%."
         },
         {
-          "when": "Dec 30",
+          "when": "Dec 31",
           "label": "The basket still trails the index on the month",
-          "detail": "ZEB closed at C$69.19, 1.98% lower over one month against a 1.05% gain for the TSX."
+          "detail": "ZEB closed at C$68.47, 3.00% lower over one month against a 0.64% gain for the TSX."
         }
       ],
-      "body_text": "ZEB closed at C$69.19 on December 30, down 0.50%, 0.39% higher over one week against a 0.12% gain for the S&P/TSX Composite, 1.98% lower over one month against a 1.05% gain, and 18.68% higher this year.\n\nThe thesis was that Bank of Canada hikes would widen net interest margins. The Bank raised its policy rate 25 basis points to 2.75% on December 9, and November CPI later slowed to 2.4% from 3.1%. October GDP rose 0.2% on December 23. Five of the Big Six raised dividends with fiscal 2026 results. Yet the group still trails the TSX by 3.04 points over one month, and ZEB fell 0.50% on December 30 while the index lost 0.60%.\n\nThe marginal change is a modest growth rebound that has not lifted banks relative to the index. The competing explanation is year-end consolidation after an 18.68% year. So what: the January 27 Bank of Canada decision and first-quarter results in February.",
-      "explainer": "Snapshot uses December 30 Toronto closes at 16:00 ET (21:00 UTC), a full session. ZEB returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns; ZEB pays monthly distributions the price series omits. 1W anchors December 23, 1M November 30, YTD December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; ZEB's December 30 volume was 0.33x, so it fails. The Bank of Canada decision was released at 09:45 ET on December 9 and the policy rate is 2.75% (https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/). November CPI and October GDP are from Statistics Canada daily releases; GDP was released at 08:30 ET on December 23. The next Bank of Canada decision is January 27, 2027 at 09:45 ET, per the Bank's published 2027 schedule.",
+      "body_text": "ZEB closed at C$68.47 on December 31, down 1.04%, 1.11% lower over one week against a 0.81% fall for the S&P/TSX Composite, 3.00% lower over one month against a 0.64% gain, and 17.44% higher in 2026.\n\nThe thesis was that Bank of Canada hikes would widen net interest margins. The Bank raised its policy rate 25 basis points to 2.75% on December 9, and November CPI later slowed to 2.4% from 3.1%. October GDP rose 0.2% on December 23. Five of the Big Six raised dividends with fiscal 2026 results. Yet the group still trails the TSX by 3.64 points over one month, and ZEB fell 1.04% on December 31 while the index lost 0.41%.\n\nThe marginal change is a modest growth rebound that has not lifted banks relative to the index. The competing explanation is year-end consolidation after a 17.44% year. So what: the January 27 Bank of Canada decision and first-quarter results in February.",
+      "explainer": "Snapshot uses December 31 Toronto closes at 16:00 ET (21:00 UTC), a full session. ZEB returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns; ZEB pays monthly distributions the price series omits. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; ZEB's December 31 volume was 0.67x, so it fails. The Bank of Canada decision was released at 09:45 ET on December 9 and the policy rate is 2.75% (https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/). November CPI and October GDP are from Statistics Canada daily releases; GDP was released at 08:30 ET on December 23. The next Bank of Canada decision is January 27, 2027 at 09:45 ET, per the Bank's published 2027 schedule.",
       "performance": {
         "proxy_ticker": "ZEB.TO",
-        "proxy_price": 69.19,
+        "proxy_price": 68.47,
         "currency": "CAD",
         "return_type": "price",
-        "ret_1w": 0.3918,
-        "ret_1m": -1.9833,
-        "ret_ytd": 18.6793,
+        "ret_1w": -1.1121,
+        "ret_1m": -3.0033,
+        "ret_ytd": 0,
         "benchmark_ticker": "^GSPTSE",
         "benchmark_name": "S&P/TSX Composite",
-        "benchmark_ret_1w": 0.1249,
-        "benchmark_ret_1m": 1.0531,
-        "benchmark_ret_ytd": 11.371,
-        "excess_1w": 0.2668,
-        "excess_1m": -3.0364,
-        "excess_ytd": 7.3082,
-        "as_of_utc": "2026-12-30T21:00:00Z",
-        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/ZEB.TO?period1=1761955200&period2=1798848000&interval=1d&events=div%2Csplits",
+        "benchmark_ret_1w": -0.8099,
+        "benchmark_ret_1m": 0.636,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": -0.3022,
+        "excess_1m": -3.6393,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/ZEB.TO?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
         "benchmark_rationale": "The S&P/TSX Composite is the home-market opportunity cost for a Canadian bank basket."
       },
       "series": [
@@ -1018,7 +1023,12 @@
         {
           "date": "2026-12-30",
           "proxy": 92.6859,
-          "benchmark": 97.7736
+          "benchmark": 97.7737
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 91.7214,
+          "benchmark": 97.3701
         }
       ],
       "proxies": [
@@ -1028,7 +1038,7 @@
           "type": "ETF",
           "region": "Canada",
           "expense": "0.28% management expense ratio (BMO Global Asset Management; unchanged from the approved W44 bundle)",
-          "liquidity_note": "December 30 volume 498,071 shares, 0.33x its prior 20-session mean; the main TSX-listed bank basket.",
+          "liquidity_note": "December 31 volume 1.0 million shares, 0.67x its prior 20-session mean; the main TSX-listed bank basket.",
           "why_represents": "Holds the Big Six Canadian banks in equal weight, the group whose margins and credit the thesis tracks.",
           "tracking_gap": "Equal weighting differs from the cap-weighted TSX financials; it excludes insurers and asset managers, and its price return omits dividends. Issuer: https://www.bmo.com/gam/ca/en/investor/etf/zeb"
         }
@@ -1055,14 +1065,14 @@
           "return_window": "event-day (2026-12-22 to 2026-12-23 completed common-session closes; release at 08:30 ET)"
         },
         {
-          "event_time_utc": "2026-12-30T21:00:00Z",
-          "title": "ZEB fell 0.50% to C$69.19 while the S&P/TSX Composite fell 0.60%; the basket is 1.98% lower on the month against a 1.05% gain for the index.",
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "ZEB fell 1.04% to C$68.47 while the S&P/TSX Composite fell 0.41%; the basket is 3.00% lower on the month against a 0.64% gain for the index.",
           "source": "Yahoo Finance closing observation (proxy and benchmark histories captured)",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZEB.TO?period1=1761955200&period2=1798848000&interval=1d&events=div%2Csplits",
+          "url": "https://finance.yahoo.com/quote/ZEB.TO/",
           "type": "macro",
-          "proxy_ret": -0.5033,
-          "benchmark_ret": -0.6032,
-          "return_window": "event-day (2026-12-29 to 2026-12-30 completed common-session closes)"
+          "proxy_ret": -1.0406,
+          "benchmark_ret": -0.4128,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes)"
         }
       ],
       "depends_on": [
@@ -1093,16 +1103,16 @@
     {
       "schema_v": 1,
       "id": "crypto-quantum-unwind",
-      "week": "2026-W52",
-      "title": "Crypto: A Late Squeeze Lifts Bitcoin",
+      "week": "2026-W53",
+      "title": "Crypto: Bitcoin Ends 2026 Down 44%",
       "status": "Continuing",
-      "status_note": "Continuing: IBIT rose 2.36% on the week to $27.30 as bitcoin squeezed 6.96% higher to $51,374 on December 30.",
+      "status_note": "Continuing: IBIT rose 2.05% to $27.86 on December 31 but is 15.37% lower on the month; bitcoin slid to $47,200 on Jan 1.",
       "conviction": "Med",
       "horizon": "Tactical 2-8w",
       "created_at": "2026-12-08",
-      "updated_at": "2026-12-30",
+      "updated_at": "2027-01-01",
       "data_quality": "production",
-      "summary": "Bitcoin's year-end squeeze returned. IBIT returned +2.36% over one week against -0.64% for the S&P 500, -17.07% over one month and -45.02% this year, closing at $27.30. Bitcoin jumped 6.96% to $51,374 on December 30 in a late move after the US close, with about $32.3 million of short positions liquidated; US spot bitcoin ETFs lost $12.7 million on December 29, ending three days of inflows. Continuing means the monthly drawdown still dominates; watch whether $50,000 holds.",
+      "summary": "Bitcoin's year ended deep in the red. IBIT returned -0.85% over one week against -2.22% for the S&P 500, -15.37% over one month and -43.89% in 2026, closing at $27.86. Bitcoin closed 2026 at $49,323 after a late squeeze on December 30; US spot bitcoin ETFs recorded their first annual net outflows, $7.29 billion. On January 1, after the cutoff and after US strikes on Iran, bitcoin fell about 4% to roughly $47,200. Continuing means the drawdown still dominates; watch whether $47,000 holds and the January 13 CPI.",
       "chain": [
         {
           "when": "Dec 3",
@@ -1121,30 +1131,35 @@
         },
         {
           "when": "Dec 30",
-          "label": "A late squeeze pushed bitcoin above $51,000",
-          "detail": "Bitcoin rose 6.96% to $51,374 after the US close; IBIT added just 0.70% in the session."
+          "label": "A late squeeze lifted bitcoin 3.96%",
+          "detail": "Bitcoin closed at $49,938 after a late squeeze; IBIT added just 0.70% in the session."
+        },
+        {
+          "when": "Jan 1",
+          "label": "Iran strikes knocked bitcoin to about $47,200",
+          "detail": "Bitcoin fell about 4% after President Trump announced US strikes on Iran; markets were closed for New Year's Day."
         }
       ],
-      "body_text": "IBIT closed at $27.30 on December 30, up 0.70%, 2.36% higher over one week against a 0.64% fall for the S&P 500, 17.07% lower over one month and 45.02% lower this year.\n\nThe trigger was a late squeeze. Bitcoin slid to about $48,033 on December 29 as Treasury yields rose, then jumped after the US close on December 30 to $51,374, up 6.96% on the day; a developer proposal on bitcoin's cryptography drew supportive replies, and traders linked it to the move without direct evidence. About $32.3 million of short positions were liquidated during the evening climb, which began at 4:13 p.m. ET, two hours after the Fed's hawkish minutes. US spot bitcoin ETFs lost $12.7 million on December 29, ending three days of inflows. The Fed's December projections had put the median funds rate at 4.6% for the end of 2027.\n\nThe prior expectation was that ETF demand would cushion drawdowns. The marginal change is a thin-market squeeze, not a turn in flows. The competing explanation is year-end tax-loss selling running out. So what: watch whether $50,000 holds and whether ETF flows turn positive.",
-      "explainer": "Snapshot uses December 30 US closes (21:00 UTC); the TSX closed at the same time. IBIT returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 23, 1M November 30, YTD December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; IBIT's December 30 volume was 0.48x, so it fails. IBIT's 16:00 ET close and bitcoin's 24-hour price are stamped at different times and are not directly comparable: most of bitcoin's December 30 gain came after the US cash close. The December 30 rally report, the $32.3 million short-liquidation figure and the 4:13 p.m. ET start are from Bitcoin Magazine; the 6.96% move and $51,374 level are the Yahoo BTC-USD daily series. The $12.7 million December 29 ETF outflow is SoSoValue data reported by BBN Times.",
+      "body_text": "IBIT closed at $27.86 on December 31, up 2.05%, 0.85% lower over one week against a 2.22% fall for the S&P 500, 15.37% lower over one month and 43.89% lower in 2026.\n\nBitcoin closed 2026 at $49,323, down 1.23% on December 31 and 43.6% for the year. On December 30 it had jumped 3.96% to $49,938 in a late squeeze after the US close that liquidated about $32.3 million of shorts; IBIT added 0.70% that session and 2.05% on December 31. US spot bitcoin ETFs recorded $7.29 billion of net outflows in 2026, their first annual withdrawals, with $155.9 million returning in the final week. On January 1, after the cutoff, bitcoin fell about 4% to roughly $47,200 as President Trump announced US strikes on Iran.\n\nThe prior expectation was that ETF demand would cushion drawdowns. The marginal change is that the year's outflows confirm the opposite. The competing explanation is a thin-holiday squeeze. So what: watch whether $47,000 holds and the January 13 CPI.",
+      "explainer": "Snapshot uses December 31 US closes (21:00 UTC). IBIT returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; IBIT's December 31 volume was 0.73x, so it fails. IBIT's 16:00 ET close and bitcoin's 24-hour price are stamped at different times: the Yahoo BTC-USD daily close was $49,323 on December 31 and the December 30 row was restated to $49,938 from an evening quote near $51,374. The 2026 ETF outflow and the $155.9 million final-week inflow are Cointelegraph calculations from Farside data (January 1). The January 1 slide to about $47,200 is from CoinGecko and Binance quotes reported by Bloomingbit and BSC News; President Trump's strike statement came at about 6:18 p.m. ET.",
       "performance": {
         "proxy_ticker": "IBIT",
-        "proxy_price": 27.3,
+        "proxy_price": 27.86,
         "currency": "USD",
         "return_type": "price",
-        "ret_1w": 2.3622,
-        "ret_1m": -17.0717,
-        "ret_ytd": -45.0151,
+        "ret_1w": -0.8541,
+        "ret_1m": -15.3706,
+        "ret_ytd": 0,
         "benchmark_ticker": "^GSPC",
         "benchmark_name": "S&P 500",
-        "benchmark_ret_1w": -0.637,
-        "benchmark_ret_1m": -0.1809,
-        "benchmark_ret_ytd": 7.0987,
-        "excess_1w": 2.9992,
-        "excess_1m": -16.8907,
-        "excess_ytd": -52.1138,
-        "as_of_utc": "2026-12-30T21:00:00Z",
-        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/IBIT?period1=1761955200&period2=1798848000&interval=1d&events=div%2Csplits",
+        "benchmark_ret_1w": -2.2248,
+        "benchmark_ret_1m": -1.0772,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": 1.3707,
+        "excess_1m": -14.2934,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/IBIT?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
         "benchmark_rationale": "The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return."
       },
       "series": [
@@ -1547,6 +1562,11 @@
           "date": "2026-12-30",
           "proxy": 61.5003,
           "benchmark": 95.5421
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 62.7619,
+          "benchmark": 94.6842
         }
       ],
       "proxies": [
@@ -1556,7 +1576,7 @@
           "type": "ETF",
           "region": "US",
           "expense": "0.25% sponsor fee (iShares; prospectus, checked 2026-12-18)",
-          "liquidity_note": "December 30 volume 40.0 million shares, 0.48x its prior 20-session mean; the largest US spot bitcoin ETF.",
+          "liquidity_note": "December 31 volume 60.1 million shares, 0.73x its prior 20-session mean; the largest US spot bitcoin ETF.",
           "why_represents": "Holds spot bitcoin, so it tracks the asset whose drawdown the theme describes without futures roll.",
           "tracking_gap": "It trades on US hours while bitcoin trades around the clock, so an overnight move in bitcoin reaches the fund at the next open, and the fund can trade at a premium or discount to net asset value. Issuer: https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf"
         }
@@ -1604,13 +1624,23 @@
         },
         {
           "event_time_utc": "2026-12-30T21:00:00Z",
-          "title": "Bitcoin rose 6.96% to $51,374 in a late squeeze, mostly after the US close; IBIT rose 0.70% in the session and the S&P 500 fell 0.84%.",
+          "title": "Bitcoin rose 3.96% to $49,938 in a late squeeze after the US close; IBIT rose 0.70% in the session and the S&P 500 fell 0.84%.",
           "source": "Bitcoin Magazine (December 30, 2026); BBN Times citing SoSoValue; Yahoo Finance closes",
           "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
           "type": "macro",
           "proxy_ret": 0.7008,
           "benchmark_ret": -0.838,
           "return_window": "event-day (2026-12-29 to 2026-12-30 completed common-session closes; bitcoin's move came after the US cash close)"
+        },
+        {
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "IBIT rose 2.05% to $27.86 while the S&P 500 fell 0.90%; bitcoin closed 2026 at $49,323, down 43.6% for the year.",
+          "source": "Yahoo Finance closes (December 31, 2026); Cointelegraph (January 1, 2027)",
+          "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+          "type": "macro",
+          "proxy_ret": 2.0513,
+          "benchmark_ret": -0.8979,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes)"
         }
       ],
       "depends_on": [
@@ -1627,6 +1657,13 @@
           "why_matters": "The January decision tests the 4.6% 2027 path that knocked crypto back; no projections are scheduled at this meeting. Calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
           "if_bull": "The Fed signals a pause and crypto rallies.",
           "if_bear": "Another hike is priced and the drawdown extends."
+        },
+        {
+          "event_name": "First US session after the January 1 strikes",
+          "due_date": "2027-01-04T14:30:00Z",
+          "why_matters": "Crypto trades through the holiday; the first full session after the US strikes on Iran is the first chance for ETF flows to react.",
+          "if_bull": "IBIT holds $27 and bitcoin stays above $47,000.",
+          "if_bear": "Bitcoin breaks $45,000 and ETF outflows resume."
         }
       ],
       "theme_vs_noise": {
@@ -1641,26 +1678,21 @@
     {
       "schema_v": 1,
       "id": "cyber-ai-defense-spend",
-      "week": "2026-W52",
-      "title": "Cyber: Gemini Theft Sets Off a Rally",
+      "week": "2026-W53",
+      "title": "Cyber: Gemini Breach Caps a 72% Year",
       "status": "Continuing",
-      "status_note": "Continuing: CIBR rose 5.15% on the week to $124.30, with a 3.03% gain on December 30 on 1.86x its average volume.",
+      "status_note": "Continuing: CIBR fell 1.23% to $122.77 on December 31 as cyber names took profits; volume faded to 1.04x average.",
       "conviction": "Med",
       "horizon": "Tactical 2-8w",
       "created_at": "2026-12-18",
-      "updated_at": "2026-12-30",
+      "updated_at": "2027-01-01",
       "data_quality": "production",
-      "summary": "Cybersecurity spending is being repriced again. CIBR returned +5.15% over one week against -0.64% for the S&P 500, +22.83% over one month and +73.97% this year, closing at $124.30. Alphabet disclosed on December 29 that an intruder used an employee credential to copy code from two Gemini 4 models; CIBR rose 1.35% that day and 3.03% on December 30 to a record, on 1.86 times its 20-session average volume. CrowdStrike, Palo Alto Networks and Fortinet each gained about 3% on December 30. Continuing means attacks on AI and critical infrastructure keep forcing budgets higher.",
+      "summary": "Cybersecurity stocks closed a record year with a pause. CIBR returned +2.99% over one week against -2.22% for the S&P 500, +21.31% over one month and +71.83% in 2026, closing at $122.77. The fund rose 3.03% on December 30 to a record $124.30 after Alphabet's Gemini breach, then fell 1.23% on December 31 as traders took profits and volume faded to 1.04 times average; Datadog dropped about 4% on a reported hack. Continuing means attacks on AI keep forcing budgets higher; watch Palo Alto's February results.",
       "chain": [
         {
           "when": "Dec 24",
           "label": "The group closed at records before Christmas",
           "detail": "CIBR rose 0.84% to a record $119.20 while the S&P 500 gained 0.71%."
-        },
-        {
-          "when": "Dec 28",
-          "label": "Wyoming declared an emergency over state hacks",
-          "detail": "AI-assisted attacks hit state servers; CIBR slipped 0.14% while the S&P 500 fell 0.16%."
         },
         {
           "when": "Dec 29",
@@ -1671,28 +1703,33 @@
           "when": "Dec 30",
           "label": "Security stocks rallied on 1.86x average volume",
           "detail": "CIBR rose 3.03% to a record $124.30; CrowdStrike, Palo Alto and Fortinet each gained about 3%."
+        },
+        {
+          "when": "Dec 31",
+          "label": "The rally paused and volume faded",
+          "detail": "CIBR fell 1.23% on 1.04x average volume and Palo Alto 1.67%; the S&P 500 lost 0.90%."
         }
       ],
-      "body_text": "CIBR closed at $124.30 on December 30, up 3.03%, 5.15% higher over one week against a 0.64% fall for the S&P 500, 22.83% higher over one month and 73.97% higher this year.\n\nThe trigger is a new AI security breach. Alphabet disclosed on December 29 that an intruder exploited a vulnerability involving an employee credential to enter a cloud testing environment and copy code from two Gemini 4 models, Hydrogen and Carbon; the intrusion occurred on December 24 and 25. CIBR rose 1.35% on December 29 and 3.03% on December 30 to a record $124.30, on 6.1 million shares, 1.86 times its prior 20-session average. HACK rose 3.70%, Palo Alto Networks 3.00%, CrowdStrike 3.41% and Fortinet 3.27% on December 30. On December 28 Wyoming had declared a state of emergency after attacks on state servers, and Halo took hosted HaloPSA offline after a public exploit.\n\nThe prior expectation was steady, discretionary security budgets. The marginal change is that AI-era attacks now force emergency spending. The competing explanation is momentum buying; this time volume confirms it. So what: watch Palo Alto's February results and CrowdStrike's March results.",
-      "explainer": "Snapshot uses December 30 US closes (21:00 UTC). CIBR returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 23, 1M November 30, YTD December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; CIBR's December 30 volume was 1.86x, so it passes. Record closes are from Yahoo daily closes: CIBR $124.30 on December 30 and $119.20 on December 24. The Gemini disclosure is from Alphabet's December 29 blog post and 8-K filing, reported by CBS News, NBC News and the Guardian; the intrusion occurred December 24-25. The Wyoming emergency declaration is from Buckrail (December 28); the Halo2Shell exploit was published December 27 at about 20:35 UTC per Huntress via BreachNews. The December 24 market report is CNBC's; the December 30 prices are Yahoo closes.",
+      "body_text": "CIBR closed at $122.77 on December 31, down 1.23%, 2.99% higher over one week against a 2.22% fall for the S&P 500, 21.31% higher over one month and 71.83% higher in 2026.\n\nThe trigger was a new AI security breach. Alphabet disclosed on December 29 that an intruder used an employee credential to enter a cloud testing environment and copy code from two Gemini 4 models, Hydrogen and Carbon; the intrusion happened on December 24 and 25. CIBR rose 1.35% on December 29 and 3.03% on December 30 to a record $124.30 on 6.2 million shares, 1.86 times its prior 20-session average volume. On December 31 the group paused: CIBR fell 1.23%, Palo Alto Networks 1.67% and Okta 2.00% while the S&P 500 fell 0.90%, and Datadog dropped about 4% after a report that it had been hacked.\n\nThe prior expectation was steady, discretionary security budgets. The marginal change is that AI-era attacks now force emergency spending. The competing explanation is that the December 30 spike was momentum buying. So what: watch Palo Alto's February results and CrowdStrike's March results.",
+      "explainer": "Snapshot uses December 31 US closes (21:00 UTC). CIBR returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; CIBR's December 31 volume was 1.04x, so it fails this edition (December 30 was 1.86x). Record close: $124.30 on December 30. The Gemini disclosure is from Alphabet's December 29 blog post and 8-K, reported by CBS News and NBC News; the intrusion occurred December 24-25. The December 31 cyber moves and the Datadog report are from CNBC's December 31 market blog.",
       "performance": {
         "proxy_ticker": "CIBR",
-        "proxy_price": 124.3,
+        "proxy_price": 122.77,
         "currency": "USD",
         "return_type": "price",
-        "ret_1w": 5.1518,
-        "ret_1m": 22.8261,
-        "ret_ytd": 73.9678,
+        "ret_1w": 2.995,
+        "ret_1m": 21.3142,
+        "ret_ytd": 0,
         "benchmark_ticker": "^GSPC",
         "benchmark_name": "S&P 500",
-        "benchmark_ret_1w": -0.637,
-        "benchmark_ret_1m": -0.1809,
-        "benchmark_ret_ytd": 7.0987,
-        "excess_1w": 5.7888,
-        "excess_1m": 23.007,
-        "excess_ytd": 66.8691,
-        "as_of_utc": "2026-12-30T21:00:00Z",
-        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/CIBR?period1=1761955200&period2=1798848000&interval=1d&events=div%2Csplits",
+        "benchmark_ret_1w": -2.2248,
+        "benchmark_ret_1m": -1.0772,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": 5.2198,
+        "excess_1m": 22.3914,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/CIBR?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
         "benchmark_rationale": "The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return."
       },
       "series": [
@@ -2095,6 +2132,11 @@
           "date": "2026-12-30",
           "proxy": 132.22,
           "benchmark": 95.5421
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 130.5925,
+          "benchmark": 94.6842
         }
       ],
       "proxies": [
@@ -2104,7 +2146,7 @@
           "type": "ETF",
           "region": "US",
           "expense": "0.58% total expense ratio (First Trust; issuer page, fee as of 2/2/2026)",
-          "liquidity_note": "December 30 volume 6.1 million shares, 1.86x its prior 20-session mean, above the 1.25x threshold; broad cybersecurity basket.",
+          "liquidity_note": "December 31 volume 3.6 million shares, 1.04x its prior 20-session mean (1.86x on December 30); broad cybersecurity basket.",
           "why_represents": "Holds listed cybersecurity and network-security companies whose revenue rises when attacks force spending.",
           "tracking_gap": "It is a global basket of security vendors, not a pure US government-spending proxy, and is cap-weighted toward leaders. Issuer: https://www.ftportfolios.com/retail/etf/etfsummary.aspx?Ticker=CIBR"
         }
@@ -2149,6 +2191,16 @@
           "proxy_ret": 3.0338,
           "benchmark_ret": -0.838,
           "return_window": "event-day (2026-12-29 to 2026-12-30 completed common-session closes)"
+        },
+        {
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "Cybersecurity stocks paused after their record run: CIBR fell 1.23% and Palo Alto Networks 1.67% while the S&P 500 fell 0.90%; Datadog slid about 4% on a reported hack.",
+          "source": "CNBC market report (December 31, 2026); Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+          "type": "macro",
+          "proxy_ret": -1.2309,
+          "benchmark_ret": -0.8979,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes)"
         }
       ],
       "depends_on": [
@@ -2170,25 +2222,25 @@
       "theme_vs_noise": {
         "persistence": true,
         "breadth": true,
-        "volume_confirm": true,
+        "volume_confirm": false,
         "falsifiable_catalyst": true,
         "repricing_logic": true,
-        "score": 5
+        "score": 4
       }
     },
     {
       "schema_v": 1,
       "id": "gold-war-premium-unwind",
-      "week": "2026-W52",
-      "title": "Gold: Five-Week Low as Fed Stays Hawkish",
+      "week": "2026-W53",
+      "title": "Gold: A Haven Bid Returns on Iran Risk",
       "status": "Continuing",
-      "status_note": "Continuing: GLD fell 2.74% on the week to $322.23 as spot gold hit a five-week low on more-hike minutes.",
+      "status_note": "Continuing: GLD rose 1.44% to $326.88 on December 31 on the Iran strike report, but fell 1.67% on the week.",
       "conviction": "Med",
       "horizon": "Tactical 2-8w",
       "created_at": "2026-10-27",
-      "updated_at": "2026-12-30",
+      "updated_at": "2027-01-01",
       "data_quality": "production",
-      "summary": "Gold's war hedge keeps failing. GLD returned -2.74% over one week against -0.64% for the S&P 500, -2.99% over one month and -18.69% this year, closing at $322.23. Spot gold fell 0.4% to $3,528.97 on December 30 and touched $3,513.48, its lowest since November 25; February futures settled at $3,533.60. The Fed's December minutes showed almost all officials expect more hikes and the dollar held near a 22-month high. Gold is more than 37% below its January record and set for its worst year since 2013. Continuing means real rates and the dollar set the price.",
+      "summary": "Gold found a haven bid on the last day of the year. GLD returned -1.67% over one week against -2.22% for the S&P 500, -1.59% over one month and -17.52% in 2026, closing at $326.88. Spot gold rose 1.45% to $3,576 an ounce on December 31 as the Iran strike report lifted oil, after a five-week low the day before; GLD added 1.44% while the S&P 500 fell 0.90%. For the year gold still fell the most since 2013. Continuing means real rates and the dollar set the price; watch the January 13 CPI and the January 27 FOMC.",
       "chain": [
         {
           "when": "Dec 9",
@@ -2198,39 +2250,44 @@
         {
           "when": "Dec 23",
           "label": "Core PCE hit a three-year high of 3.4%",
-          "detail": "Core PCE rose to 3.4% and headline PCE was 3.8%; GLD still rose 0.49% while the S&P 500 gained 0.82%."
-        },
-        {
-          "when": "Dec 29",
-          "label": "Yields rose and gold fell 1.5%",
-          "detail": "Spot gold fell 1.5% to $3,540.74 and GLD fell 1.45% while the S&P 500 lost 0.34%."
+          "detail": "Core PCE rose to 3.4%; GLD still rose 0.49% while the S&P 500 gained 0.82%."
         },
         {
           "when": "Dec 30",
           "label": "The Fed minutes confirmed more hikes",
           "detail": "Spot gold slipped 0.4% to $3,528.97, near a five-week low, and GLD fell 0.62%."
+        },
+        {
+          "when": "Dec 31",
+          "label": "A haven bid returned as Iran risk rose",
+          "detail": "Spot gold rose 1.45% to $3,576 and GLD gained 1.44% after a report of new Iran strike plans."
+        },
+        {
+          "when": "Dec 31",
+          "label": "Gold still ends 2026 down 17.5%",
+          "detail": "GLD is 17.52% lower for the year, its steepest fall since 2013, even after the December 31 rebound."
         }
       ],
-      "body_text": "GLD closed at $322.23 on December 30, down 0.62%, 2.74% lower over one week against a 0.64% fall for the S&P 500, 2.99% lower over one month and 18.69% lower this year.\n\nThe trigger is the rate path and the dollar, not war risk. Spot gold fell 1.5% to $3,540.74 on December 29 as Treasury yields rose and February futures settled 1.1% lower at $3,564.20. On December 30 the Fed's December minutes showed almost all officials expect further rate increases; spot gold slipped 0.4% to $3,528.97 after touching $3,513.48, its lowest since November 25, and GLD fell 0.62% while the S&P 500 fell 0.84%. The dollar index held near a 22-month high and markets priced an 85% chance of a January hike (CME via CNBC).\n\nThe prior expectation was that war headlines would restore a haven bid. The marginal change is that sticky inflation and a firm dollar keep real yields rising. The competing explanation is year-end portfolio selling. So what: watch the January 13 CPI and January 27 FOMC.",
-      "explainer": "Snapshot uses December 30 US closes (21:00 UTC). GLD returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns; GLD's price approximates one-tenth of an ounce of gold. 1W anchors December 23, 1M November 30, YTD December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; GLD's December 30 volume was 0.73x, so it fails. Spot gold, its 0.4% decline to $3,528.97, the $3,513.48 low, the $3,533.60 February futures settlement, the 22-month dollar high and the 85% January-hike odds are from CNBC's December 30 gold report; CNBC's $3,533.60 settlement differs by $3.50 from the Yahoo GC=F close of $3,530.10 used in the market strip. The December 29 spot and futures levels are from CNBC's December 29 gold report. Spot gold is a 24-hour quote and is not the return series.",
+      "body_text": "GLD closed at $326.88 on December 31, up 1.44%, 1.67% lower over one week against a 2.22% fall for the S&P 500, 1.59% lower over one month and 17.52% lower in 2026.\n\nThe trigger is a haven bid returning. Spot gold had touched $3,513.48 on December 30, its lowest since November 25, after the Fed's December minutes showed almost all officials expect further rate increases. On December 31, after The New York Times reported President Trump was weighing new strikes on Iran, spot gold rose 1.45% to $3,576 and the Yahoo gold futures close was $3,596.70; GLD added 1.44% while the S&P 500 fell 0.90%. The dollar index still gained 0.41% to 107.44.\n\nThe prior expectation was that war headlines would restore a haven bid. The marginal change is that the bid arrived, but only after a five-week low. The competing explanation is year-end portfolio rebalancing. So what: watch whether the January 1 strikes hold gold above $3,500 into the January 13 CPI.",
+      "explainer": "Snapshot uses December 31 US closes (21:00 UTC). GLD returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns; GLD's price approximates one-tenth of an ounce of gold. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; GLD's December 31 volume was 0.79x, so it fails. Spot gold, its 1.45% rise to $3,576 and the $3,513.48 December 30 low are Kitco quotes reported by 1Trader; the gold futures close (Yahoo GC=F) was $3,596.70. The 22-month dollar high and the December 30 spot and futures levels are from CNBC's December 30 gold report. Spot gold is a 24-hour quote and is not the return series. Spot gold fell about 17.4% in 2026, its steepest annual fall since 2013 (1Trader). The January 1 US strikes on Iran were announced by President Trump on Truth Social (Reuters, Associated Press).",
       "performance": {
         "proxy_ticker": "GLD",
-        "proxy_price": 322.23,
+        "proxy_price": 326.88,
         "currency": "USD",
         "return_type": "price",
-        "ret_1w": -2.7406,
-        "ret_1m": -2.9866,
-        "ret_ytd": -18.6924,
+        "ret_1w": -1.6725,
+        "ret_1m": -1.5866,
+        "ret_ytd": 0,
         "benchmark_ticker": "^GSPC",
         "benchmark_name": "S&P 500",
-        "benchmark_ret_1w": -0.637,
-        "benchmark_ret_1m": -0.1809,
-        "benchmark_ret_ytd": 7.0987,
-        "excess_1w": -2.1036,
-        "excess_1m": -2.8057,
-        "excess_ytd": -25.7911,
-        "as_of_utc": "2026-12-30T21:00:00Z",
-        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=1761955200&period2=1798848000&interval=1d&events=div%2Csplits",
+        "benchmark_ret_1w": -2.2248,
+        "benchmark_ret_1m": -1.0772,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": 0.5523,
+        "excess_1m": -0.5094,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
         "benchmark_rationale": "The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return."
       },
       "series": [
@@ -2633,6 +2690,11 @@
           "date": "2026-12-30",
           "proxy": 80.6139,
           "benchmark": 95.5421
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 81.7772,
+          "benchmark": 94.6842
         }
       ],
       "proxies": [
@@ -2642,7 +2704,7 @@
           "type": "ETF",
           "region": "US",
           "expense": "0.40% expense ratio (State Street/World Gold Trust Services; unchanged from the approved W44 bundle)",
-          "liquidity_note": "December 30 volume 6.0 million shares, 0.73x its prior 20-session mean; the largest physically backed gold ETF.",
+          "liquidity_note": "December 31 volume 6.4 million shares, 0.79x its prior 20-session mean; the largest physically backed gold ETF.",
           "why_represents": "Holds allocated gold bullion, so it tracks the spot price the war premium sits on.",
           "tracking_gap": "It trades on US hours while spot gold trades nearly 24 hours, so overnight moves are delayed, and its premium to NAV can widen in stress. Issuer: https://www.spdrgoldshares.com/"
         }
@@ -2660,7 +2722,7 @@
         },
         {
           "event_time_utc": "2026-12-23T13:30:00Z",
-          "title": "November core PCE inflation rose to 3.4%, a three-year high, and headline PCE held at 3.8%; GLD rose 0.49% while the S&P 500 gained 0.82%.",
+          "title": "November core PCE inflation rose to 3.4%, a three-year high, while headline PCE eased to 3.8% from a revised 3.9%; GLD rose 0.49% while the S&P 500 gained 0.82%.",
           "source": "BEA Personal Income and Outlays, November 2026 (8:30 a.m. ET); CNBC; Yahoo Finance closes",
           "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
           "type": "macro",
@@ -2687,6 +2749,16 @@
           "proxy_ret": -0.6199,
           "benchmark_ret": -0.838,
           "return_window": "event-day (2026-12-29 to 2026-12-30 completed common-session closes)"
+        },
+        {
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "Spot gold rose 1.45% to $3,576 and GLD gained 1.44% as the Iran strike report lifted oil, while the S&P 500 fell 0.90%.",
+          "source": "Kitco quotes via 1Trader (January 1, 2027); CNBC (December 31, 2026); Yahoo Finance closes",
+          "url": "https://1trader.com/en/gold-price-2027-01-01",
+          "type": "macro",
+          "proxy_ret": 1.4431,
+          "benchmark_ret": -0.8979,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes)"
         }
       ],
       "depends_on": [
@@ -2717,16 +2789,16 @@
     {
       "schema_v": 1,
       "id": "oil-war-premium",
-      "week": "2026-W52",
-      "title": "Oil: Inventories Break the War Premium",
+      "week": "2026-W53",
+      "title": "Oil: War Premium Returns to $90 Brent",
       "status": "Continuing",
-      "status_note": "Continuing: XLE rose 1.84% on the week to $62.67, but Brent settled 2.62% lower at $87.03 on a surprise US crude build.",
+      "status_note": "Continuing: Brent settled 7.1% higher at $90.33 on the Iran strike report; XLE closed at $62.74, up 1.06% on the week.",
       "conviction": "Med",
       "horizon": "Tactical 2-8w",
       "created_at": "2026-09-01",
-      "updated_at": "2026-12-30",
+      "updated_at": "2027-01-01",
       "data_quality": "production",
-      "summary": "The war premium gave back more ground. XLE returned +1.84% over one week against -0.64% for the S&P 500, +0.72% over one month and +40.17% this year, closing at $62.67. Brent settled 2.62% lower at $87.03 and WTI 3.26% lower at $76.36 on December 30 after the EIA reported a 5.0 million-barrel US crude build, against a 2.1 million-barrel draw expected. Houthi attacks on Saudi energy sites failed to lift prices. Continuing means inventories now outweigh headlines; watch the next EIA report.",
+      "summary": "The war premium rebuilt into year-end. XLE returned +1.06% over one week against -2.22% for the S&P 500, +0.84% over one month and +40.33% in 2026, closing at $62.74. Brent settled 7.1% higher at $90.33 and WTI 5.9% higher at $80.87 on December 31 after The New York Times reported that President Trump was weighing new strikes on Iran; XLE added just 0.11%. Late on January 1 the US and Israel struck Iran, with markets closed until January 4. Continuing means supply risk is back at the centre; watch the January 6 EIA report.",
       "chain": [
         {
           "when": "Dec 22",
@@ -2739,36 +2811,41 @@
           "detail": "The EIA reported an 828,000-barrel build; Brent fell 3.46% to $90.65 while XLE rose 0.15%."
         },
         {
-          "when": "Dec 29",
-          "label": "Brent slipped before late Houthi claims",
-          "detail": "Brent settled at $89.37, down 0.87%, and XLE rose 1.30%; the Houthi claims of attacks on Saudi facilities came late that evening, after the settlement."
-        },
-        {
           "when": "Dec 30",
           "label": "A 5 million-barrel build sent Brent to $87.03",
           "detail": "EIA stocks rose to 428.3 million; XLE fell 0.70% and the S&P 500 0.84%."
+        },
+        {
+          "when": "Dec 31",
+          "label": "A strike report sent Brent up 7.1% to $90.33",
+          "detail": "The New York Times said Trump was weighing new strikes on Iran; XLE rose 0.11% while the S&P 500 fell 0.90%."
+        },
+        {
+          "when": "Jan 1",
+          "label": "US and Israel struck Iran; markets closed",
+          "detail": "President Trump announced the strikes late on January 1; oil markets were shut until January 4."
         }
       ],
-      "body_text": "XLE closed at $62.67 on December 30, down 0.70%, 1.84% higher over one week against a 0.64% fall for the S&P 500, 0.72% higher over one month and 40.17% higher this year.\n\nThe trigger was supply data. Brent had settled at $93.90 on December 22 after Houthi attacks on Saudi energy sites, then fell 3.46% on December 23 when the EIA reported a surprise 828,000-barrel build. On December 30 the EIA said commercial crude stocks rose 5.0 million barrels to 428.3 million in the week to December 25, against a Reuters poll expecting a 2.1 million-barrel draw; Brent settled $2.34, or 2.62%, lower at $87.03 and WTI $2.57, or 3.26%, lower at $76.36. Late on December 29, after the settlement, the Houthis claimed attacks on Saudi facilities at Najran, Jazan and an Aramco pumping station; oil still fell on December 30. XLE rose 1.30% on December 29 and fell 0.70% on December 30.\n\nThe prior expectation was that attacks would keep the premium wide. The marginal change is that rising inventories and a 2027 surplus view outweigh the risk. The competing explanation is thin holiday trading. So what: watch the next EIA report and OPEC+.",
-      "explainer": "Snapshot uses December 30 settlements. Brent is the ICE February 2027 contract: $87.03, down 2.62%; WTI is the NYMEX February contract: $76.36, down 3.26% (Reuters; CNBC). Both contracts were expiring or rolling, so Yahoo BZ=F now tracks March at $85.30 and Yahoo CL=F printed $77.24 late; this edition cites the Reuters February settlements in text. XLE returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 23, 1M November 30, YTD December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; XLE's December 30 volume was 0.56x, so it fails. A war premium is the extra price crude carries when buyers fear supply lost to conflict. The Houthi claims were not independently verified. EIA commercial crude stocks are from the Weekly Petroleum Status Report (December 30) and the prior build is from the December 23 report.",
+      "body_text": "XLE closed at $62.74 on December 31, up 0.11%, 1.06% higher over one week against a 2.22% fall for the S&P 500, 0.84% higher over one month and 40.33% higher in 2026.\n\nThe trigger is the war premium returning. The New York Times reported late on December 30 that President Trump was weighing a fresh round of major strikes on Iran; Brent settled 7.1% higher at $90.33 and WTI 5.9% higher at $80.87 on December 31, while XLE rose just 0.11% as airlines fell on higher fuel costs. That followed a 5.0 million-barrel US crude build on December 30 that had pushed Brent 2.62% lower to $87.03. Late on January 1, after the cutoff, President Trump said the US had struck Iran and Israel confirmed it joined; oil markets were closed until January 4.\n\nThe prior expectation was that rising inventories would cap the premium. The marginal change is that a real strike is again a live possibility. The competing explanation is that thin holiday trade exaggerated the move. So what: watch the January 6 EIA report and the first session after the strikes.",
+      "explainer": "Snapshot uses December 31 settlements. Brent is the ICE March 2027 contract, which settled at $90.33, up 7.1% from the prior March settlement after the February contract expired (CNBC); Yahoo BZ=F prints the February contract at $87.03 on December 30 and $90.33 on December 31, so its series shows +3.79% across the roll. WTI is the NYMEX February contract: $80.87, up 5.9%. XLE returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; XLE's December 31 volume was 0.76x, so it fails. A war premium is the extra price crude carries when buyers fear supply lost to conflict. The January 1 strike announcement was a Truth Social post by President Trump reported by Reuters and the Associated Press, when markets were closed for New Year's Day.",
       "performance": {
         "proxy_ticker": "XLE",
-        "proxy_price": 62.67,
+        "proxy_price": 62.74,
         "currency": "USD",
         "return_type": "price",
-        "ret_1w": 1.8362,
-        "ret_1m": 0.7232,
-        "ret_ytd": 40.17,
+        "ret_1w": 1.0631,
+        "ret_1m": 0.8357,
+        "ret_ytd": 0,
         "benchmark_ticker": "^GSPC",
         "benchmark_name": "S&P 500",
-        "benchmark_ret_1w": -0.637,
-        "benchmark_ret_1m": -0.1809,
-        "benchmark_ret_ytd": 7.0987,
-        "excess_1w": 2.4732,
-        "excess_1m": 0.9042,
-        "excess_ytd": 33.0713,
-        "as_of_utc": "2026-12-30T21:00:00Z",
-        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/XLE?period1=1761955200&period2=1798848000&interval=1d&events=div%2Csplits",
+        "benchmark_ret_1w": -2.2248,
+        "benchmark_ret_1m": -1.0772,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": 3.2879,
+        "excess_1m": 1.9129,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/XLE?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
         "benchmark_rationale": "The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return."
       },
       "series": [
@@ -3171,6 +3248,11 @@
           "date": "2026-12-30",
           "proxy": 96.7578,
           "benchmark": 95.5421
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 96.8658,
+          "benchmark": 94.6842
         }
       ],
       "proxies": [
@@ -3180,7 +3262,7 @@
           "type": "ETF",
           "region": "US",
           "expense": "0.08% gross expense ratio (State Street; issuer page checked 2026-12-18)",
-          "liquidity_note": "December 30 volume 16.7 million shares, 0.56x its prior 20-session mean; the most liquid US energy sector ETF.",
+          "liquidity_note": "December 31 volume 22.2 million shares, 0.76x its prior 20-session mean; the most liquid US energy sector ETF.",
           "why_represents": "Holds integrated oil and oil-services majors, the equities that price the crude war premium.",
           "tracking_gap": "It is cap-weighted toward integrated majors and refiners, so it lags spot crude when the move is purely geopolitical. Issuer: https://www.ssga.com/us/en/intermediary/etfs/funds/the-energy-select-sector-spdr-fund-xle"
         }
@@ -3197,7 +3279,7 @@
           "return_window": "event-day (2026-12-21 to 2026-12-22 completed common-session closes)"
         },
         {
-          "event_time_utc": "2026-12-23T21:00:00Z",
+          "event_time_utc": "2026-12-23T15:30:00Z",
           "title": "The EIA reported a surprise 828,000-barrel crude build and Trump ruled out immediate action on Iran; Brent settled 3.46% lower at $90.65 and XLE rose 0.15%.",
           "source": "Reuters oil report (December 23, 2026); EIA; Yahoo Finance closes",
           "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026",
@@ -3217,7 +3299,7 @@
           "return_window": "event-day (2026-12-28 to 2026-12-29 completed common-session closes)"
         },
         {
-          "event_time_utc": "2026-12-30T21:00:00Z",
+          "event_time_utc": "2026-12-30T15:30:00Z",
           "title": "US crude stocks rose 5 million barrels to 428.3 million against a 2.1 million-barrel draw expected; Brent settled 2.62% lower at $87.03 and WTI 3.26% lower at $76.36; XLE fell 0.70%.",
           "source": "CNBC oil report (December 30, 2026); EIA Weekly Petroleum Status Report; Yahoo Finance closes",
           "url": "https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html",
@@ -3225,9 +3307,26 @@
           "proxy_ret": -0.6972,
           "benchmark_ret": -0.838,
           "return_window": "event-day (2026-12-29 to 2026-12-30 completed common-session closes; EIA release 10:30 a.m. ET)"
+        },
+        {
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "Brent settled 7.1% higher at $90.33 and WTI 5.9% higher at $80.87 after The New York Times reported Trump was weighing new strikes on Iran; XLE rose 0.11%.",
+          "source": "CNBC oil report (December 31, 2026); Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+          "type": "geopolitics",
+          "proxy_ret": 0.1117,
+          "benchmark_ret": -0.8979,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes; report published late on December 30 after the prior close)"
         }
       ],
       "depends_on": [
+        {
+          "event_name": "First session after the US strikes on Iran",
+          "due_date": "2027-01-04T14:30:00Z",
+          "why_matters": "Oil markets were closed on January 1 when President Trump announced US and Israeli strikes on Iran; the January 4 session is the first price test of the strike risk.",
+          "if_bull": "Brent holds above $90 and XLE leads the market higher.",
+          "if_bear": "Brent gives back the 7.1% gain and falls back below $85."
+        },
         {
           "event_name": "EIA Weekly Petroleum Status Report",
           "due_date": "2027-01-06T15:30:00Z",
@@ -3255,16 +3354,16 @@
     {
       "schema_v": 1,
       "id": "us-rates-repricing",
-      "week": "2026-W52",
-      "title": "US Rates: 5% Holds as Fed Signals More",
+      "week": "2026-W53",
+      "title": "US Rates: 10-Year Ends 2026 at 5.20%",
       "status": "Continuing",
-      "status_note": "Continuing: the 10-year closed at 5.056%, 2.8 basis points higher on the week, and TLT fell 0.90% to $79.17.",
+      "status_note": "Continuing: the 10-year closed at 5.200%, up 14.4 bp as Brent jumped 7.1%; TLT fell 1.74% to $77.79 on 1.78x volume.",
       "conviction": "Med",
       "horizon": "Tactical 2-8w",
       "created_at": "2026-09-30",
-      "updated_at": "2026-12-30",
+      "updated_at": "2027-01-01",
       "data_quality": "production",
-      "summary": "The long end held above 5%. TLT returned -0.90% over one week against -0.64% for the S&P 500, -2.87% over one month and -9.17% this year, closing at $79.17. The 10-year Treasury yield closed at 5.056% on December 30, down 0.8 basis points on the day but 2.8 higher on the week; the 30-year was 5.471% and the 5-year 4.870%. The Fed's December minutes showed almost all officials expect further rate increases and some saw merit in a 50-basis-point move. Continuing means the term-premium trade is intact; watch the January 13 CPI and January 27 FOMC.",
+      "summary": "US borrowing costs ended 2026 at the year's high. TLT returned -2.36% over one week against -2.22% for the S&P 500, -4.56% over one month and -10.75% in 2026, closing at $77.79. The 10-year Treasury yield closed at 5.200% on December 31, up 14.4 basis points as Brent jumped 7.1% on a report that President Trump was weighing new strikes on Iran; the 30-year was 5.581% and the 2-year 4.983%. The Fed's December minutes pointed to more hikes. Continuing means the term-premium trade is intact; watch the January 13 CPI and January 27 FOMC.",
       "chain": [
         {
           "when": "Dec 9",
@@ -3277,36 +3376,41 @@
           "detail": "November core PCE was 3.4%; the 10-year held above 5% and TLT was flat."
         },
         {
-          "when": "Dec 29",
-          "label": "The 10-year rose to 5.064% as stocks fell",
-          "detail": "The yield rose 2.8 basis points and TLT fell 0.28% while the S&P 500 lost 0.34%."
-        },
-        {
           "when": "Dec 30",
           "label": "Fed minutes confirmed a bias to more hikes",
-          "detail": "The 10-year closed at 5.056% and the 30-year at 5.471%; TLT fell 0.35%."
+          "detail": "Minutes said almost all officials expect further increases; the 10-year closed at 5.056% and TLT fell 0.35%."
+        },
+        {
+          "when": "Dec 31",
+          "label": "Oil's jump lifted the 10-year to 5.200%",
+          "detail": "Brent rose 7.1% on a report of new Iran strikes; the 10-year closed at 5.200% and TLT fell 1.74%."
+        },
+        {
+          "when": "Dec 31",
+          "label": "The 10-year ends 2026 at 5.20%",
+          "detail": "The 10-year ended a calendar year above 5.1% for the first time since 2000; TLT is 10.75% lower in 2026."
         }
       ],
-      "body_text": "TLT closed at $79.17 on December 30, down 0.35%, 0.90% lower over one week against a 0.64% fall for the S&P 500, 2.87% lower over one month and 9.17% lower this year. The 10-year Treasury yield closed at 5.056% on the Yahoo index, down 0.8 basis points on the day; the 30-year was 5.471% and the 5-year 4.870%.\n\nThe trigger is the Fed's December minutes, released December 30. Almost all participants judged that further increases in the target range would likely be appropriate, and a couple saw merit in a 50-basis-point move; most said progress on inflation had stalled. The 10-year had closed at 5.064% on December 29, up 2.8 basis points, as stocks and chip shares fell. Core PCE inflation was 3.4% in November (December 23), and markets price an 85% chance of a January hike (CME via CNBC).\n\nThe prior expectation was that slower growth would pull yields lower. The marginal change is that the Fed's own account sees inflation risks skewed to the upside. The competing explanation is month-end demand for duration, which capped yields on the day. So what: the January 13 CPI and January 27 FOMC decide the 5% test.",
-      "explainer": "Snapshot uses December 30 US closes (21:00 UTC). TLT returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns; TLT pays monthly distributions the price series omits. 1W anchors December 23, 1M November 30, YTD December 31, 2025. Yields are Yahoo index closes (^TNX, ^TYX, ^FVX) in percent; a basis point is 0.01 percentage point. CNBC reported the 10-year 'barely moved and held near 5.07%' on December 30; this edition uses the Yahoo ^TNX close of 5.056% for all computed claims. Volume confirmation needs 1.25 times the prior 20 sessions; TLT's December 30 volume was 0.76x, so it fails. The 85% January-hike probability is CME FedWatch via CNBC. The 2027 path is the median in the Fed's December projections: https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "body_text": "TLT closed at $77.79 on December 31, down 1.74%, 2.36% lower over one week against a 2.22% fall for the S&P 500, 4.56% lower over one month and 10.75% lower in 2026. The 10-year Treasury yield closed at 5.200% on the Yahoo index, up 14.4 basis points; the 30-year was 5.581% and the 5-year 5.031%.\n\nThe trigger is a fresh oil shock. The New York Times reported late on December 30 that President Trump was weighing major new strikes on Iran; Brent settled 7.1% higher at $90.33 on December 31 and the 2-year yield rose to 4.983%. That adds to the Fed's December minutes, which showed almost all officials expect further increases and some saw merit in a 50-basis-point move, and to November core PCE of 3.4%. Markets price an 85% chance of a January hike (CME via CNBC).\n\nThe prior expectation was that slower growth would pull yields lower. The marginal change is that energy risk now adds to inflation pressure. The competing explanation is thin holiday trading. So what: the January 13 CPI and January 27 FOMC decide the 5% test.",
+      "explainer": "Snapshot uses December 31 US closes (21:00 UTC). TLT returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns; TLT pays monthly distributions the price series omits. 1W anchors December 24, 1M November 30, and YTD the last session of 2026 (December 31), so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Yields are Yahoo index closes (^TNX, ^TYX, ^FVX) in percent; a basis point is 0.01 percentage point. The Treasury market closed at 2:00 p.m. ET on December 31. Volume confirmation needs 1.25 times the prior 20 sessions; TLT's December 31 volume was 1.78x, so it passes. The 85% January-hike odds are CME FedWatch via CNBC, which notes the 10-year ended a calendar year above 5.1% for the first time since 2000. The New York Times report was published late on December 30; CNBC reported it and said the Pentagon declined to comment. The 2027 path is the median in the Fed's December projections: https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
       "performance": {
         "proxy_ticker": "TLT",
-        "proxy_price": 79.17,
+        "proxy_price": 77.79,
         "currency": "USD",
         "return_type": "price",
-        "ret_1w": -0.9012,
-        "ret_1m": -2.8708,
-        "ret_ytd": -9.1671,
+        "ret_1w": -2.3597,
+        "ret_1m": -4.5639,
+        "ret_ytd": 0,
         "benchmark_ticker": "^GSPC",
         "benchmark_name": "S&P 500",
-        "benchmark_ret_1w": -0.637,
-        "benchmark_ret_1m": -0.1809,
-        "benchmark_ret_ytd": 7.0987,
-        "excess_1w": -0.2642,
-        "excess_1m": -2.6899,
-        "excess_ytd": -16.2657,
-        "as_of_utc": "2026-12-30T21:00:00Z",
-        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1761955200&period2=1798848000&interval=1d&events=div%2Csplits",
+        "benchmark_ret_1w": -2.2248,
+        "benchmark_ret_1m": -1.0772,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": -0.1349,
+        "excess_1m": -3.4867,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
         "benchmark_rationale": "The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return."
       },
       "series": [
@@ -3709,6 +3813,11 @@
           "date": "2026-12-30",
           "proxy": 96.3139,
           "benchmark": 95.5421
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 94.635,
+          "benchmark": 94.6842
         }
       ],
       "proxies": [
@@ -3718,7 +3827,7 @@
           "type": "ETF",
           "region": "US",
           "expense": "0.15% expense ratio (iShares; issuer page checked 2026-12-18)",
-          "liquidity_note": "December 30 volume 25.1 million shares, 0.76x its prior 20-session mean; the main long-duration Treasury ETF.",
+          "liquidity_note": "December 31 volume 55.4 million shares, 1.78x its prior 20-session mean; the main long-duration Treasury ETF.",
           "why_represents": "Holds 20-year-and-longer Treasuries, so its price falls when long yields rise: the inverse expression of the theme.",
           "tracking_gap": "It is an inverse proxy: a rising-yield thesis is expressed by falling TLT, and the fund's duration falls as bonds age. Issuer: https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf"
         }
@@ -3763,9 +3872,26 @@
           "proxy_ret": -0.3524,
           "benchmark_ret": -0.838,
           "return_window": "event-day (2026-12-29 to 2026-12-30 completed common-session closes; minutes released 2:00 p.m. ET)"
+        },
+        {
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "A report that President Trump weighed new Iran strikes lifted Brent 7.1% and the 10-year Treasury yield to 5.200%; TLT fell 1.74% while the S&P 500 fell 0.90%.",
+          "source": "CNBC Treasury market report (December 31, 2026); The New York Times report via CNBC (late December 30); Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+          "type": "macro",
+          "proxy_ret": -1.7431,
+          "benchmark_ret": -0.8979,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes; Treasury market closed at 2:00 p.m. ET)"
         }
       ],
       "depends_on": [
+        {
+          "event_name": "First session after the US strikes on Iran",
+          "due_date": "2027-01-04T14:30:00Z",
+          "why_matters": "Treasury markets were closed early on December 31 and shut on January 1 when President Trump announced strikes on Iran; the January 4 session is the first yield test of the strike risk.",
+          "if_bull": "The 10-year holds above 5.20% and TLT extends its slide.",
+          "if_bear": "The 10-year falls back below 5.10% as havens are bought."
+        },
         {
           "event_name": "FOMC decision",
           "due_date": "2027-01-27T19:00:00Z",
@@ -3784,109 +3910,109 @@
       "theme_vs_noise": {
         "persistence": true,
         "breadth": true,
-        "volume_confirm": false,
+        "volume_confirm": true,
         "falsifiable_catalyst": true,
         "repricing_logic": true,
-        "score": 4
+        "score": 5
       }
     }
   ],
   "market_snapshot": {
-    "week": "2026-W52",
-    "as_of_utc": "2026-12-30T21:00:00Z",
+    "week": "2026-W53",
+    "as_of_utc": "2026-12-31T21:00:00Z",
     "data_quality": "production",
-    "news_as_of_utc": "2026-12-31T01:12:55Z",
-    "observation_note": "Equities and ETFs: December 30 completed 16:00 ET closes for the NYSE, Nasdaq and TSX; all were full sessions (the TSX reopened December 29 after the December 28 Boxing Day holiday). US equity and ETF closes and volume are the provider's regularMarketPrice and regularMarketVolume at the 16:00 ET close, because Yahoo's daily frame ended December 29 at collection; index and TSX closes are Yahoo daily rows. Brent is the ICE February settlement of $87.03 and WTI the NYMEX February settlement of $76.36 (Reuters, CNBC); those contracts expired or rolled on December 30, so Yahoo BZ=F tracks March at $85.30 and Yahoo CL=F printed $77.24 late. Gold is the Yahoo GC=F February futures close of $3,530.10; CNBC reports the February settlement at $3,533.60 and spot gold at $3,528.97. USDCAD and the VIX are Yahoo daily closes, not equity fixings. No intraday bar is used in any return.",
+    "news_as_of_utc": "2027-01-02T01:00:00Z",
+    "observation_note": "Equities and ETFs: December 31 completed 16:00 ET closes for the NYSE and Nasdaq and the 16:00 ET TSX close; all were full sessions and both markets are closed January 1 for New Year's Day, so the next session is January 4. US equity and ETF closes and volume are Yahoo daily rows. Treasury yields are the Yahoo index closes (^TNX, ^TYX, ^FVX); the cash Treasury market closed early at 2:00 p.m. ET. Brent is the ICE March 2027 settlement of $90.33, up 7.1% from the prior March settlement after the February contract expired (CNBC); Yahoo BZ=F carries the February settle of $87.03 on December 30 and $90.33 on December 31, so its series shows +3.79% across the roll. WTI is the NYMEX February settlement of $80.87, up 5.9%. Gold is the Yahoo GC=F February futures close of $3,596.70; spot gold closed at $3,576 (Kitco via 1Trader). USDCAD and the VIX are Yahoo daily closes, not equity fixings. After the cutoff, President Trump said late on January 1 that the US had struck Iran; markets were closed and no price in this strip reflects that news.",
     "regime": {
-      "stance": "Year-end slide: more hikes, cheap oil, cyber strength",
-      "oneliner": "Stocks fell for a third day as the Fed minutes pointed to more hikes in 2027, Brent slid on a 5 million-barrel US crude build and cybersecurity names rallied on the Gemini breach.",
+      "stance": "Oil shock into year-end: 10-year 5.20%, Brent $90",
+      "oneliner": "Stocks fell a fourth straight day and the 10-year yield ended 2026 at 5.20% as Brent jumped 7.1% on a report that Trump weighed new Iran strikes; late on January 1 the US and Israel did strike Iran.",
       "keywords": [
-        "10Y 5.06%",
-        "Brent $87.03",
-        "VIX 16.82",
-        "Gold $3,530"
+        "10Y 5.20%",
+        "Brent $90.33",
+        "VIX 17.69",
+        "Gold $3,576"
       ]
     },
     "benchmarks": [
       {
         "ticker": "^GSPC",
         "name": "SPX",
-        "value": 7331.4399,
-        "chg_1d": -0.838,
+        "value": 7265.6099,
+        "chg_1d": -0.8979,
         "chg_unit": "%",
-        "observation_date": "2026-12-30",
+        "observation_date": "2026-12-31",
         "convention": "Equity index close, 16:00 ET"
       },
       {
         "ticker": "^NDX",
         "name": "NDX",
-        "value": 27555.1836,
-        "chg_1d": -0.7227,
+        "value": 27264.3594,
+        "chg_1d": -1.0554,
         "chg_unit": "%",
-        "observation_date": "2026-12-30",
+        "observation_date": "2026-12-31",
         "convention": "Equity index close, 16:00 ET"
       },
       {
         "ticker": "^GSPTSE",
         "name": "TSX",
-        "value": 35318.8711,
-        "chg_1d": -0.6032,
+        "value": 35173.1016,
+        "chg_1d": -0.4128,
         "chg_unit": "%",
-        "observation_date": "2026-12-30",
-        "convention": "TSX close, 16:00 ET; reopened December 29 after the December 28 Boxing Day holiday"
+        "observation_date": "2026-12-31",
+        "convention": "TSX close, 16:00 ET; full session on December 31"
       },
       {
         "ticker": "^TNX",
         "name": "US 10Y",
-        "value": 5.056,
-        "chg_1d": -0.8,
+        "value": 5.2,
+        "chg_1d": 14.4,
         "chg_unit": "bp",
-        "observation_date": "2026-12-30",
-        "convention": "Yahoo yield-index daily close; change in basis points"
+        "observation_date": "2026-12-31",
+        "convention": "Yahoo yield-index daily close; change in basis points; cash Treasury market closed early at 2:00 p.m. ET"
       },
       {
         "ticker": "USDCAD=X",
         "name": "USD/CAD",
-        "value": 1.4411,
-        "chg_1d": 0.4293,
+        "value": 1.4424,
+        "chg_1d": 0.0902,
         "chg_unit": "%",
-        "observation_date": "2026-12-30",
+        "observation_date": "2026-12-31",
         "convention": "Yahoo daily FX close, not an equity fixing"
       },
       {
         "ticker": "BZ=F",
         "name": "Brent",
-        "value": 87.03,
-        "chg_1d": -2.6183,
+        "value": 90.33,
+        "chg_1d": 7.1,
         "chg_unit": "%",
-        "observation_date": "2026-12-30",
-        "convention": "ICE February 2027 Brent settlement, 87.03 (Reuters, CNBC); the contract expired December 30 and Yahoo BZ=F now tracks March at 85.30"
+        "observation_date": "2026-12-31",
+        "convention": "ICE March 2027 Brent settlement, 90.33, +7.1% (CNBC); the February contract expired, so Yahoo BZ=F's December 30 row is the February contract at 87.03 and its series shows +3.79% across the roll"
       },
       {
         "ticker": "CL=F",
         "name": "WTI",
-        "value": 76.36,
-        "chg_1d": -3.256,
+        "value": 80.87,
+        "chg_1d": 5.91,
         "chg_unit": "%",
-        "observation_date": "2026-12-30",
-        "convention": "NYMEX February 2027 WTI settlement, 76.36 (Reuters, CNBC); Yahoo CL=F printed 77.24 late"
+        "observation_date": "2026-12-31",
+        "convention": "NYMEX February 2027 WTI settlement, 80.87, +5.9% (CNBC)"
       },
       {
         "ticker": "GC=F",
         "name": "Gold",
-        "value": 3530.1,
-        "chg_1d": -0.9567,
+        "value": 3596.7,
+        "chg_1d": 1.7857,
         "chg_unit": "%",
-        "observation_date": "2026-12-30",
-        "convention": "February 2027 gold futures close, Yahoo GC=F; spot gold $3,528.97 per CNBC"
+        "observation_date": "2026-12-31",
+        "convention": "February 2027 gold futures close, Yahoo GC=F; spot gold $3,576 (Kitco via 1Trader)"
       },
       {
         "ticker": "^VIX",
         "name": "VIX",
-        "value": 16.82,
-        "chg_1d": 8.1672,
+        "value": 17.69,
+        "chg_1d": 5.1724,
         "chg_unit": "%",
-        "observation_date": "2026-12-30",
+        "observation_date": "2026-12-31",
         "convention": "Yahoo volatility index close, 16:15 ET"
       }
     ],
@@ -3894,42 +4020,42 @@
       {
         "theme_id": "ai-capex-supercycle",
         "change": "continuing",
-        "note": "Continuing: QQQ fell 1.13% on the week to $669.63 and 0.75% on December 30 as the Fed minutes pointed to more hikes."
+        "note": "Continuing: QQQ fell 2.69% on the week to $662.52, 1.06% of it on December 31 as oil lifted yields and the chip export law arrived."
       },
       {
         "theme_id": "crypto-quantum-unwind",
         "change": "continuing",
-        "note": "Continuing: IBIT rose 2.36% on the week to $27.30; bitcoin jumped 6.96% to $51,374 after the close on December 30."
+        "note": "Continuing: IBIT rose 2.05% to $27.86 on December 31; bitcoin closed 2026 at $49,323 and slid to about $47,200 on January 1 after US strikes on Iran."
       },
       {
         "theme_id": "gold-war-premium-unwind",
         "change": "continuing",
-        "note": "Continuing: GLD fell 2.74% on the week to $322.23 as spot gold hit a five-week low on a firm dollar and more-hike minutes."
+        "note": "Continuing: GLD rose 1.44% to $326.88 on December 31 as the Iran strike report revived haven demand, but fell 1.67% on the week."
       },
       {
         "theme_id": "oil-war-premium",
         "change": "continuing",
-        "note": "Continuing: XLE rose 1.84% on the week to $62.67, but Brent settled 2.62% lower at $87.03 on a surprise 5 million-barrel US crude build."
+        "note": "Continuing: XLE rose 1.06% on the week to $62.74 while Brent settled 7.1% higher at $90.33 on the Iran strike report."
       },
       {
         "theme_id": "us-rates-repricing",
         "change": "continuing",
-        "note": "Continuing: the 10-year closed at 5.056% and TLT fell 0.90% on the week to $79.17 as the Fed minutes showed more hikes ahead."
+        "note": "Continuing: the 10-year closed at 5.200% and TLT fell 2.36% on the week to $77.79 as oil jumped."
       },
       {
         "theme_id": "cyber-ai-defense-spend",
         "change": "continuing",
-        "note": "Continuing: CIBR rose 5.15% on the week to $124.30, including 3.03% on December 30 on 1.86x average volume after the Gemini breach."
+        "note": "Continuing: CIBR fell 1.23% to $122.77 on December 31 as cyber names took profits, after a 2.99% weekly gain."
       },
       {
         "theme_id": "ca-bank-earnings-momentum",
         "change": "dead",
-        "note": "Dead: ZEB rose 0.39% on the week to C$69.19 but is 1.98% lower on the month against a 1.05% gain for the TSX."
+        "note": "Dead: ZEB fell 1.11% on the week to C$68.47 and is 3.00% lower on the month against a 0.64% gain for the TSX."
       }
     ]
   },
   "commentary": {
-    "week": "2026-W52",
+    "week": "2026-W53",
     "data_quality": "production",
     "sources": [
       {
@@ -3991,11 +4117,12 @@
       },
       {
         "firm": "CNBC",
-        "title": "Stock futures are flat as traders limp into final trading day of 2026 (December 30)",
+        "title": "Stock market news for Dec. 31, 2026 (December 31, 2026)",
         "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-        "key_takeaway": "All three major averages fell for a third straight session; the S&P 500 and Nasdaq are up 7.1% and 6.4% for 2026.",
+        "key_takeaway": "The S&P 500 fell 0.90% to 7,265.61, the Dow 0.88% to 49,520.78 and the Nasdaq 0.96% to 24,493.17 for a fourth straight loss; CME FedWatch showed a more than 85% chance of a January hike; cybersecurity names pulled back and Datadog fell about 4%.",
         "related_themes": [
           "ai-capex-supercycle",
+          "cyber-ai-defense-spend",
           "us-rates-repricing"
         ]
       },
@@ -4273,6 +4400,235 @@
         "key_takeaway": "CIBR total expense ratio 0.58%; the fund holds listed cybersecurity and network-security companies.",
         "related_themes": [
           "cyber-ai-defense-spend"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes (December 31, 2026)",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+        "key_takeaway": "Brent rose 7% to close at $90.33 and WTI 5.9% to settle at $80.87 after The New York Times reported Trump was weighing major new strikes on Iran; Brent gained 48% and WTI 41% in 2026.",
+        "related_themes": [
+          "oil-war-premium",
+          "us-rates-repricing",
+          "gold-war-premium-unwind"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report (December 31, 2026)",
+        "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+        "key_takeaway": "The 10-year yield rose more than 14 basis points to 5.20%, the first year-end above 5.1% since 2000; the 2-year rose to 4.983% and the 30-year to 5.581% after The New York Times reported Trump was seriously weighing new Iran strikes.",
+        "related_themes": [
+          "us-rates-repricing",
+          "gold-war-premium-unwind",
+          "ai-capex-supercycle",
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "Copper prices jump the most since July 2025 after Trump's 15% tariff (December 31, 2026)",
+        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "key_takeaway": "Trump put a 15% tariff on refined copper imports from January 1, rising to 30% from January 1, 2028; copper futures rose about 10% and Freeport-McMoRan 12.5%.",
+        "related_themes": [
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "Reuters",
+        "title": "US stocks stumble to end 2026, down for fourth straight day (December 31, 2026)",
+        "url": "https://finance.yahoo.com/news/wall-st-headed-weakest-since-144555348.html",
+        "key_takeaway": "The S&P 500 lost 65.83 points, or 0.90%, to 7,265.61 and the Nasdaq 0.96% to 24,493.17; reports that Trump was weighing new Iran strikes sparked an oil surge that lifted Treasury yields; the S&P 500 gained 6.14% in 2026.",
+        "related_themes": [
+          "us-rates-repricing",
+          "oil-war-premium",
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "Reuters",
+        "title": "US weekly jobless claims edge up from cyber-attack induced lows (December 31, 2026)",
+        "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-edged-140924925.html",
+        "key_takeaway": "Initial claims rose 6,000 to 188,000 for the week ended December 26, against 190,000 expected, from a revised 182,000; cyberattacks on state benefits systems muddied the reading.",
+        "related_themes": [
+          "us-rates-repricing"
+        ]
+      },
+      {
+        "firm": "Reuters",
+        "title": "US chip curbs on China set to become law, risking renewed trade tensions (January 1, 2027)",
+        "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+        "key_takeaway": "The Export Controls Modernization Act becomes law without Trump's signature; Beijing warned of countermeasures and Reuters reported it is weighing broader rare-earth export restrictions, including a possible ban.",
+        "related_themes": [
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "InvestingLive via TradingView",
+        "title": "China vows chip-law retaliation, but January 10 is the first real rare earth test (January 1, 2027)",
+        "url": "https://www.tradingview.com/news/forexlive:ad6ed2328094b:0-china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/",
+        "key_takeaway": "China's suspension of its broader rare-earth export controls carries a January 10 deadline and the chip law sits outside the tariff truce, making that date the first hard test of Beijing's response.",
+        "related_themes": [
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "Reuters via Yahoo Finance",
+        "title": "Trump says US struck Iran in missile, aerial and drone attack (January 1, 2027)",
+        "url": "https://yahoo.com/news/us/articles/trump-says-us-struck-iran-233112365.html",
+        "key_takeaway": "Trump said the United States struck Iran on January 1 in a missile, aerial and drone attack and warned Iran's energy infrastructure would be obliterated if it attacked regional energy.",
+        "related_themes": [
+          "oil-war-premium",
+          "gold-war-premium-unwind",
+          "us-rates-repricing",
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "Politico via Yahoo Finance",
+        "title": "US and Israel launch new strikes on Iran (January 1, 2027)",
+        "url": "https://yahoo.com/news/politics/articles/trump-launches-strikes-iran-232838506.html",
+        "key_takeaway": "The US and Israel launched a major new round of airstrikes on Iran late Friday Eastern time; Trump announced the strikes on Truth Social and said they should have been done long ago.",
+        "related_themes": [
+          "oil-war-premium",
+          "gold-war-premium-unwind"
+        ]
+      },
+      {
+        "firm": "Associated Press via Yahoo Finance",
+        "title": "President Trump says US and Israel have launched joint campaign against Iran (January 1, 2027)",
+        "url": "https://yahoo.com/news/world/articles/iranian-state-media-reports-explosions-224108629.html",
+        "key_takeaway": "Trump said the US and Israel launched new joint strikes on Iran; Iran's state broadcaster said it had fired a first wave of missiles toward Israel and air raid sirens sounded in Jerusalem.",
+        "related_themes": [
+          "oil-war-premium",
+          "gold-war-premium-unwind",
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "The Guardian",
+        "title": "Middle East crisis live: Trump says US conducted major strikes on Iran (January 1, 2027)",
+        "url": "https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "key_takeaway": "Live coverage of the January 1 US and Israeli strikes on Iran, Trump's Truth Social announcement, Iranian missile launches at Israel and the Israeli home-front alerts.",
+        "related_themes": [
+          "oil-war-premium",
+          "gold-war-premium-unwind"
+        ]
+      },
+      {
+        "firm": "Cointelegraph",
+        "title": "Bitcoin starts 2027 below $50K after 43.6% annual loss (January 1, 2027)",
+        "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+        "key_takeaway": "Bitcoin ended 2026 down 43.6%, including a 17.2% December decline; CoinGlass put 24-hour crypto long liquidations at $182 million.",
+        "related_themes": [
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "Cointelegraph",
+        "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (January 1, 2027)",
+        "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
+        "key_takeaway": "US spot bitcoin ETFs recorded $7.29 billion of net outflows in 2026, their first calendar year of withdrawals, with $155.9 million returning in the final week.",
+        "related_themes": [
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "BSC News",
+        "title": "Bitcoin price sinks 4% to $47,170 as Iran strike reports spread (January 1, 2027)",
+        "url": "https://bsc.news/news/bitcoin-btc-price-sinks-47000-iran",
+        "key_takeaway": "Bitcoin fell to $47,170, down about 4% in 24 hours, as reports of strikes on Iran spread late on January 1; it had peaked at $49,595 at 11:05 UTC.",
+        "related_themes": [
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "Bloomingbit",
+        "title": "Bitcoin slides after US strikes on Iran, putting $47,000 level at risk (January 1, 2027)",
+        "url": "https://en.bloomingbit.io/feed/news/127854",
+        "key_takeaway": "Bitcoin traded around $47,400, down about 4% from a day earlier, after the US and Israel resumed strikes on Iran; about $170 million of futures positions were liquidated in the hour the airstrike prospect came into focus.",
+        "related_themes": [
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "1Trader (Kitco quotes)",
+        "title": "Gold price today 1 Jan 2027: XAUUSD rebounds to $3,576 (January 1, 2027)",
+        "url": "https://1trader.com/en/gold-price-2027-01-01",
+        "key_takeaway": "Spot gold ended the last trading day of 2026 around $3,576, up about 1.45%, as worries that the US could strike Iran sent oil sharply higher; gold fell about 17.4% in 2026, its steepest annual fall since 2013.",
+        "related_themes": [
+          "gold-war-premium-unwind",
+          "us-rates-repricing"
+        ]
+      },
+      {
+        "firm": "NDAQ Market Close",
+        "title": "Market Close — Thursday, December 31, 2026: Dow 49,520.78, S&P 500 7,265.61, Nasdaq 24,493.17 (December 31, 2026)",
+        "url": "https://ndaq.com/market-close-thursday-december-31-2026",
+        "key_takeaway": "Stocks closed lower on the final trading day of 2026 as oil climbed on reports that Trump was weighing new Iran strikes; the 2-year Treasury yield jumped to 4.983% and Micron fell 2.61%.",
+        "related_themes": [
+          "us-rates-repricing",
+          "ai-capex-supercycle",
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "BNN Bloomberg",
+        "title": "U.S. stocks losing ground, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026 (December 31, 2026)",
+        "url": "https://bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026",
+        "key_takeaway": "The 10-year Treasury yield rose to 5.21% from 5.06% and the 2-year climbed to 4.99% from 4.83% as a broad selloff hit stocks and oil surged; about 95% of S&P 500 stocks fell.",
+        "related_themes": [
+          "us-rates-repricing",
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "The White House",
+        "title": "Further strengthening actions taken to adjust imports of copper into the United States (December 30, 2026)",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+        "key_takeaway": "Proclamation imposing a 15% additional duty on refined copper imports from January 1, 2027, rising to 30% from January 1, 2028.",
+        "related_themes": [
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "The War Zone via Yahoo Finance",
+        "title": "Trump mulls new Iran strikes while Pentagon reworks contingency plans for a retaliation from Cuba (December 31, 2026)",
+        "url": "https://yahoo.com/news/politics/articles/trump-mulls-iran-strikes-while-203829451.html",
+        "key_takeaway": "Trump told Axios on December 31 he had not made a decision on new Iran strikes; Iranian foreign minister Araghchi said Iran's forces were loaded and locked; tankers were heading back toward the Middle East.",
+        "related_themes": [
+          "oil-war-premium",
+          "gold-war-premium-unwind"
+        ]
+      },
+      {
+        "firm": "Xinhua",
+        "title": "Trump weighs new strikes on Iran: U.S. media (December 30, 2026)",
+        "url": "https://english.news.cn/20261231/f1103ab4e630492a8e0f162bfb27d039/c.html",
+        "key_takeaway": "Senior US officials gathered at Mar-a-Lago on Wednesday evening to discuss Iran options after weeks of stalled diplomacy, US media reported; no decision had been made.",
+        "related_themes": [
+          "oil-war-premium",
+          "gold-war-premium-unwind"
+        ]
+      },
+      {
+        "firm": "The Gold Herald (Bloomberg via Swissinfo)",
+        "title": "Markets close 2026 with Brent near $90, the 10-year yield at 5.2% and the dollar at a 22-month high (December 31, 2026)",
+        "url": "https://thegoldherald.com/news/gh-news-20261231-year-end-close-brent-90-ten-year-5-2pct",
+        "key_takeaway": "Brent jumped about 7% to settle above $90 and the 10-year yield closed near 5.2%, its highest year-end since 1999; the dollar hit a 22-month high and spot gold gained about 1.3%.",
+        "related_themes": [
+          "us-rates-repricing",
+          "gold-war-premium-unwind",
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "Bloomberg",
+        "title": "China set to start with measured retaliation over US chip curbs (December 30, 2026)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html",
+        "key_takeaway": "China is likely to take small steps of retaliation when the US chip curbs take effect while keeping bigger countermeasures, including rare-earth restrictions, in reserve.",
+        "related_themes": [
+          "ai-capex-supercycle"
         ]
       }
     ]

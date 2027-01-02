@@ -1,0 +1,341 @@
+schema_v: 1
+id: ca-bank-earnings-momentum
+week: 2026-W53
+title: 'Canadian Banks: Still No Margin Relief'
+status: Dead
+status_note: 'Dead: ZEB fell 1.04% to C$68.47 on December 31 and is 3.00% lower on the month against a 0.64% gain for the TSX.'
+conviction: Low
+horizon: Cyclical 3-12m
+created_at: '2026-08-27'
+updated_at: '2027-01-01'
+data_quality: production
+summary: The rate-hike margin thesis still has not paid. ZEB returned -1.11% over one week against -0.81% for the S&P/TSX Composite, -3.00% over one month against +0.64%, and +17.44% in 2026, closing at C$68.47. The Bank of Canada raised its policy rate to 2.75% on December 9, yet the six-bank basket trails the index by 3.64 points over one month. Dead means five dividend raises and two rate hikes have not lifted the group; watch first-quarter results in February.
+chain:
+- when: Dec 9
+  label: The Bank of Canada raised rates to 2.75%
+  detail: The Bank raised its policy rate 25 basis points; ZEB fell 0.84% while the TSX rose 0.72%.
+- when: Dec 23
+  label: October GDP rebounded 0.2%
+  detail: Mining rose 3.2% and services fell 0.2%; ZEB rose 0.97% while the TSX rose 0.92%.
+- when: Dec 31
+  label: The basket still trails the index on the month
+  detail: ZEB closed at C$68.47, 3.00% lower over one month against a 0.64% gain for the TSX.
+body_text: |-
+  ZEB closed at C$68.47 on December 31, down 1.04%, 1.11% lower over one week against a 0.81% fall for the S&P/TSX Composite, 3.00% lower over one month against a 0.64% gain, and 17.44% higher in 2026.
+
+  The thesis was that Bank of Canada hikes would widen net interest margins. The Bank raised its policy rate 25 basis points to 2.75% on December 9, and November CPI later slowed to 2.4% from 3.1%. October GDP rose 0.2% on December 23. Five of the Big Six raised dividends with fiscal 2026 results. Yet the group still trails the TSX by 3.64 points over one month, and ZEB fell 1.04% on December 31 while the index lost 0.41%.
+
+  The marginal change is a modest growth rebound that has not lifted banks relative to the index. The competing explanation is year-end consolidation after a 17.44% year. So what: the January 27 Bank of Canada decision and first-quarter results in February.
+explainer: Snapshot uses December 31 Toronto closes at 16:00 ET (21:00 UTC), a full session. ZEB returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns; ZEB pays monthly distributions the price series omits. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; ZEB's December 31 volume was 0.67x, so it fails. The Bank of Canada decision was released at 09:45 ET on December 9 and the policy rate is 2.75% (https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/). November CPI and October GDP are from Statistics Canada daily releases; GDP was released at 08:30 ET on December 23. The next Bank of Canada decision is January 27, 2027 at 09:45 ET, per the Bank's published 2027 schedule.
+performance:
+  proxy_ticker: ZEB.TO
+  proxy_price: 68.47
+  currency: CAD
+  return_type: price
+  ret_1w: -1.1121
+  ret_1m: -3.0033
+  ret_ytd: 0.0
+  benchmark_ticker: ^GSPTSE
+  benchmark_name: S&P/TSX Composite
+  benchmark_ret_1w: -0.8099
+  benchmark_ret_1m: 0.636
+  benchmark_ret_ytd: 0.0
+  excess_1w: -0.3022
+  excess_1m: -3.6393
+  excess_ytd: 0.0
+  as_of_utc: '2026-12-31T21:00:00Z'
+  source: Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/ZEB.TO?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits
+  benchmark_rationale: The S&P/TSX Composite is the home-market opportunity cost for a Canadian bank basket.
+series:
+- date: '2026-09-08'
+  proxy: 100.0
+  benchmark: 100.0
+- date: '2026-09-09'
+  proxy: 98.9417
+  benchmark: 99.4007
+- date: '2026-09-10'
+  proxy: 99.2632
+  benchmark: 98.2925
+- date: '2026-09-11'
+  proxy: 99.9062
+  benchmark: 98.8218
+- date: '2026-09-14'
+  proxy: 99.866
+  benchmark: 98.8356
+- date: '2026-09-15'
+  proxy: 99.5847
+  benchmark: 98.5023
+- date: '2026-09-16'
+  proxy: 99.5981
+  benchmark: 98.251
+- date: '2026-09-17'
+  proxy: 100.4153
+  benchmark: 99.3112
+- date: '2026-09-18'
+  proxy: 100.8439
+  benchmark: 99.1241
+- date: '2026-09-21'
+  proxy: 102.4246
+  benchmark: 99.6852
+- date: '2026-09-22'
+  proxy: 101.4735
+  benchmark: 100.5883
+- date: '2026-09-23'
+  proxy: 99.3034
+  benchmark: 98.971
+- date: '2026-09-24'
+  proxy: 99.491
+  benchmark: 98.8467
+- date: '2026-09-25'
+  proxy: 100.7904
+  benchmark: 99.108
+- date: '2026-09-28'
+  proxy: 100.4019
+  benchmark: 98.2471
+- date: '2026-09-29'
+  proxy: 99.5847
+  benchmark: 98.1652
+- date: '2026-09-30'
+  proxy: 98.2183
+  benchmark: 97.5439
+- date: '2026-10-01'
+  proxy: 97.9236
+  benchmark: 97.3194
+- date: '2026-10-02'
+  proxy: 98.3523
+  benchmark: 98.2825
+- date: '2026-10-05'
+  proxy: 97.8433
+  benchmark: 98.3266
+- date: '2026-10-06'
+  proxy: 98.4059
+  benchmark: 98.6889
+- date: '2026-10-07'
+  proxy: 95.7669
+  benchmark: 97.0069
+- date: '2026-10-08'
+  proxy: 95.1641
+  benchmark: 97.2934
+- date: '2026-10-09'
+  proxy: 96.5439
+  benchmark: 98.7307
+- date: '2026-10-13'
+  proxy: 98.1916
+  benchmark: 99.6149
+- date: '2026-10-14'
+  proxy: 97.6289
+  benchmark: 98.509
+- date: '2026-10-15'
+  proxy: 98.9149
+  benchmark: 100.0388
+- date: '2026-10-16'
+  proxy: 99.0087
+  benchmark: 100.1481
+- date: '2026-10-19'
+  proxy: 98.2987
+  benchmark: 99.4616
+- date: '2026-10-20'
+  proxy: 99.1025
+  benchmark: 99.9582
+- date: '2026-10-21'
+  proxy: 100.777
+  benchmark: 100.5589
+- date: '2026-10-22'
+  proxy: 100.4956
+  benchmark: 99.5859
+- date: '2026-10-23'
+  proxy: 99.7991
+  benchmark: 99.0729
+- date: '2026-10-26'
+  proxy: 100.8171
+  benchmark: 99.5047
+- date: '2026-10-27'
+  proxy: 101.6745
+  benchmark: 100.134
+- date: '2026-10-28'
+  proxy: 102.1701
+  benchmark: 100.3931
+- date: '2026-10-29'
+  proxy: 102.7997
+  benchmark: 100.3485
+- date: '2026-10-30'
+  proxy: 100.9109
+  benchmark: 98.6073
+- date: '2026-11-02'
+  proxy: 101.9424
+  benchmark: 99.1086
+- date: '2026-11-03'
+  proxy: 101.4334
+  benchmark: 98.3645
+- date: '2026-11-04'
+  proxy: 104.1393
+  benchmark: 100.6043
+- date: '2026-11-05'
+  proxy: 100.9511
+  benchmark: 98.5666
+- date: '2026-11-06'
+  proxy: 101.152
+  benchmark: 99.0754
+- date: '2026-11-09'
+  proxy: 102.6658
+  benchmark: 100.8947
+- date: '2026-11-10'
+  proxy: 102.2907
+  benchmark: 100.1312
+- date: '2026-11-11'
+  proxy: 103.282
+  benchmark: 100.7989
+- date: '2026-11-12'
+  proxy: 102.9069
+  benchmark: 100.039
+- date: '2026-11-13'
+  proxy: 102.7863
+  benchmark: 99.9524
+- date: '2026-11-16'
+  proxy: 101.2726
+  benchmark: 98.8899
+- date: '2026-11-17'
+  proxy: 99.5579
+  benchmark: 97.7638
+- date: '2026-11-18'
+  proxy: 96.8922
+  benchmark: 95.723
+- date: '2026-11-19'
+  proxy: 95.9143
+  benchmark: 94.202
+- date: '2026-11-20'
+  proxy: 93.4762
+  benchmark: 91.88
+- date: '2026-11-23'
+  proxy: 95.9544
+  benchmark: 94.3499
+- date: '2026-11-24'
+  proxy: 95.3382
+  benchmark: 94.0182
+- date: '2026-11-25'
+  proxy: 94.7086
+  benchmark: 94.6209
+- date: '2026-11-26'
+  proxy: 94.9498
+  benchmark: 95.3044
+- date: '2026-11-27'
+  proxy: 94.4273
+  benchmark: 96.4477
+- date: '2026-11-30'
+  proxy: 94.5613
+  benchmark: 96.7547
+- date: '2026-12-01'
+  proxy: 93.5298
+  benchmark: 96.8682
+- date: '2026-12-02'
+  proxy: 95.0301
+  benchmark: 98.0207
+- date: '2026-12-03'
+  proxy: 94.9364
+  benchmark: 98.1964
+- date: '2026-12-04'
+  proxy: 95.1775
+  benchmark: 98.161
+- date: '2026-12-07'
+  proxy: 94.9498
+  benchmark: 97.7161
+- date: '2026-12-08'
+  proxy: 95.633
+  benchmark: 98.0677
+- date: '2026-12-09'
+  proxy: 94.8292
+  benchmark: 98.7711
+- date: '2026-12-10'
+  proxy: 93.0743
+  benchmark: 96.4638
+- date: '2026-12-11'
+  proxy: 92.0563
+  benchmark: 96.0936
+- date: '2026-12-14'
+  proxy: 90.355
+  benchmark: 95.2133
+- date: '2026-12-15'
+  proxy: 89.9531
+  benchmark: 94.7341
+- date: '2026-12-16'
+  proxy: 90.2344
+  benchmark: 94.79
+- date: '2026-12-17'
+  proxy: 90.8908
+  benchmark: 95.5901
+- date: '2026-12-18'
+  proxy: 91.2659
+  benchmark: 96.2799
+- date: '2026-12-21'
+  proxy: 91.2391
+  benchmark: 96.7708
+- date: '2026-12-22'
+  proxy: 91.4401
+  benchmark: 96.7586
+- date: '2026-12-23'
+  proxy: 92.3242
+  benchmark: 97.6516
+- date: '2026-12-24'
+  proxy: 92.7528
+  benchmark: 98.1652
+- date: '2026-12-29'
+  proxy: 93.1547
+  benchmark: 98.367
+- date: '2026-12-30'
+  proxy: 92.6859
+  benchmark: 97.7737
+- date: '2026-12-31'
+  proxy: 91.7214
+  benchmark: 97.3701
+proxies:
+- ticker: ZEB.TO
+  name: BMO Equal Weight Banks Index ETF
+  type: ETF
+  region: Canada
+  expense: 0.28% management expense ratio (BMO Global Asset Management; unchanged from the approved W44 bundle)
+  liquidity_note: December 31 volume 1.0 million shares, 0.67x its prior 20-session mean; the main TSX-listed bank basket.
+  why_represents: Holds the Big Six Canadian banks in equal weight, the group whose margins and credit the thesis tracks.
+  tracking_gap: 'Equal weighting differs from the cap-weighted TSX financials; it excludes insurers and asset managers, and its price return omits dividends. Issuer: https://www.bmo.com/gam/ca/en/investor/etf/zeb'
+events:
+- event_time_utc: '2026-12-09T14:45:00Z'
+  title: The Bank of Canada raised its policy rate 25 basis points to 2.75% on December 9; ZEB fell 0.84% while the S&P/TSX Composite rose 0.72%.
+  source: Bank of Canada policy rate announcement (December 9, 2026, 09:45 ET); Yahoo Finance closes
+  url: https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/
+  type: policy
+  proxy_ret: -0.8405
+  benchmark_ret: 0.7173
+  return_window: event-day (2026-12-08 to 2026-12-09 completed common-session closes; decision at 09:45 ET)
+- event_time_utc: '2026-12-23T13:30:00Z'
+  title: October GDP rose 0.2% after a 0.3% contraction, led by a 3.2% jump in mining and oil extraction; ZEB rose 0.97% and the TSX 0.92%.
+  source: Statistics Canada, Gross domestic product by industry, October 2026 (08:30 ET)
+  url: https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm
+  type: macro
+  proxy_ret: 0.9669
+  benchmark_ret: 0.923
+  return_window: event-day (2026-12-22 to 2026-12-23 completed common-session closes; release at 08:30 ET)
+- event_time_utc: '2026-12-31T21:00:00Z'
+  title: ZEB fell 1.04% to C$68.47 while the S&P/TSX Composite fell 0.41%; the basket is 3.00% lower on the month against a 0.64% gain for the index.
+  source: Yahoo Finance closing observation (proxy and benchmark histories captured)
+  url: https://finance.yahoo.com/quote/ZEB.TO/
+  type: macro
+  proxy_ret: -1.0406
+  benchmark_ret: -0.4128
+  return_window: event-day (2026-12-30 to 2026-12-31 completed common-session closes)
+depends_on:
+- event_name: Bank of Canada policy decision
+  due_date: '2027-01-27T14:45:00Z'
+  why_matters: 'The first decision after October GDP rebounded 0.2% and November CPI slowed to 2.4%, with a Monetary Policy Report; the Bank''s 2027 schedule lists January 27 at 9:45 a.m. ET. Schedule: https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications'
+  if_bull: The Bank signals 2.75% is the peak and bank shares find a floor.
+  if_bear: Another hike is signalled and the group makes a new low.
+- event_name: Big Six fiscal 2027 first-quarter results
+  due_date: '2027-02-23'
+  why_matters: 'Expected late February: Scotiabank February 23, BMO and National February 24, TD and CIBC February 25 (dates from prior-year reporting patterns, issuer calendars not yet published).'
+  if_bull: Provisions stay low and the group outperforms the TSX.
+  if_bear: Provisions rise and the underperformance extends.
+theme_vs_noise:
+  persistence: true
+  breadth: true
+  volume_confirm: false
+  falsifiable_catalyst: true
+  repricing_logic: false
+  score: 3

@@ -1,0 +1,379 @@
+schema_v: 1
+id: crypto-quantum-unwind
+week: 2026-W53
+title: 'Crypto: Bitcoin Ends 2026 Down 44%'
+status: Continuing
+status_note: 'Continuing: IBIT rose 2.05% to $27.86 on December 31 but is 15.37% lower on the month; bitcoin slid to $47,200 on Jan 1.'
+conviction: Med
+horizon: Tactical 2-8w
+created_at: '2026-12-08'
+updated_at: '2027-01-01'
+data_quality: production
+summary: Bitcoin's year ended deep in the red. IBIT returned -0.85% over one week against -2.22% for the S&P 500, -15.37% over one month and -43.89% in 2026, closing at $27.86. Bitcoin closed 2026 at $49,323 after a late squeeze on December 30; US spot bitcoin ETFs recorded their first annual net outflows, $7.29 billion. On January 1, after the cutoff and after US strikes on Iran, bitcoin fell about 4% to roughly $47,200. Continuing means the drawdown still dominates; watch whether $47,000 holds and the January 13 CPI.
+chain:
+- when: Dec 3
+  label: The quantum warning hit crypto
+  detail: Bitcoin slid 12% as the NSA and technology companies urged a post-quantum shift; IBIT fell 12.01%.
+- when: Dec 9
+  label: The Fed raised rates and projected 4.6% for 2027
+  detail: The median projection put the funds rate at 4.6% at the end of 2027; IBIT still rose 5.66%.
+- when: Dec 22
+  label: Quantum notes sparked a relief rally
+  detail: Anthropic published cryptography notes; bitcoin rose about 6% and IBIT gained 5.22%.
+- when: Dec 30
+  label: A late squeeze lifted bitcoin 3.96%
+  detail: Bitcoin closed at $49,938 after a late squeeze; IBIT added just 0.70% in the session.
+- when: Jan 1
+  label: Iran strikes knocked bitcoin to about $47,200
+  detail: Bitcoin fell about 4% after President Trump announced US strikes on Iran; markets were closed for New Year's Day.
+body_text: |-
+  IBIT closed at $27.86 on December 31, up 2.05%, 0.85% lower over one week against a 2.22% fall for the S&P 500, 15.37% lower over one month and 43.89% lower in 2026.
+
+  Bitcoin closed 2026 at $49,323, down 1.23% on December 31 and 43.6% for the year. On December 30 it had jumped 3.96% to $49,938 in a late squeeze after the US close that liquidated about $32.3 million of shorts; IBIT added 0.70% that session and 2.05% on December 31. US spot bitcoin ETFs recorded $7.29 billion of net outflows in 2026, their first annual withdrawals, with $155.9 million returning in the final week. On January 1, after the cutoff, bitcoin fell about 4% to roughly $47,200 as President Trump announced US strikes on Iran.
+
+  The prior expectation was that ETF demand would cushion drawdowns. The marginal change is that the year's outflows confirm the opposite. The competing explanation is a thin-holiday squeeze. So what: watch whether $47,000 holds and the January 13 CPI.
+explainer: 'Snapshot uses December 31 US closes (21:00 UTC). IBIT returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; IBIT''s December 31 volume was 0.73x, so it fails. IBIT''s 16:00 ET close and bitcoin''s 24-hour price are stamped at different times: the Yahoo BTC-USD daily close was $49,323 on December 31 and the December 30 row was restated to $49,938 from an evening quote near $51,374. The 2026 ETF outflow and the $155.9 million final-week inflow are Cointelegraph calculations from Farside data (January 1). The January 1 slide to about $47,200 is from CoinGecko and Binance quotes reported by Bloomingbit and BSC News; President Trump''s strike statement came at about 6:18 p.m. ET.'
+performance:
+  proxy_ticker: IBIT
+  proxy_price: 27.86
+  currency: USD
+  return_type: price
+  ret_1w: -0.8541
+  ret_1m: -15.3706
+  ret_ytd: 0.0
+  benchmark_ticker: ^GSPC
+  benchmark_name: S&P 500
+  benchmark_ret_1w: -2.2248
+  benchmark_ret_1m: -1.0772
+  benchmark_ret_ytd: 0.0
+  excess_1w: 1.3707
+  excess_1m: -14.2934
+  excess_ytd: 0.0
+  as_of_utc: '2026-12-31T21:00:00Z'
+  source: Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/IBIT?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits
+  benchmark_rationale: The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return.
+series:
+- date: '2026-09-08'
+  proxy: 100.0
+  benchmark: 100.0
+- date: '2026-09-09'
+  proxy: 99.7747
+  benchmark: 99.5157
+- date: '2026-09-10'
+  proxy: 98.4005
+  benchmark: 98.9337
+- date: '2026-09-11'
+  proxy: 98.6033
+  benchmark: 99.7845
+- date: '2026-09-14'
+  proxy: 100.7885
+  benchmark: 99.3023
+- date: '2026-09-15'
+  proxy: 97.1165
+  benchmark: 98.8559
+- date: '2026-09-16'
+  proxy: 96.9588
+  benchmark: 98.4139
+- date: '2026-09-17'
+  proxy: 97.5445
+  benchmark: 99.534
+- date: '2026-09-18'
+  proxy: 103.672
+  benchmark: 99.7
+- date: '2026-09-21'
+  proxy: 110.4077
+  benchmark: 101.1882
+- date: '2026-09-22'
+  proxy: 110.0023
+  benchmark: 101.1875
+- date: '2026-09-23'
+  proxy: 107.8621
+  benchmark: 100.4237
+- date: '2026-09-24'
+  proxy: 107.7044
+  benchmark: 100.3989
+- date: '2026-09-25'
+  proxy: 107.1638
+  benchmark: 100.9108
+- date: '2026-09-28'
+  proxy: 106.3528
+  benchmark: 100.1325
+- date: '2026-09-29'
+  proxy: 106.6231
+  benchmark: 99.9651
+- date: '2026-09-30'
+  proxy: 106.6456
+  benchmark: 99.7136
+- date: '2026-10-01'
+  proxy: 108.0424
+  benchmark: 99.9079
+- date: '2026-10-02'
+  proxy: 107.5242
+  benchmark: 100.6412
+- date: '2026-10-05'
+  proxy: 109.394
+  benchmark: 101.3088
+- date: '2026-10-06'
+  proxy: 109.2363
+  benchmark: 101.895
+- date: '2026-10-07'
+  proxy: 106.3528
+  benchmark: 101.6713
+- date: '2026-10-08'
+  proxy: 104.2127
+  benchmark: 101.1968
+- date: '2026-10-09'
+  proxy: 104.866
+  benchmark: 101.7987
+- date: '2026-10-12'
+  proxy: 105.5643
+  benchmark: 101.7426
+- date: '2026-10-13'
+  proxy: 106.1726
+  benchmark: 101.7193
+- date: '2026-10-14'
+  proxy: 104.1676
+  benchmark: 100.5919
+- date: '2026-10-15'
+  proxy: 104.9561
+  benchmark: 100.9193
+- date: '2026-10-16'
+  proxy: 103.9649
+  benchmark: 99.8165
+- date: '2026-10-19'
+  proxy: 104.3028
+  benchmark: 100.2243
+- date: '2026-10-20'
+  proxy: 105.2264
+  benchmark: 100.5089
+- date: '2026-10-21'
+  proxy: 107.772
+  benchmark: 101.0901
+- date: '2026-10-22'
+  proxy: 103.7621
+  benchmark: 99.8685
+- date: '2026-10-23'
+  proxy: 103.5368
+  benchmark: 99.3505
+- date: '2026-10-26'
+  proxy: 101.8698
+  benchmark: 100.0424
+- date: '2026-10-27'
+  proxy: 102.9511
+  benchmark: 100.6396
+- date: '2026-10-28'
+  proxy: 103.9423
+  benchmark: 100.9182
+- date: '2026-10-29'
+  proxy: 102.9736
+  benchmark: 100.6108
+- date: '2026-10-30'
+  proxy: 97.6797
+  benchmark: 98.7822
+- date: '2026-11-02'
+  proxy: 97.6571
+  benchmark: 98.2782
+- date: '2026-11-03'
+  proxy: 99.2341
+  benchmark: 98.6369
+- date: '2026-11-04'
+  proxy: 102.1176
+  benchmark: 100.1968
+- date: '2026-11-05'
+  proxy: 96.9362
+  benchmark: 95.8326
+- date: '2026-11-06'
+  proxy: 96.5983
+  benchmark: 96.134
+- date: '2026-11-09'
+  proxy: 95.3368
+  benchmark: 98.3895
+- date: '2026-11-10'
+  proxy: 93.895
+  benchmark: 98.0115
+- date: '2026-11-11'
+  proxy: 95.1566
+  benchmark: 99.2945
+- date: '2026-11-12'
+  proxy: 90.9214
+  benchmark: 98.9429
+- date: '2026-11-13'
+  proxy: 87.7225
+  benchmark: 98.5424
+- date: '2026-11-16'
+  proxy: 82.879
+  benchmark: 96.6517
+- date: '2026-11-17'
+  proxy: 81.4147
+  benchmark: 95.6605
+- date: '2026-11-18'
+  proxy: 79.6576
+  benchmark: 95.4403
+- date: '2026-11-19'
+  proxy: 79.0268
+  benchmark: 93.5142
+- date: '2026-11-20'
+  proxy: 74.3861
+  benchmark: 90.055
+- date: '2026-11-23'
+  proxy: 77.9905
+  benchmark: 94.3136
+- date: '2026-11-24'
+  proxy: 76.0532
+  benchmark: 93.8434
+- date: '2026-11-25'
+  proxy: 76.7515
+  benchmark: 93.6048
+- date: '2026-11-27'
+  proxy: 76.2784
+  benchmark: 95.0996
+- date: '2026-11-30'
+  proxy: 74.1608
+  benchmark: 95.7153
+- date: '2026-12-01'
+  proxy: 77.0218
+  benchmark: 96.4903
+- date: '2026-12-02'
+  proxy: 75.9631
+  benchmark: 96.452
+- date: '2026-12-03'
+  proxy: 66.8394
+  benchmark: 96.5135
+- date: '2026-12-04'
+  proxy: 62.0635
+  benchmark: 95.0942
+- date: '2026-12-07'
+  proxy: 60.7344
+  benchmark: 94.1229
+- date: '2026-12-08'
+  proxy: 60.4866
+  benchmark: 94.573
+- date: '2026-12-09'
+  proxy: 63.9108
+  benchmark: 94.5859
+- date: '2026-12-10'
+  proxy: 60.2726
+  benchmark: 91.8297
+- date: '2026-12-11'
+  proxy: 59.2025
+  benchmark: 92.0851
+- date: '2026-12-14'
+  proxy: 59.2476
+  benchmark: 91.0219
+- date: '2026-12-15'
+  proxy: 57.8283
+  benchmark: 89.8344
+- date: '2026-12-16'
+  proxy: 55.7783
+  benchmark: 90.885
+- date: '2026-12-17'
+  proxy: 58.6844
+  benchmark: 93.7849
+- date: '2026-12-18'
+  proxy: 58.1663
+  benchmark: 95.1497
+- date: '2026-12-21'
+  proxy: 56.9272
+  benchmark: 95.773
+- date: '2026-12-22'
+  proxy: 59.9009
+  benchmark: 95.3678
+- date: '2026-12-23'
+  proxy: 60.0811
+  benchmark: 96.1546
+- date: '2026-12-24'
+  proxy: 63.3025
+  benchmark: 96.8386
+- date: '2026-12-28'
+  proxy: 61.9959
+  benchmark: 96.6828
+- date: '2026-12-29'
+  proxy: 61.0723
+  benchmark: 96.3495
+- date: '2026-12-30'
+  proxy: 61.5003
+  benchmark: 95.5421
+- date: '2026-12-31'
+  proxy: 62.7619
+  benchmark: 94.6842
+proxies:
+- ticker: IBIT
+  name: iShares Bitcoin Trust ETF
+  type: ETF
+  region: US
+  expense: 0.25% sponsor fee (iShares; prospectus, checked 2026-12-18)
+  liquidity_note: December 31 volume 60.1 million shares, 0.73x its prior 20-session mean; the largest US spot bitcoin ETF.
+  why_represents: Holds spot bitcoin, so it tracks the asset whose drawdown the theme describes without futures roll.
+  tracking_gap: 'It trades on US hours while bitcoin trades around the clock, so an overnight move in bitcoin reaches the fund at the next open, and the fund can trade at a premium or discount to net asset value. Issuer: https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf'
+events:
+- event_time_utc: '2026-12-03T10:19:00Z'
+  title: Bitcoin slid 12% as the NSA and technology companies urged a faster move to post-quantum cryptography; IBIT fell 12.01% and $2 billion was liquidated.
+  source: CNBC (published 05:19 ET; NSA/CISA statement and company letter)
+  url: https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html
+  type: geopolitics
+  proxy_ret: -12.0107
+  benchmark_ret: 0.0638
+  return_window: event-day (2026-12-02 to 2026-12-03 completed common-session closes; report published before the open)
+- event_time_utc: '2026-12-09T19:00:00Z'
+  title: The Fed raised rates a quarter point; bitcoin had reached $50,420 before the decision and IBIT rose 5.66% that session.
+  source: Federal Reserve FOMC statement (14:00 ET) and Yahoo Finance closes
+  url: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+  type: policy
+  proxy_ret: 5.6611
+  benchmark_ret: 0.0136
+  return_window: event-day (2026-12-08 to 2026-12-09 completed common-session closes; decision at 14:00 ET)
+- event_time_utc: '2026-12-22T18:49:00Z'
+  title: Anthropic published 222 Claude-authored cryptography notes, including a review of Bitcoin's proposed post-quantum upgrade; bitcoin rose about 6% and IBIT rose 5.22%.
+  source: Anthropic crypto-notes repository (initial release commit 1:49 p.m. ET, December 22, 2026); Bitcoin Magazine report; Yahoo Finance closes
+  url: https://github.com/anthropics/crypto-notes
+  type: geopolitics
+  proxy_ret: 5.2236
+  benchmark_ret: -0.423
+  return_window: event-day (2026-12-21 to 2026-12-22 completed common-session closes; repository published at 1:49 p.m. ET)
+- event_time_utc: '2026-12-29T21:00:00Z'
+  title: Bitcoin slipped to about $48,033 as Treasury yields rose; IBIT fell 1.49% while the S&P 500 lost 0.34%.
+  source: Market close report (December 29, 2026); Yahoo Finance closes
+  url: https://ndaq.com/market-close-tuesday-december-29-2026-dow-50455-94-sp-500-7393-40-nasdaq-24936-33
+  type: macro
+  proxy_ret: -1.4898
+  benchmark_ret: -0.3447
+  return_window: event-day (2026-12-28 to 2026-12-29 completed common-session closes)
+- event_time_utc: '2026-12-30T21:00:00Z'
+  title: Bitcoin rose 3.96% to $49,938 in a late squeeze after the US close; IBIT rose 0.70% in the session and the S&P 500 fell 0.84%.
+  source: Bitcoin Magazine (December 30, 2026); BBN Times citing SoSoValue; Yahoo Finance closes
+  url: https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000
+  type: macro
+  proxy_ret: 0.7008
+  benchmark_ret: -0.838
+  return_window: event-day (2026-12-29 to 2026-12-30 completed common-session closes; bitcoin's move came after the US cash close)
+- event_time_utc: '2026-12-31T21:00:00Z'
+  title: IBIT rose 2.05% to $27.86 while the S&P 500 fell 0.90%; bitcoin closed 2026 at $49,323, down 43.6% for the year.
+  source: Yahoo Finance closes (December 31, 2026); Cointelegraph (January 1, 2027)
+  url: https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks
+  type: macro
+  proxy_ret: 2.0513
+  benchmark_ret: -0.8979
+  return_window: event-day (2026-12-30 to 2026-12-31 completed common-session closes)
+depends_on:
+- event_name: US CPI, December
+  due_date: '2027-01-13T13:30:00Z'
+  why_matters: 'The next inflation print sets the rate path that has driven the unwind; BLS schedule: https://www.bls.gov/schedule/news_release/cpi.htm'
+  if_bull: Core CPI cools and bitcoin holds above $50,000.
+  if_bear: Core CPI stays near 3% and bitcoin makes a new low.
+- event_name: FOMC decision
+  due_date: '2027-01-27T19:00:00Z'
+  why_matters: 'The January decision tests the 4.6% 2027 path that knocked crypto back; no projections are scheduled at this meeting. Calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm'
+  if_bull: The Fed signals a pause and crypto rallies.
+  if_bear: Another hike is priced and the drawdown extends.
+- event_name: First US session after the January 1 strikes
+  due_date: '2027-01-04T14:30:00Z'
+  why_matters: Crypto trades through the holiday; the first full session after the US strikes on Iran is the first chance for ETF flows to react.
+  if_bull: IBIT holds $27 and bitcoin stays above $47,000.
+  if_bear: Bitcoin breaks $45,000 and ETF outflows resume.
+theme_vs_noise:
+  persistence: true
+  breadth: true
+  volume_confirm: false
+  falsifiable_catalyst: true
+  repricing_logic: true
+  score: 4

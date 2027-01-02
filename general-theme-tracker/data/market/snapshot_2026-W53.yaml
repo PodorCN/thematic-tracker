@@ -1,0 +1,99 @@
+week: 2026-W53
+as_of_utc: '2026-12-31T21:00:00Z'
+data_quality: production
+news_as_of_utc: '2027-01-02T01:00:00Z'
+observation_note: 'Equities and ETFs: December 31 completed 16:00 ET closes for the NYSE and Nasdaq and the 16:00 ET TSX close; all were full sessions and both markets are closed January 1 for New Year''s Day, so the next session is January 4. US equity and ETF closes and volume are Yahoo daily rows. Treasury yields are the Yahoo index closes (^TNX, ^TYX, ^FVX); the cash Treasury market closed early at 2:00 p.m. ET. Brent is the ICE March 2027 settlement of $90.33, up 7.1% from the prior March settlement after the February contract expired (CNBC); Yahoo BZ=F carries the February settle of $87.03 on December 30 and $90.33 on December 31, so its series shows +3.79% across the roll. WTI is the NYMEX February settlement of $80.87, up 5.9%. Gold is the Yahoo GC=F February futures close of $3,596.70; spot gold closed at $3,576 (Kitco via 1Trader). USDCAD and the VIX are Yahoo daily closes, not equity fixings. After the cutoff, President Trump said late on January 1 that the US had struck Iran; markets were closed and no price in this strip reflects that news.'
+regime:
+  stance: 'Oil shock into year-end: 10-year 5.20%, Brent $90'
+  oneliner: Stocks fell a fourth straight day and the 10-year yield ended 2026 at 5.20% as Brent jumped 7.1% on a report that Trump weighed new Iran strikes; late on January 1 the US and Israel did strike Iran.
+  keywords:
+  - 10Y 5.20%
+  - Brent $90.33
+  - VIX 17.69
+  - Gold $3,576
+benchmarks:
+- ticker: ^GSPC
+  name: SPX
+  value: 7265.6099
+  chg_1d: -0.8979
+  chg_unit: '%'
+  observation_date: '2026-12-31'
+  convention: Equity index close, 16:00 ET
+- ticker: ^NDX
+  name: NDX
+  value: 27264.3594
+  chg_1d: -1.0554
+  chg_unit: '%'
+  observation_date: '2026-12-31'
+  convention: Equity index close, 16:00 ET
+- ticker: ^GSPTSE
+  name: TSX
+  value: 35173.1016
+  chg_1d: -0.4128
+  chg_unit: '%'
+  observation_date: '2026-12-31'
+  convention: TSX close, 16:00 ET; full session on December 31
+- ticker: ^TNX
+  name: US 10Y
+  value: 5.2
+  chg_1d: 14.4
+  chg_unit: bp
+  observation_date: '2026-12-31'
+  convention: Yahoo yield-index daily close; change in basis points; cash Treasury market closed early at 2:00 p.m. ET
+- ticker: USDCAD=X
+  name: USD/CAD
+  value: 1.4424
+  chg_1d: 0.0902
+  chg_unit: '%'
+  observation_date: '2026-12-31'
+  convention: Yahoo daily FX close, not an equity fixing
+- ticker: BZ=F
+  name: Brent
+  value: 90.33
+  chg_1d: 7.1
+  chg_unit: '%'
+  observation_date: '2026-12-31'
+  convention: ICE March 2027 Brent settlement, 90.33, +7.1% (CNBC); the February contract expired, so Yahoo BZ=F's December 30 row is the February contract at 87.03 and its series shows +3.79% across the roll
+- ticker: CL=F
+  name: WTI
+  value: 80.87
+  chg_1d: 5.91
+  chg_unit: '%'
+  observation_date: '2026-12-31'
+  convention: NYMEX February 2027 WTI settlement, 80.87, +5.9% (CNBC)
+- ticker: GC=F
+  name: Gold
+  value: 3596.7
+  chg_1d: 1.7857
+  chg_unit: '%'
+  observation_date: '2026-12-31'
+  convention: February 2027 gold futures close, Yahoo GC=F; spot gold $3,576 (Kitco via 1Trader)
+- ticker: ^VIX
+  name: VIX
+  value: 17.69
+  chg_1d: 5.1724
+  chg_unit: '%'
+  observation_date: '2026-12-31'
+  convention: Yahoo volatility index close, 16:15 ET
+yesterday_diff:
+- theme_id: ai-capex-supercycle
+  change: continuing
+  note: 'Continuing: QQQ fell 2.69% on the week to $662.52, 1.06% of it on December 31 as oil lifted yields and the chip export law arrived.'
+- theme_id: crypto-quantum-unwind
+  change: continuing
+  note: 'Continuing: IBIT rose 2.05% to $27.86 on December 31; bitcoin closed 2026 at $49,323 and slid to about $47,200 on January 1 after US strikes on Iran.'
+- theme_id: gold-war-premium-unwind
+  change: continuing
+  note: 'Continuing: GLD rose 1.44% to $326.88 on December 31 as the Iran strike report revived haven demand, but fell 1.67% on the week.'
+- theme_id: oil-war-premium
+  change: continuing
+  note: 'Continuing: XLE rose 1.06% on the week to $62.74 while Brent settled 7.1% higher at $90.33 on the Iran strike report.'
+- theme_id: us-rates-repricing
+  change: continuing
+  note: 'Continuing: the 10-year closed at 5.200% and TLT fell 2.36% on the week to $77.79 as oil jumped.'
+- theme_id: cyber-ai-defense-spend
+  change: continuing
+  note: 'Continuing: CIBR fell 1.23% to $122.77 on December 31 as cyber names took profits, after a 2.99% weekly gain.'
+- theme_id: ca-bank-earnings-momentum
+  change: dead
+  note: 'Dead: ZEB fell 1.11% on the week to C$68.47 and is 3.00% lower on the month against a 0.64% gain for the TSX.'

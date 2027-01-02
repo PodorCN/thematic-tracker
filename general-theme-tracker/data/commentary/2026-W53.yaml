@@ -1,0 +1,399 @@
+week: 2026-W53
+data_quality: production
+sources:
+- firm: Federal Reserve
+  title: Minutes of the Federal Open Market Committee, December 8-9, 2026 (December 30)
+  url: https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm
+  key_takeaway: Almost all participants judged further increases in the target range would likely be appropriate; most said progress on inflation had stalled, a couple saw merit in a 50 basis point move, and the target range is 4.00-4.25%.
+  related_themes:
+  - us-rates-repricing
+  - gold-war-premium-unwind
+  - ai-capex-supercycle
+  - crypto-quantum-unwind
+- firm: Federal Reserve
+  title: FOMC statement, December 9, 2026
+  url: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+  key_takeaway: The Committee raised the target range a quarter point to 4.00-4.25% on a 12-0 vote and said it will deliver price stability; the December projections pointed to at least two more hikes in 2027.
+  related_themes:
+  - us-rates-repricing
+  - gold-war-premium-unwind
+  - ai-capex-supercycle
+- firm: Federal Reserve
+  title: FOMC meeting calendar
+  url: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+  key_takeaway: The next meeting is January 26-27, 2027; no projections are scheduled at that meeting.
+  related_themes:
+  - us-rates-repricing
+  - gold-war-premium-unwind
+  - ai-capex-supercycle
+  - crypto-quantum-unwind
+- firm: CNBC
+  title: Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show (December 30)
+  url: https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html
+  key_takeaway: Almost all participants judged further increases would likely be appropriate; a couple saw merit in a 50 basis point move if inflation failed to progress; the dot plot pointed to at least two more hikes in 2027.
+  related_themes:
+  - us-rates-repricing
+  - gold-war-premium-unwind
+  - ai-capex-supercycle
+- firm: CNBC
+  title: 'Stock market news for Dec. 30, 2026: Dow drops nearly 500 points as tech weakness drags market to a third losing day'
+  url: https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html
+  key_takeaway: The S&P 500 fell 0.84% to 7,331.44 and the Nasdaq 0.83%; Nvidia and Meta fell about 2% while CrowdStrike, Palo Alto Networks and Fortinet gained about 3% after the Gemini breach disclosure.
+  related_themes:
+  - ai-capex-supercycle
+  - cyber-ai-defense-spend
+  - us-rates-repricing
+- firm: CNBC
+  title: Stock market news for Dec. 31, 2026 (December 31, 2026)
+  url: https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html
+  key_takeaway: The S&P 500 fell 0.90% to 7,265.61, the Dow 0.88% to 49,520.78 and the Nasdaq 0.96% to 24,493.17 for a fourth straight loss; CME FedWatch showed a more than 85% chance of a January hike; cybersecurity names pulled back and Datadog fell about 4%.
+  related_themes:
+  - ai-capex-supercycle
+  - cyber-ai-defense-spend
+  - us-rates-repricing
+- firm: Market close report
+  title: 'Market Close - Tuesday, December 29, 2026: Dow 50,455.94, S&P 500 7,393.40, Nasdaq 24,936.33'
+  url: https://ndaq.com/market-close-tuesday-december-29-2026-dow-50455-94-sp-500-7393-40-nasdaq-24936-33
+  key_takeaway: The S&P 500 fell 0.34% and the Nasdaq 0.61% as chip shares led declines; Micron fell 4.54% and Nvidia 1.23%; the 10-year yield was 5.06%.
+  related_themes:
+  - ai-capex-supercycle
+  - us-rates-repricing
+  - crypto-quantum-unwind
+- firm: CNBC
+  title: Gold falls to five-week low as dollar firms, Fed minutes signal more hikes (December 30)
+  url: https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html
+  key_takeaway: Spot gold fell 0.4% to $3,528.97 after touching $3,513.48, its lowest since November 25; February futures settled at $3,533.60; markets price an 85% chance of a January hike.
+  related_themes:
+  - gold-war-premium-unwind
+  - us-rates-repricing
+- firm: CNBC
+  title: Gold falls more than 1% as dollar firms, traders eye Fed minutes (December 29)
+  url: https://www.cnbc.com/2026/12/29/gold-price-today-metals-federal-reserve.html
+  key_takeaway: Spot gold slid 1.5% to $3,540.74 and February futures settled 1.1% lower at $3,564.20 as the dollar firmed and Treasury yields rose.
+  related_themes:
+  - gold-war-premium-unwind
+- firm: CNBC
+  title: Oil prices dip despite fresh Houthi strikes on Saudi energy facilities (December 30)
+  url: https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html
+  key_takeaway: Brent settled $2.34 lower at $87.03 and WTI $2.57 lower at $76.36 after EIA crude stocks rose 5 million barrels to 428.3 million versus a 2.1 million-barrel draw expected.
+  related_themes:
+  - oil-war-premium
+- firm: Reuters via Euronext
+  title: Oil prices up more than 3% on escalating Middle East attacks (December 22)
+  url: https://live.euronext.com/en/financial-news/oil-prices-more-3-escalating-middle-east-attacks
+  key_takeaway: Brent settled at $93.90, up 3.6%, and WTI at $84.34 after Houthi attacks on Saudi energy sites and four tankers on fire in the Strait of Hormuz.
+  related_themes:
+  - oil-war-premium
+- firm: House of Saud
+  title: Brent crude falls $3.25 to settle at $90.65 a barrel (December 23)
+  url: https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026
+  key_takeaway: The EIA reported an 828,000-barrel build to 423.3 million against a 764,000-barrel draw expected; Brent settled 3.46% lower and WTI 3.62% lower at $81.29.
+  related_themes:
+  - oil-war-premium
+- firm: EIA
+  title: Weekly Petroleum Status Report, week ended December 25, 2026 (December 30)
+  url: https://ir.eia.gov/wpsr/summary.txt
+  key_takeaway: Commercial crude inventories rose about 5.0 million barrels to 428.3 million, about 1% above the five-year average; distillate stocks rose 4.4 million barrels and gasoline fell 0.5 million.
+  related_themes:
+  - oil-war-premium
+- firm: CNBC
+  title: Trump says he will let export control bill become law without his signature (December 27)
+  url: https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html
+  key_takeaway: Trump said he would not sign the Export Controls Modernization Act but would let it become law without his signature; it bars Nvidia's advanced Blackwell chips to China and requires congressional notification for other sales.
+  related_themes:
+  - ai-capex-supercycle
+- firm: PBS/AP
+  title: Trump says he won't sign AI chips export control bill but it can become law without him (December 27)
+  url: https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him
+  key_takeaway: The export controls become law January 1; the bill bans Nvidia's more advanced Blackwell chips to China and requires the administration to notify Congress when certain chips are approved for sale to China.
+  related_themes:
+  - ai-capex-supercycle
+- firm: ChipDispatch
+  title: Congress passes AI-chip export curbs 331-0; Nvidia leads semiconductor selloff (December 22)
+  url: https://chipdispatch.com/articles/congress-approves-ai-chip-export-curbs-331-0-sending-bill-to-trump
+  key_takeaway: The House passed the Export Controls Modernization Act 331-0; S&P Global cut Nvidia to AA- and Nvidia fell 4.6% while the semiconductor ETF lost 4.7%.
+  related_themes:
+  - ai-capex-supercycle
+- firm: CNBC
+  title: 'PCE inflation November: core inflation accelerated to a three-year high (December 23)'
+  url: https://www.cnbc.com/2026/12/23/pce-inflation-november.html
+  key_takeaway: Headline PCE was 3.8% year over year and core PCE rose to 3.4%, a three-year high; the 10-year Treasury yield rose above 5.02%.
+  related_themes:
+  - us-rates-repricing
+  - gold-war-premium-unwind
+  - ai-capex-supercycle
+- firm: Google
+  title: Unauthorized external access to a standalone cloud testing environment (December 29)
+  url: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+  key_takeaway: An attacker exploited a vulnerability involving an employee credential to copy code from two Gemini 4 models, Hydrogen and Carbon, on December 24-25; Google saw no access to customer, user or training data.
+  related_themes:
+  - cyber-ai-defense-spend
+  - ai-capex-supercycle
+- firm: CBS News
+  title: Hacker stole code from two of Google's Gemini AI models (December 29)
+  url: https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach
+  key_takeaway: Alphabet said the hacker used an employee's credentials to enter a cloud testing environment hosting Gemini 4 Hydrogen and Gemini 4 Carbon; Google blocked the access.
+  related_themes:
+  - cyber-ai-defense-spend
+- firm: NBC News (Reuters)
+  title: Google says hacker stole code of two Gemini AI models in data breach (December 29)
+  url: https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960
+  key_takeaway: Repeated reporting that the attacker exploited a vulnerability involving an employee credential; experts called it the first disclosed theft of AI technology from a major Silicon Valley firm.
+  related_themes:
+  - cyber-ai-defense-spend
+- firm: BleepingComputer
+  title: Google confirms hackers stole Gemini 4 AI model code in breach (December 29)
+  url: https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach
+  key_takeaway: Alphabet's Form 8-K said the attack occurred on December 24 and 25 and the attacker exploited an employee credential to breach a standalone cloud testing environment.
+  related_themes:
+  - cyber-ai-defense-spend
+- firm: BreachNews
+  title: Halo takes hosted HaloPSA platform offline after public Halo2Shell exploit (December 28)
+  url: https://breachnews.com/cyber-attacks/halopsa-hosted-platform-offline-halo2shell-public-exploit
+  key_takeaway: Halo Service Solutions took every hosted HaloPSA instance offline on December 27 after a researcher published the Halo2Shell exploit chain at about 20:35 UTC; hosted instances were patched and restored on December 28.
+  related_themes:
+  - cyber-ai-defense-spend
+- firm: Buckrail
+  title: Gordon declares state of emergency over cyberattacks on Wyo servers (December 28)
+  url: https://buckrail.com/gordon-declares-state-of-emergency-over-cyberattacks-on-wyo-servers/
+  key_takeaway: Wyoming Governor Mark Gordon declared a state of emergency after four attacks in the last month on state systems; five National Guard members were assigned during a Monday afternoon press conference.
+  related_themes:
+  - cyber-ai-defense-spend
+- firm: Morningstar / Dow Jones
+  title: Cybersecurity stocks climb amid high-profile cyberattacks (December 30)
+  url: https://www.morningstar.com/news/dow-jones/202612302952/cybersecurity-stocks-climb-amid-high-profile-cyberattacks
+  key_takeaway: Cybersecurity stocks climbed amid heightened concerns about cyber threats following several high-profile attacks, including the Google Gemini breach and an incident at RS Group.
+  related_themes:
+  - cyber-ai-defense-spend
+- firm: Bitcoin Magazine
+  title: Bitcoin price roars toward $50,000 in late-day rally (December 30)
+  url: https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000
+  key_takeaway: Bitcoin reached $49,946.35 at 5:11 p.m. ET in a late surge after US stocks closed lower, with about $32.3 million of short positions liquidated; the move began at 4:13 p.m. ET and no clear news cause was established.
+  related_themes:
+  - crypto-quantum-unwind
+- firm: BBN Times
+  title: 'Bitcoin price today: BTC jumps to within $54 of $50,000 as it shrugs off Fed warning (December 30)'
+  url: https://www.bbntimes.com/financial/bitcoin-price-today-btc-nears-50000-fed-minutes
+  key_takeaway: Bitcoin rose from about $48,200 to $49,946 in roughly an hour after the US close; US spot bitcoin ETFs lost $12.7 million on Tuesday, ending three days of inflows; the Fear and Greed Index was 10.
+  related_themes:
+  - crypto-quantum-unwind
+- firm: TokenPost
+  title: Bitcoin climbs above $51,000 on OKX with 4.34% intraday gain (December 30)
+  url: https://www.tokenpost.com/news/investing/84420
+  key_takeaway: Bitcoin was quoted at $51,011.30 on OKX, a 4.34% intraday gain, as the late-evening rally extended.
+  related_themes:
+  - crypto-quantum-unwind
+- firm: Statistics Canada
+  title: Gross domestic product by industry, October 2026 (December 23)
+  url: https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm
+  key_takeaway: Real GDP rose 0.2% in October after a 0.3% contraction, led by a 3.2% jump in mining and oil extraction while services fell 0.2%.
+  related_themes:
+  - ca-bank-earnings-momentum
+- firm: Bank of Canada
+  title: Policy interest rate
+  url: https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/
+  key_takeaway: The Bank of Canada raised its policy rate 25 basis points to 2.75% on December 9, 2026; the next decision is January 27, 2027.
+  related_themes:
+  - ca-bank-earnings-momentum
+- firm: OPEC
+  title: OPEC+ 43rd ministerial meeting statement (November 29)
+  url: https://www.opec.org/pr-detail/2063628-29-november-2026.html
+  key_takeaway: The group deferred its 2027 output levels to a June 6, 2027 meeting, or earlier if market conditions permit, and kept December quotas into January.
+  related_themes:
+  - oil-war-premium
+- firm: Invesco
+  title: QQQ ETF facts and fees
+  url: https://www.invesco.com/qqq-etf/en/home.html
+  key_takeaway: QQQ total expense ratio 0.18%; the fund holds the Nasdaq-100 and is among the most liquid US ETFs.
+  related_themes:
+  - ai-capex-supercycle
+- firm: iShares
+  title: iShares Bitcoin Trust ETF (IBIT)
+  url: https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf
+  key_takeaway: IBIT sponsor fee 0.25%; the fund holds spot bitcoin and is the largest US spot bitcoin ETF.
+  related_themes:
+  - crypto-quantum-unwind
+- firm: SPDR Gold Shares
+  title: SPDR Gold Shares (GLD)
+  url: https://www.spdrgoldshares.com/
+  key_takeaway: GLD expense ratio 0.40%; the fund holds allocated gold bullion.
+  related_themes:
+  - gold-war-premium-unwind
+- firm: State Street
+  title: Energy Select Sector SPDR Fund (XLE)
+  url: https://www.ssga.com/us/en/intermediary/etfs/funds/the-energy-select-sector-spdr-fund-xle
+  key_takeaway: XLE gross expense ratio 0.08%; the fund holds integrated oil and oil-services companies.
+  related_themes:
+  - oil-war-premium
+- firm: iShares
+  title: iShares 20+ Year Treasury Bond ETF (TLT)
+  url: https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf
+  key_takeaway: TLT expense ratio 0.15%; the fund holds 20-year-and-longer Treasuries.
+  related_themes:
+  - us-rates-repricing
+- firm: First Trust
+  title: First Trust NASDAQ Cybersecurity ETF (CIBR)
+  url: https://www.ftportfolios.com/retail/etf/etfsummary.aspx?Ticker=CIBR
+  key_takeaway: CIBR total expense ratio 0.58%; the fund holds listed cybersecurity and network-security companies.
+  related_themes:
+  - cyber-ai-defense-spend
+- firm: CNBC
+  title: Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes (December 31, 2026)
+  url: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html
+  key_takeaway: Brent rose 7% to close at $90.33 and WTI 5.9% to settle at $80.87 after The New York Times reported Trump was weighing major new strikes on Iran; Brent gained 48% and WTI 41% in 2026.
+  related_themes:
+  - oil-war-premium
+  - us-rates-repricing
+  - gold-war-premium-unwind
+- firm: CNBC
+  title: 10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report (December 31, 2026)
+  url: https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html
+  key_takeaway: The 10-year yield rose more than 14 basis points to 5.20%, the first year-end above 5.1% since 2000; the 2-year rose to 4.983% and the 30-year to 5.581% after The New York Times reported Trump was seriously weighing new Iran strikes.
+  related_themes:
+  - us-rates-repricing
+  - gold-war-premium-unwind
+  - ai-capex-supercycle
+  - crypto-quantum-unwind
+- firm: CNBC
+  title: Copper prices jump the most since July 2025 after Trump's 15% tariff (December 31, 2026)
+  url: https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html
+  key_takeaway: Trump put a 15% tariff on refined copper imports from January 1, rising to 30% from January 1, 2028; copper futures rose about 10% and Freeport-McMoRan 12.5%.
+  related_themes:
+  - oil-war-premium
+- firm: Reuters
+  title: US stocks stumble to end 2026, down for fourth straight day (December 31, 2026)
+  url: https://finance.yahoo.com/news/wall-st-headed-weakest-since-144555348.html
+  key_takeaway: The S&P 500 lost 65.83 points, or 0.90%, to 7,265.61 and the Nasdaq 0.96% to 24,493.17; reports that Trump was weighing new Iran strikes sparked an oil surge that lifted Treasury yields; the S&P 500 gained 6.14% in 2026.
+  related_themes:
+  - us-rates-repricing
+  - oil-war-premium
+  - ai-capex-supercycle
+- firm: Reuters
+  title: US weekly jobless claims edge up from cyber-attack induced lows (December 31, 2026)
+  url: https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-edged-140924925.html
+  key_takeaway: Initial claims rose 6,000 to 188,000 for the week ended December 26, against 190,000 expected, from a revised 182,000; cyberattacks on state benefits systems muddied the reading.
+  related_themes:
+  - us-rates-repricing
+- firm: Reuters
+  title: US chip curbs on China set to become law, risking renewed trade tensions (January 1, 2027)
+  url: https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685
+  key_takeaway: The Export Controls Modernization Act becomes law without Trump's signature; Beijing warned of countermeasures and Reuters reported it is weighing broader rare-earth export restrictions, including a possible ban.
+  related_themes:
+  - ai-capex-supercycle
+- firm: InvestingLive via TradingView
+  title: China vows chip-law retaliation, but January 10 is the first real rare earth test (January 1, 2027)
+  url: https://www.tradingview.com/news/forexlive:ad6ed2328094b:0-china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/
+  key_takeaway: China's suspension of its broader rare-earth export controls carries a January 10 deadline and the chip law sits outside the tariff truce, making that date the first hard test of Beijing's response.
+  related_themes:
+  - ai-capex-supercycle
+- firm: Reuters via Yahoo Finance
+  title: Trump says US struck Iran in missile, aerial and drone attack (January 1, 2027)
+  url: https://yahoo.com/news/us/articles/trump-says-us-struck-iran-233112365.html
+  key_takeaway: Trump said the United States struck Iran on January 1 in a missile, aerial and drone attack and warned Iran's energy infrastructure would be obliterated if it attacked regional energy.
+  related_themes:
+  - oil-war-premium
+  - gold-war-premium-unwind
+  - us-rates-repricing
+  - crypto-quantum-unwind
+- firm: Politico via Yahoo Finance
+  title: US and Israel launch new strikes on Iran (January 1, 2027)
+  url: https://yahoo.com/news/politics/articles/trump-launches-strikes-iran-232838506.html
+  key_takeaway: The US and Israel launched a major new round of airstrikes on Iran late Friday Eastern time; Trump announced the strikes on Truth Social and said they should have been done long ago.
+  related_themes:
+  - oil-war-premium
+  - gold-war-premium-unwind
+- firm: Associated Press via Yahoo Finance
+  title: President Trump says US and Israel have launched joint campaign against Iran (January 1, 2027)
+  url: https://yahoo.com/news/world/articles/iranian-state-media-reports-explosions-224108629.html
+  key_takeaway: Trump said the US and Israel launched new joint strikes on Iran; Iran's state broadcaster said it had fired a first wave of missiles toward Israel and air raid sirens sounded in Jerusalem.
+  related_themes:
+  - oil-war-premium
+  - gold-war-premium-unwind
+  - crypto-quantum-unwind
+- firm: The Guardian
+  title: 'Middle East crisis live: Trump says US conducted major strikes on Iran (January 1, 2027)'
+  url: https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations
+  key_takeaway: Live coverage of the January 1 US and Israeli strikes on Iran, Trump's Truth Social announcement, Iranian missile launches at Israel and the Israeli home-front alerts.
+  related_themes:
+  - oil-war-premium
+  - gold-war-premium-unwind
+- firm: Cointelegraph
+  title: Bitcoin starts 2027 below $50K after 43.6% annual loss (January 1, 2027)
+  url: https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks
+  key_takeaway: Bitcoin ended 2026 down 43.6%, including a 17.2% December decline; CoinGlass put 24-hour crypto long liquidations at $182 million.
+  related_themes:
+  - crypto-quantum-unwind
+- firm: Cointelegraph
+  title: US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (January 1, 2027)
+  url: https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales
+  key_takeaway: US spot bitcoin ETFs recorded $7.29 billion of net outflows in 2026, their first calendar year of withdrawals, with $155.9 million returning in the final week.
+  related_themes:
+  - crypto-quantum-unwind
+- firm: BSC News
+  title: Bitcoin price sinks 4% to $47,170 as Iran strike reports spread (January 1, 2027)
+  url: https://bsc.news/news/bitcoin-btc-price-sinks-47000-iran
+  key_takeaway: Bitcoin fell to $47,170, down about 4% in 24 hours, as reports of strikes on Iran spread late on January 1; it had peaked at $49,595 at 11:05 UTC.
+  related_themes:
+  - crypto-quantum-unwind
+- firm: Bloomingbit
+  title: Bitcoin slides after US strikes on Iran, putting $47,000 level at risk (January 1, 2027)
+  url: https://en.bloomingbit.io/feed/news/127854
+  key_takeaway: Bitcoin traded around $47,400, down about 4% from a day earlier, after the US and Israel resumed strikes on Iran; about $170 million of futures positions were liquidated in the hour the airstrike prospect came into focus.
+  related_themes:
+  - crypto-quantum-unwind
+- firm: 1Trader (Kitco quotes)
+  title: 'Gold price today 1 Jan 2027: XAUUSD rebounds to $3,576 (January 1, 2027)'
+  url: https://1trader.com/en/gold-price-2027-01-01
+  key_takeaway: Spot gold ended the last trading day of 2026 around $3,576, up about 1.45%, as worries that the US could strike Iran sent oil sharply higher; gold fell about 17.4% in 2026, its steepest annual fall since 2013.
+  related_themes:
+  - gold-war-premium-unwind
+  - us-rates-repricing
+- firm: NDAQ Market Close
+  title: 'Market Close — Thursday, December 31, 2026: Dow 49,520.78, S&P 500 7,265.61, Nasdaq 24,493.17 (December 31, 2026)'
+  url: https://ndaq.com/market-close-thursday-december-31-2026
+  key_takeaway: Stocks closed lower on the final trading day of 2026 as oil climbed on reports that Trump was weighing new Iran strikes; the 2-year Treasury yield jumped to 4.983% and Micron fell 2.61%.
+  related_themes:
+  - us-rates-repricing
+  - ai-capex-supercycle
+  - oil-war-premium
+- firm: BNN Bloomberg
+  title: U.S. stocks losing ground, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026 (December 31, 2026)
+  url: https://bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026
+  key_takeaway: The 10-year Treasury yield rose to 5.21% from 5.06% and the 2-year climbed to 4.99% from 4.83% as a broad selloff hit stocks and oil surged; about 95% of S&P 500 stocks fell.
+  related_themes:
+  - us-rates-repricing
+  - ai-capex-supercycle
+- firm: The White House
+  title: Further strengthening actions taken to adjust imports of copper into the United States (December 30, 2026)
+  url: https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/
+  key_takeaway: Proclamation imposing a 15% additional duty on refined copper imports from January 1, 2027, rising to 30% from January 1, 2028.
+  related_themes:
+  - oil-war-premium
+- firm: The War Zone via Yahoo Finance
+  title: Trump mulls new Iran strikes while Pentagon reworks contingency plans for a retaliation from Cuba (December 31, 2026)
+  url: https://yahoo.com/news/politics/articles/trump-mulls-iran-strikes-while-203829451.html
+  key_takeaway: Trump told Axios on December 31 he had not made a decision on new Iran strikes; Iranian foreign minister Araghchi said Iran's forces were loaded and locked; tankers were heading back toward the Middle East.
+  related_themes:
+  - oil-war-premium
+  - gold-war-premium-unwind
+- firm: Xinhua
+  title: 'Trump weighs new strikes on Iran: U.S. media (December 30, 2026)'
+  url: https://english.news.cn/20261231/f1103ab4e630492a8e0f162bfb27d039/c.html
+  key_takeaway: Senior US officials gathered at Mar-a-Lago on Wednesday evening to discuss Iran options after weeks of stalled diplomacy, US media reported; no decision had been made.
+  related_themes:
+  - oil-war-premium
+  - gold-war-premium-unwind
+- firm: The Gold Herald (Bloomberg via Swissinfo)
+  title: Markets close 2026 with Brent near $90, the 10-year yield at 5.2% and the dollar at a 22-month high (December 31, 2026)
+  url: https://thegoldherald.com/news/gh-news-20261231-year-end-close-brent-90-ten-year-5-2pct
+  key_takeaway: Brent jumped about 7% to settle above $90 and the 10-year yield closed near 5.2%, its highest year-end since 1999; the dollar hit a 22-month high and spot gold gained about 1.3%.
+  related_themes:
+  - us-rates-repricing
+  - gold-war-premium-unwind
+  - oil-war-premium
+- firm: Bloomberg
+  title: China set to start with measured retaliation over US chip curbs (December 30, 2026)
+  url: https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html
+  key_takeaway: China is likely to take small steps of retaliation when the US chip curbs take effect while keeping bigger countermeasures, including rare-earth restrictions, in reserve.
+  related_themes:
+  - ai-capex-supercycle

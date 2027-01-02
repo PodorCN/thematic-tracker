@@ -1,0 +1,379 @@
+schema_v: 1
+id: ai-capex-supercycle
+week: 2026-W53
+title: 'AI Capex: Curbs and Rates Close In'
+status: Continuing
+status_note: 'Continuing: QQQ fell 1.06% to $662.52 and 2.69% on the week as the chip export law arrived and oil lifted yields.'
+conviction: Med
+horizon: Cyclical 3-12m
+created_at: '2026-07-06'
+updated_at: '2027-01-01'
+data_quality: production
+summary: AI stocks ended the year under pressure. QQQ returned -2.69% over one week against -2.22% for the S&P 500, +0.66% over one month and +7.85% in 2026, closing at $662.52. The Export Controls Modernization Act, which bars Nvidia's advanced Blackwell chips to China, becomes law without the president's signature around January 1, and Beijing has promised countermeasures. On December 31 QQQ fell 1.06% and Micron 2.61% as oil's jump lifted yields. Continuing means policy and discount rates still cap the trade; watch China's January 10 rare-earth deadline and Nvidia's February results.
+chain:
+- when: Dec 17
+  label: Nvidia jumped on Anthropic chip demand
+  detail: Nvidia rose 11.75% on a report Anthropic sought about $17 billion for chips; QQQ gained 4.45%.
+- when: Dec 27
+  label: Export curbs became law without a signature
+  detail: Trump let the bill become law unsigned; it bars Nvidia's Blackwell chips to China from January 1.
+- when: Dec 30
+  label: Fed minutes added rate pressure
+  detail: Nvidia fell 2.46% and QQQ 0.75% as officials signalled more hikes and the S&P 500 fell 0.84%.
+- when: Dec 31
+  label: Chips fell again as oil lifted yields
+  detail: Nvidia fell 1.33%, Micron 2.61% and QQQ 1.06% while the S&P 500 lost 0.90%.
+- when: Jan 1
+  label: The chip law arrives as China warns
+  detail: The export law becomes law around January 1; Beijing promises countermeasures and weighs rare-earth curbs.
+body_text: |-
+  QQQ closed at $662.52 on December 31, down 1.06%, 2.69% lower over one week against a 2.22% fall for the S&P 500, 0.66% higher over one month and 7.85% higher in 2026.
+
+  The pressure is policy and discount rates. The Export Controls Modernization Act, passed 331-0 in the House on December 21, became law without President Trump's signature on December 27 and takes effect around January 1; it bars Nvidia's advanced Blackwell chips to China, and Beijing has promised countermeasures. On December 30 the Fed's minutes showed almost all officials expect further rate increases and Nvidia fell 2.46%. On December 31, after a report that President Trump was weighing new strikes on Iran lifted oil and Treasury yields, Nvidia fell 1.33%, Micron 2.61% and QQQ 1.06% while the S&P 500 lost 0.90%. Nvidia ended 2026 down 27.69%.
+
+  The prior expectation was that demand would keep the trade rising. The marginal change is that export policy and a higher discount rate bite together. The competing explanation is tax-loss selling. So what: watch China's rare-earth deadline on January 10 and Nvidia's February results.
+explainer: Snapshot uses December 31 completed 16:00 ET closes for the NYSE and Nasdaq. QQQ returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; QQQ's December 31 volume was 0.82x, so it fails. The bill passed the House 331-0 on December 21 after the Senate cleared it; the president neither signed nor vetoed it, so it becomes law around January 1 (Reuters). Beijing said it would take resolute countermeasures; Reuters reported China is weighing broader rare-earth export restrictions, and its pause on wider rare-earth controls carries a January 10 deadline (InvestingLive). Nvidia's 2026 decline is from Yahoo closes.
+performance:
+  proxy_ticker: QQQ
+  proxy_price: 662.52
+  currency: USD
+  return_type: price
+  ret_1w: -2.6908
+  ret_1m: 0.664
+  ret_ytd: 0.0
+  benchmark_ticker: ^GSPC
+  benchmark_name: S&P 500
+  benchmark_ret_1w: -2.2248
+  benchmark_ret_1m: -1.0772
+  benchmark_ret_ytd: 0.0
+  excess_1w: -0.466
+  excess_1m: 1.7412
+  excess_ytd: 0.0
+  as_of_utc: '2026-12-31T21:00:00Z'
+  source: Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits
+  benchmark_rationale: The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return.
+series:
+- date: '2026-09-08'
+  proxy: 100.0
+  benchmark: 100.0
+- date: '2026-09-09'
+  proxy: 99.7146
+  benchmark: 99.5157
+- date: '2026-09-10'
+  proxy: 98.6539
+  benchmark: 98.9337
+- date: '2026-09-11'
+  proxy: 99.5156
+  benchmark: 99.7845
+- date: '2026-09-14'
+  proxy: 98.7221
+  benchmark: 99.3023
+- date: '2026-09-15'
+  proxy: 98.0762
+  benchmark: 98.8559
+- date: '2026-09-16'
+  proxy: 98.1012
+  benchmark: 98.4139
+- date: '2026-09-17'
+  proxy: 99.7995
+  benchmark: 99.534
+- date: '2026-09-18'
+  proxy: 100.4302
+  benchmark: 99.7
+- date: '2026-09-21'
+  proxy: 103.217
+  benchmark: 101.1882
+- date: '2026-09-22'
+  proxy: 104.0509
+  benchmark: 101.1875
+- date: '2026-09-23'
+  proxy: 103.1809
+  benchmark: 100.4237
+- date: '2026-09-24'
+  proxy: 103.1655
+  benchmark: 100.3989
+- date: '2026-09-25'
+  proxy: 103.6388
+  benchmark: 100.9108
+- date: '2026-09-28'
+  proxy: 102.5294
+  benchmark: 100.1325
+- date: '2026-09-29'
+  proxy: 102.7243
+  benchmark: 99.9651
+- date: '2026-09-30'
+  proxy: 102.9804
+  benchmark: 99.7136
+- date: '2026-10-01'
+  proxy: 103.295
+  benchmark: 99.9079
+- date: '2026-10-02'
+  proxy: 104.346
+  benchmark: 100.6412
+- date: '2026-10-05'
+  proxy: 105.2676
+  benchmark: 101.3088
+- date: '2026-10-06'
+  proxy: 105.7492
+  benchmark: 101.895
+- date: '2026-10-07'
+  proxy: 105.4805
+  benchmark: 101.6713
+- date: '2026-10-08'
+  proxy: 104.0676
+  benchmark: 101.1968
+- date: '2026-10-09'
+  proxy: 104.5813
+  benchmark: 101.7987
+- date: '2026-10-12'
+  proxy: 103.8532
+  benchmark: 101.7426
+- date: '2026-10-13'
+  proxy: 103.5094
+  benchmark: 101.7193
+- date: '2026-10-14'
+  proxy: 101.4742
+  benchmark: 100.5919
+- date: '2026-10-15'
+  proxy: 101.3419
+  benchmark: 100.9193
+- date: '2026-10-16'
+  proxy: 98.8084
+  benchmark: 99.8165
+- date: '2026-10-19'
+  proxy: 100.0
+  benchmark: 100.2243
+- date: '2026-10-20'
+  proxy: 99.8984
+  benchmark: 100.5089
+- date: '2026-10-21'
+  proxy: 100.9522
+  benchmark: 101.0901
+- date: '2026-10-22'
+  proxy: 98.0664
+  benchmark: 99.8685
+- date: '2026-10-23'
+  proxy: 98.0567
+  benchmark: 99.3505
+- date: '2026-10-26'
+  proxy: 99.1425
+  benchmark: 100.0424
+- date: '2026-10-27'
+  proxy: 100.4023
+  benchmark: 100.6396
+- date: '2026-10-28'
+  proxy: 101.0092
+  benchmark: 100.9182
+- date: '2026-10-29'
+  proxy: 99.5796
+  benchmark: 100.6108
+- date: '2026-10-30'
+  proxy: 96.1203
+  benchmark: 98.7822
+- date: '2026-11-02'
+  proxy: 94.8118
+  benchmark: 98.2782
+- date: '2026-11-03'
+  proxy: 95.3951
+  benchmark: 98.6369
+- date: '2026-11-04'
+  proxy: 96.3236
+  benchmark: 100.1968
+- date: '2026-11-05'
+  proxy: 90.0732
+  benchmark: 95.8326
+- date: '2026-11-06'
+  proxy: 91.333
+  benchmark: 96.134
+- date: '2026-11-09'
+  proxy: 94.5696
+  benchmark: 98.3895
+- date: '2026-11-10'
+  proxy: 93.9306
+  benchmark: 98.0115
+- date: '2026-11-11'
+  proxy: 96.105
+  benchmark: 99.2945
+- date: '2026-11-12'
+  proxy: 95.7974
+  benchmark: 98.9429
+- date: '2026-11-13'
+  proxy: 94.6448
+  benchmark: 98.5424
+- date: '2026-11-16'
+  proxy: 92.1196
+  benchmark: 96.6517
+- date: '2026-11-17'
+  proxy: 91.4514
+  benchmark: 95.6605
+- date: '2026-11-18'
+  proxy: 91.8077
+  benchmark: 95.4403
+- date: '2026-11-19'
+  proxy: 89.7934
+  benchmark: 93.5142
+- date: '2026-11-20'
+  proxy: 84.6999
+  benchmark: 90.055
+- date: '2026-11-23'
+  proxy: 90.6273
+  benchmark: 94.3136
+- date: '2026-11-24'
+  proxy: 88.8273
+  benchmark: 93.8434
+- date: '2026-11-25'
+  proxy: 88.2468
+  benchmark: 93.6048
+- date: '2026-11-27'
+  proxy: 90.6217
+  benchmark: 95.0996
+- date: '2026-11-30'
+  proxy: 91.6184
+  benchmark: 95.7153
+- date: '2026-12-01'
+  proxy: 93.2694
+  benchmark: 96.4903
+- date: '2026-12-02'
+  proxy: 92.7474
+  benchmark: 96.452
+- date: '2026-12-03'
+  proxy: 93.5687
+  benchmark: 96.5135
+- date: '2026-12-04'
+  proxy: 91.0978
+  benchmark: 95.0942
+- date: '2026-12-07'
+  proxy: 89.6709
+  benchmark: 94.1229
+- date: '2026-12-08'
+  proxy: 90.4463
+  benchmark: 94.573
+- date: '2026-12-09'
+  proxy: 90.9976
+  benchmark: 94.5859
+- date: '2026-12-10'
+  proxy: 88.0617
+  benchmark: 91.8297
+- date: '2026-12-11'
+  proxy: 89.1712
+  benchmark: 92.0851
+- date: '2026-12-14'
+  proxy: 87.9503
+  benchmark: 91.0219
+- date: '2026-12-15'
+  proxy: 87.2167
+  benchmark: 89.8344
+- date: '2026-12-16'
+  proxy: 88.9443
+  benchmark: 90.885
+- date: '2026-12-17'
+  proxy: 92.9047
+  benchmark: 93.7849
+- date: '2026-12-18'
+  proxy: 94.3677
+  benchmark: 95.1497
+- date: '2026-12-21'
+  proxy: 94.3803
+  benchmark: 95.773
+- date: '2026-12-22'
+  proxy: 93.1552
+  benchmark: 95.3678
+- date: '2026-12-23'
+  proxy: 94.2786
+  benchmark: 96.1546
+- date: '2026-12-24'
+  proxy: 94.777
+  benchmark: 96.8386
+- date: '2026-12-28'
+  proxy: 94.4749
+  benchmark: 96.6828
+- date: '2026-12-29'
+  proxy: 93.925
+  benchmark: 96.3495
+- date: '2026-12-30'
+  proxy: 93.2165
+  benchmark: 95.5421
+- date: '2026-12-31'
+  proxy: 92.2267
+  benchmark: 94.6842
+proxies:
+- ticker: QQQ
+  name: Invesco QQQ Trust
+  type: ETF
+  region: US
+  expense: 0.18% total expense ratio (Invesco; issuer page checked 2026-12-18)
+  liquidity_note: December 31 volume 34.2 million shares, 0.82x its prior 20-session mean; among the most liquid US ETFs.
+  why_represents: Holds the Nasdaq-100, the large-cap technology and AI-linked complex where capex expectations are priced.
+  tracking_gap: 'It is a broad index proxy, not a pure AI basket: it includes consumer and healthcare names and caps weights, so it understates a chip-only move. Issuer: https://www.invesco.com/qqq-etf/en/home.html'
+events:
+- event_time_utc: '2026-12-17T14:52:00Z'
+  title: Nvidia rose 11.75% on a report Anthropic sought about $17 billion to buy chips; QQQ gained 4.45% and the S&P 500 3.19%.
+  source: Yahoo Finance citing Bloomberg (December 17, 2026)
+  url: https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html
+  type: earnings
+  proxy_ret: 4.4527
+  benchmark_ret: 3.1907
+  return_window: event-day (2026-12-16 to 2026-12-17 completed common-session closes)
+- event_time_utc: '2026-12-17T21:06:58Z'
+  title: Micron reported $63.61 billion of revenue and guided to $68 billion, flagging export-control and consumer-demand headwinds; Micron fell 6.22% while QQQ rose 1.57%.
+  source: Micron Technology fiscal Q1 2027 results (after the 2026-12-17 close); CNBC
+  url: https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/
+  type: earnings
+  proxy_ret: 1.5748
+  benchmark_ret: 1.4553
+  return_window: next-session (2026-12-17 to 2026-12-18 completed common-session closes; results after the 2026-12-17 close)
+- event_time_utc: '2026-12-21T21:00:00Z'
+  title: The House passed the Export Controls Modernization Act 331-0 and S&P Global cut Nvidia to AA-; Nvidia fell 4.60% and QQQ 1.30% in the next session.
+  source: ChipDispatch (December 22, 2026); Manufacturing Dive via Yahoo Finance; Yahoo Finance closes
+  url: https://chipdispatch.com/articles/congress-approves-ai-chip-export-curbs-331-0-sending-bill-to-trump
+  type: policy
+  proxy_ret: -1.298
+  benchmark_ret: -0.423
+  return_window: next-session (2026-12-21 to 2026-12-22 completed common-session closes; House vote on December 21)
+- event_time_utc: '2026-12-27T22:40:00Z'
+  title: President Trump let the Export Controls Modernization Act become law without his signature; Broadcom rose 1.44% and Micron fell 1.83% while QQQ slipped 0.32% and the S&P 500 0.16%.
+  source: CNBC (December 27, 2026, 5:40 p.m. ET); PBS/AP; Yahoo Finance closes
+  url: https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html
+  type: policy
+  proxy_ret: -0.3187
+  benchmark_ret: -0.1609
+  return_window: next-session (2026-12-24 to 2026-12-28 completed common-session closes; post made December 27)
+- event_time_utc: '2026-12-30T19:00:00Z'
+  title: The Fed's December minutes showed almost all participants expect further rate increases; Nvidia fell 2.46% and QQQ 0.75% while the S&P 500 fell 0.84%.
+  source: Federal Reserve FOMC minutes of December 8-9, 2026; CNBC; Yahoo Finance closes
+  url: https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm
+  type: macro
+  proxy_ret: -0.7544
+  benchmark_ret: -0.838
+  return_window: event-day (2026-12-29 to 2026-12-30 completed common-session closes; minutes released 2:00 p.m. ET)
+- event_time_utc: '2026-12-31T21:00:00Z'
+  title: 'Chip shares fell with the broader market as oil''s jump lifted yields: Nvidia lost 1.33%, Micron 2.61% and QQQ 1.06% while the S&P 500 fell 0.90%.'
+  source: CNBC market report (December 31, 2026); Reuters (December 31, 2026); Yahoo Finance closes
+  url: https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html
+  type: macro
+  proxy_ret: -1.0618
+  benchmark_ret: -0.8979
+  return_window: event-day (2026-12-30 to 2026-12-31 completed common-session closes)
+depends_on:
+- event_name: China's rare-earth export pause deadline
+  due_date: '2027-01-10'
+  why_matters: 'China''s suspension of its broader rare-earth export controls carries a January 10 deadline; Reuters reported Beijing is weighing a possible outright ban if the chip law takes effect. Source: https://www.tradingview.com/news/forexlive:ad6ed2328094b:0-china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/'
+  if_bull: Beijing renews the pause quietly and chip shares recover.
+  if_bear: China restricts rare-earth exports and chip shares fall again.
+- event_name: FOMC decision
+  due_date: '2027-01-27T19:00:00Z'
+  why_matters: 'Another hike raises the discount rate on long-duration AI shares; the January 26-27 meeting carries no projections. Calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm'
+  if_bull: The Fed pauses and AI-linked shares re-rate higher.
+  if_bear: Another hike is delivered and the capex trade de-rates further.
+- event_name: Nvidia fiscal 2027 fourth-quarter results
+  due_date: '2027-02-24'
+  why_matters: Projected late-February report; Nvidia had not announced the date as of January 1 (last year's Q4 report was February 25). It is the next test of data-center demand after the export bill and the rating cut.
+  if_bull: Data-center revenue beats and capex orders hold.
+  if_bear: Guidance shows orders being deferred and the AI trade de-rates again.
+theme_vs_noise:
+  persistence: true
+  breadth: true
+  volume_confirm: false
+  falsifiable_catalyst: true
+  repricing_logic: true
+  score: 4

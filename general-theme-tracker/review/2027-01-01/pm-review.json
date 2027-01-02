@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "reviewer-profile-gemini-helium",
+  "operator": "gemini-helium-writer",
+  "reviewed_at": "2027-01-01T21:03:03-05:00",
+  "snapshot_date": "2027-01-01",
+  "candidate_sha256": "6bbd0690f7c4298455102088b652154c78bbaccbf41948a381917e650ab085b2",
+  "verdict": "APPROVED",
+  "executive_summary": "Independent single-pass PM review of the frozen 2027-01-01 (2026-W53) General Theme Tracker candidate (sha256 6bbd0690f7c4298455102088b652154c78bbaccbf41948a381917e650ab085b2, byte-identical to candidate.sha256 and evidence/logs_freeze.txt; structural-flags.json = []; git status shows only data/*/2026-W53 and review/2027-01-01/, no frontend/backend/scripts touched). Process disclosures: (1) evidence/handoff.md is absent in the 2027-01-01 evidence folder, so SHA verification ran against candidate.sha256 and logs_freeze.txt; (2) although the task prompt expected gemini-4-neon, this cron session ran under gemini-helium inside the separate reviewer profile and fresh session, so it is signed honestly as reviewer-profile-gemini-helium for the user to confirm model-separation policy before publishing. All six checks pass with zero critical or major blockers. Quantitative recomputation from evidence/closes.json and evidence/raw/*.json reproduces all 42 returns (21 proxy + 21 benchmark, max error 0.000049pp), 21 excess spreads (max error 0.000081pp), 566 rebased series points (max error 0.000050), 35 event return pairs (max error 0.000048pp), 7 proxy closes, 7 20-session volume ratios (plus CIBR Dec 30 at 1.8657x), 9 market-strip entries, and prose spot checks (NVDA, MU, AVGO, PANW, OKTA, HACK, CIBR, IBIT, BTC-USD, GLD, XLE, TLT, ZEB.TO, DX-Y.NYB, BZ=F, CL=F, ^GSPC, ^GSPTSE). Live web verification corroborates Brent March 2027 settlement $90.33 (+7.1%, correctly adjusting for the Feb-to-Mar roll vs Yahoo BZ=F +3.79%) and WTI $80.87 (+5.91%) via CNBC/Admiral Markets/Edge/Morningstar; 10Y 5.20% (+14.4 bp), 2Y 4.983%, 30Y 5.581% and S&P 500 7,265.61 (-0.90%) via CNBC; spot gold $3,576 (+1.45%, -17.39% in 2026) via 1Trader/Kitco; BTC 2026 -43.6% and $7.29B spot ETF net outflows via Cointelegraph; Canada Nov 2026 CPI 2.4% (prev 3.1%) via StatCan; White House Dec 30 15% copper tariff proclamation; Datadog breach (~4% intraday) via Reuters/CNBC; Export Controls Modernization Act S. 6088 via CNBC/PBS; and Jan 1 US/Israel strikes on Iran (post-cutoff, markets closed) via Reuters/AP/CNBC/CNN. Prior 2026-12-30 minor findings on PCE revision, EIA timestamps, oil summary, gold 37% rounding, and ca-bank raw Yahoo URL are resolved. Eight minor next_cycle items are logged (none blocking).",
+  "checks": {
+    "excess_math": "pass",
+    "timing_source": "pass",
+    "freshness": "pass",
+    "readability": "pass",
+    "theme_noise": "pass",
+    "proxy_tradability": "pass"
+  },
+  "findings": [
+    {
+      "severity": "minor",
+      "field": "themes[ai-capex-supercycle].body_text, themes[ai-capex-supercycle].chain[1], themes[ai-capex-supercycle].events[3].title",
+      "issue": "Enactment-date precision: body_text and chain[1].label say the Export Controls Modernization Act 'became law ... on December 27', whereas summary, explainer, and chain[4] correctly state it becomes law around January 1. On December 27 Trump announced he would neither sign nor veto S. 6088, triggering automatic enactment around January 1 under the 10-day constitutional rule. The Dec 24->Dec 28 return window on events[3] remains accurate for the Dec 27 5:40 p.m. ET announcement.",
+      "evidence": "candidate themes[ai-capex-supercycle].body_text: 'became law without President Trump\\'s signature on December 27 and takes effect around January 1'; chain[1].label: 'Export curbs became law without a signature' vs live https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him ('will become law on Jan. 1') and https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "evidence/handoff.md",
+      "issue": "Missing standalone handoff file in the 2027-01-01 evidence workspace. All raw inputs, closes, calculation outputs, source captures, manifests, and freeze/validate logs are present, and candidate SHA matches candidate.sha256 and logs_freeze.txt.",
+      "evidence": "Directory listing of C:/Users/zixia/hermes_memory/general-theme-tracker-runs/2027-01-01/evidence/ has 24 entries and no handoff.md; candidate.sha256 and evidence/logs_freeze.txt both record '6bbd0690f7c4…' matching actual sha256 6bbd0690f7c4298455102088b652154c78bbaccbf41948a381917e650ab085b2.",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "themes[cyber-ai-defense-spend].summary, themes[cyber-ai-defense-spend].body_text, themes[cyber-ai-defense-spend].events[4].title",
+      "issue": "Intraday-vs-close precision for Datadog: text says 'Datadog dropped about 4%' reflecting CNBC's midday live blog and Reuters ('fell more than 4%'), whereas Yahoo Finance's post-close roundup notes DDOG closed -1.69% after falling more than 4% at its intraday low. Clarify 'intraday' in the next cycle.",
+      "evidence": "candidate themes[cyber-ai-defense-spend].summary: 'Datadog dropped about 4% on a reported hack'; live https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html ('Shares were last down 4%') vs https://ca.finance.yahoo.com/news/datadog-stock-hit-after-a-reported-breach-as-hackers-come-for-the-cybersecurity-watchdogs-190936936.html ('DDOG -1.69%' / 'fell more than 4% at its low').",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "market_snapshot.regime, themes",
+      "issue": "Watch-candidate coverage: the 15% refined copper tariff (Proclamation Dec 30, effective Jan 1, rising to 30% in 2028; HG=F +10.11%, FCX +12.5%) is properly captured in commentary/2026-W53.yaml but not promoted to a theme because all 7 theme slots are filled (including Dead ca-bank-earnings-momentum). Evaluate promoting or retiring the Dead slot next cycle.",
+      "evidence": "evidence/returns_stdout.txt: HG=F close=5.9815 1d=+10.11%; live https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/ ('15 percent starting on January 1, 2027, and of 30 percent starting on January 1, 2028').",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "themes[us-rates-repricing].depends_on[0..2]",
+      "issue": "Carried over from 2026-12-30: inconsistent if_bull/if_bear polarity for inverse proxy TLT (uses if_bull for rising-yield/thesis-confirming outcomes that are bearish for TLT, rather than asset outcomes as in gold-war-premium-unwind).",
+      "evidence": "candidate themes[us-rates-repricing].depends_on[0].if_bull='The 10-year holds above 5.20% and TLT extends its slide.' vs themes[gold-war-premium-unwind].depends_on[0].if_bull='The Fed pauses and the dollar softens.'",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "themes[ai-capex-supercycle].events[2].url, themes[us-rates-repricing].events[2].url, themes[crypto-quantum-unwind].events[3].url",
+      "issue": "Source-quality hygiene: chipdispatch.com returned HTTP 403 on writer fetch (prefer primary clerk.house.gov Roll Call 382), and ndaq.com explicitly states 'Coverage produced with AI' (used alongside Yahoo Finance closes; note ndaq.com's Dec 31 close page also misreported Brent roll as +3.79%, which the candidate correctly avoided).",
+      "evidence": "candidate themes[ai-capex-supercycle].events[2].url='https://chipdispatch.com/articles/congress-approves-ai-chip-export-curbs-331-0-sending-bill-to-trump'; live https://ndaq.com/market-close-thursday-december-31-2026 ('Coverage produced with AI' / 'Brent crude climbed 3.79% to $90.33').",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "themes[crypto-quantum-unwind].events[4].title",
+      "issue": "Minor rounding/truncation: states Bitcoin rose 3.96% on Dec 30, while Yahoo closes 48033.078125 -> 49938.203125 compute to +3.9663% (rounds to 3.97%).",
+      "evidence": "candidate themes[crypto-quantum-unwind].events[4].title: 'Bitcoin rose 3.96% to $49,938'; evidence/closes.json BTC-USD 2026-12-29=48033.078125, 2026-12-30=49938.203125 (100*(49938.203125/48033.078125-1)=3.9663%).",
+      "disposition": "next_cycle"
+    },
+    {
+      "severity": "minor",
+      "field": "themes[us-rates-repricing].depends_on, themes[gold-war-premium-unwind].depends_on, themes[crypto-quantum-unwind].depends_on",
+      "issue": "Cosmetic display order: upcoming catalyst due_dates are not sorted chronologically (e.g., crypto lists Jan 13, Jan 27, Jan 4; gold lists Jan 27, Jan 13; us-rates lists Jan 4, Jan 27, Jan 13).",
+      "evidence": "candidate themes[crypto-quantum-unwind].depends_on due_dates: ['2027-01-13T13:30:00Z', '2027-01-27T19:00:00Z', '2027-01-04T14:30:00Z'].",
+      "disposition": "next_cycle"
+    }
+  ],
+  "flags_dispositioned": []
+}

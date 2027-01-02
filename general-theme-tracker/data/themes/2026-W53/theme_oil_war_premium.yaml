@@ -1,0 +1,371 @@
+schema_v: 1
+id: oil-war-premium
+week: 2026-W53
+title: 'Oil: War Premium Returns to $90 Brent'
+status: Continuing
+status_note: 'Continuing: Brent settled 7.1% higher at $90.33 on the Iran strike report; XLE closed at $62.74, up 1.06% on the week.'
+conviction: Med
+horizon: Tactical 2-8w
+created_at: '2026-09-01'
+updated_at: '2027-01-01'
+data_quality: production
+summary: The war premium rebuilt into year-end. XLE returned +1.06% over one week against -2.22% for the S&P 500, +0.84% over one month and +40.33% in 2026, closing at $62.74. Brent settled 7.1% higher at $90.33 and WTI 5.9% higher at $80.87 on December 31 after The New York Times reported that President Trump was weighing new strikes on Iran; XLE added just 0.11%. Late on January 1 the US and Israel struck Iran, with markets closed until January 4. Continuing means supply risk is back at the centre; watch the January 6 EIA report.
+chain:
+- when: Dec 22
+  label: Attacks on Saudi energy sites lifted crude
+  detail: Brent settled at $93.90, up 3.63%, and WTI at $84.34 after Houthi strikes; XLE rose 1.49%.
+- when: Dec 23
+  label: A surprise US crude build reversed the rally
+  detail: The EIA reported an 828,000-barrel build; Brent fell 3.46% to $90.65 while XLE rose 0.15%.
+- when: Dec 30
+  label: A 5 million-barrel build sent Brent to $87.03
+  detail: EIA stocks rose to 428.3 million; XLE fell 0.70% and the S&P 500 0.84%.
+- when: Dec 31
+  label: A strike report sent Brent up 7.1% to $90.33
+  detail: The New York Times said Trump was weighing new strikes on Iran; XLE rose 0.11% while the S&P 500 fell 0.90%.
+- when: Jan 1
+  label: US and Israel struck Iran; markets closed
+  detail: President Trump announced the strikes late on January 1; oil markets were shut until January 4.
+body_text: |-
+  XLE closed at $62.74 on December 31, up 0.11%, 1.06% higher over one week against a 2.22% fall for the S&P 500, 0.84% higher over one month and 40.33% higher in 2026.
+
+  The trigger is the war premium returning. The New York Times reported late on December 30 that President Trump was weighing a fresh round of major strikes on Iran; Brent settled 7.1% higher at $90.33 and WTI 5.9% higher at $80.87 on December 31, while XLE rose just 0.11% as airlines fell on higher fuel costs. That followed a 5.0 million-barrel US crude build on December 30 that had pushed Brent 2.62% lower to $87.03. Late on January 1, after the cutoff, President Trump said the US had struck Iran and Israel confirmed it joined; oil markets were closed until January 4.
+
+  The prior expectation was that rising inventories would cap the premium. The marginal change is that a real strike is again a live possibility. The competing explanation is that thin holiday trade exaggerated the move. So what: watch the January 6 EIA report and the first session after the strikes.
+explainer: 'Snapshot uses December 31 settlements. Brent is the ICE March 2027 contract, which settled at $90.33, up 7.1% from the prior March settlement after the February contract expired (CNBC); Yahoo BZ=F prints the February contract at $87.03 on December 30 and $90.33 on December 31, so its series shows +3.79% across the roll. WTI is the NYMEX February contract: $80.87, up 5.9%. XLE returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; XLE''s December 31 volume was 0.76x, so it fails. A war premium is the extra price crude carries when buyers fear supply lost to conflict. The January 1 strike announcement was a Truth Social post by President Trump reported by Reuters and the Associated Press, when markets were closed for New Year''s Day.'
+performance:
+  proxy_ticker: XLE
+  proxy_price: 62.74
+  currency: USD
+  return_type: price
+  ret_1w: 1.0631
+  ret_1m: 0.8357
+  ret_ytd: 0.0
+  benchmark_ticker: ^GSPC
+  benchmark_name: S&P 500
+  benchmark_ret_1w: -2.2248
+  benchmark_ret_1m: -1.0772
+  benchmark_ret_ytd: 0.0
+  excess_1w: 3.2879
+  excess_1m: 1.9129
+  excess_ytd: 0.0
+  as_of_utc: '2026-12-31T21:00:00Z'
+  source: Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/XLE?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits
+  benchmark_rationale: The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return.
+series:
+- date: '2026-09-08'
+  proxy: 100.0
+  benchmark: 100.0
+- date: '2026-09-09'
+  proxy: 100.8337
+  benchmark: 99.5157
+- date: '2026-09-10'
+  proxy: 100.247
+  benchmark: 98.9337
+- date: '2026-09-11'
+  proxy: 100.5713
+  benchmark: 99.7845
+- date: '2026-09-14'
+  proxy: 99.6295
+  benchmark: 99.3023
+- date: '2026-09-15'
+  proxy: 101.791
+  benchmark: 98.8559
+- date: '2026-09-16'
+  proxy: 98.8575
+  benchmark: 98.4139
+- date: '2026-09-17'
+  proxy: 99.5523
+  benchmark: 99.534
+- date: '2026-09-18'
+  proxy: 99.2898
+  benchmark: 99.7
+- date: '2026-09-21'
+  proxy: 96.4335
+  benchmark: 101.1882
+- date: '2026-09-22'
+  proxy: 95.3837
+  benchmark: 101.1875
+- date: '2026-09-23'
+  proxy: 96.2946
+  benchmark: 100.4237
+- date: '2026-09-24'
+  proxy: 96.6497
+  benchmark: 100.3989
+- date: '2026-09-25'
+  proxy: 95.7851
+  benchmark: 100.9108
+- date: '2026-09-28'
+  proxy: 95.8777
+  benchmark: 100.1325
+- date: '2026-09-29'
+  proxy: 95.0131
+  benchmark: 99.9651
+- date: '2026-09-30'
+  proxy: 94.9514
+  benchmark: 99.7136
+- date: '2026-10-01'
+  proxy: 96.8041
+  benchmark: 99.9079
+- date: '2026-10-02'
+  proxy: 96.9894
+  benchmark: 100.6412
+- date: '2026-10-05'
+  proxy: 97.962
+  benchmark: 101.3088
+- date: '2026-10-06'
+  proxy: 98.4252
+  benchmark: 101.895
+- date: '2026-10-07'
+  proxy: 97.8231
+  benchmark: 101.6713
+- date: '2026-10-08'
+  proxy: 100.7256
+  benchmark: 101.1968
+- date: '2026-10-09'
+  proxy: 100.4786
+  benchmark: 101.7987
+- date: '2026-10-12'
+  proxy: 101.9145
+  benchmark: 101.7426
+- date: '2026-10-13'
+  proxy: 103.7517
+  benchmark: 101.7193
+- date: '2026-10-14'
+  proxy: 104.4156
+  benchmark: 100.5919
+- date: '2026-10-15'
+  proxy: 102.7636
+  benchmark: 100.9193
+- date: '2026-10-16'
+  proxy: 105.3574
+  benchmark: 99.8165
+- date: '2026-10-19'
+  proxy: 104.6781
+  benchmark: 100.2243
+- date: '2026-10-20'
+  proxy: 104.9406
+  benchmark: 100.5089
+- date: '2026-10-21'
+  proxy: 105.2339
+  benchmark: 101.0901
+- date: '2026-10-22'
+  proxy: 104.323
+  benchmark: 99.8685
+- date: '2026-10-23'
+  proxy: 107.0403
+  benchmark: 99.3505
+- date: '2026-10-26'
+  proxy: 107.5189
+  benchmark: 100.0424
+- date: '2026-10-27'
+  proxy: 105.3111
+  benchmark: 100.6396
+- date: '2026-10-28'
+  proxy: 105.6816
+  benchmark: 100.9182
+- date: '2026-10-29'
+  proxy: 106.0831
+  benchmark: 100.6108
+- date: '2026-10-30'
+  proxy: 108.1056
+  benchmark: 98.7822
+- date: '2026-11-02'
+  proxy: 103.8289
+  benchmark: 98.2782
+- date: '2026-11-03'
+  proxy: 102.9489
+  benchmark: 98.6369
+- date: '2026-11-04'
+  proxy: 98.0701
+  benchmark: 100.1968
+- date: '2026-11-05'
+  proxy: 95.1521
+  benchmark: 95.8326
+- date: '2026-11-06'
+  proxy: 95.1366
+  benchmark: 96.134
+- date: '2026-11-09'
+  proxy: 95.6307
+  benchmark: 98.3895
+- date: '2026-11-10'
+  proxy: 96.0476
+  benchmark: 98.0115
+- date: '2026-11-11'
+  proxy: 97.8385
+  benchmark: 99.2945
+- date: '2026-11-12'
+  proxy: 99.3207
+  benchmark: 98.9429
+- date: '2026-11-13'
+  proxy: 100.2933
+  benchmark: 98.5424
+- date: '2026-11-16'
+  proxy: 98.3326
+  benchmark: 96.6517
+- date: '2026-11-17'
+  proxy: 97.8231
+  benchmark: 95.6605
+- date: '2026-11-18'
+  proxy: 94.6271
+  benchmark: 95.4403
+- date: '2026-11-19'
+  proxy: 94.0096
+  benchmark: 93.5142
+- date: '2026-11-20'
+  proxy: 93.4229
+  benchmark: 90.055
+- date: '2026-11-23'
+  proxy: 92.4348
+  benchmark: 94.3136
+- date: '2026-11-24'
+  proxy: 93.3303
+  benchmark: 93.8434
+- date: '2026-11-25'
+  proxy: 94.025
+  benchmark: 93.6048
+- date: '2026-11-27'
+  proxy: 95.2138
+  benchmark: 95.0996
+- date: '2026-11-30'
+  proxy: 96.063
+  benchmark: 95.7153
+- date: '2026-12-01'
+  proxy: 97.4062
+  benchmark: 96.4903
+- date: '2026-12-02'
+  proxy: 98.2554
+  benchmark: 96.452
+- date: '2026-12-03'
+  proxy: 97.0048
+  benchmark: 96.5135
+- date: '2026-12-04'
+  proxy: 97.1283
+  benchmark: 95.0942
+- date: '2026-12-07'
+  proxy: 96.4799
+  benchmark: 94.1229
+- date: '2026-12-08'
+  proxy: 96.7423
+  benchmark: 94.573
+- date: '2026-12-09'
+  proxy: 96.9894
+  benchmark: 94.5859
+- date: '2026-12-10'
+  proxy: 95.3991
+  benchmark: 91.8297
+- date: '2026-12-11'
+  proxy: 90.8137
+  benchmark: 92.0851
+- date: '2026-12-14'
+  proxy: 89.9799
+  benchmark: 91.0219
+- date: '2026-12-15'
+  proxy: 87.942
+  benchmark: 89.8344
+- date: '2026-12-16'
+  proxy: 88.2971
+  benchmark: 90.885
+- date: '2026-12-17'
+  proxy: 90.6129
+  benchmark: 93.7849
+- date: '2026-12-18'
+  proxy: 92.7127
+  benchmark: 95.1497
+- date: '2026-12-21'
+  proxy: 93.4846
+  benchmark: 95.773
+- date: '2026-12-22'
+  proxy: 94.8742
+  benchmark: 95.3678
+- date: '2026-12-23'
+  proxy: 95.0131
+  benchmark: 96.1546
+- date: '2026-12-24'
+  proxy: 95.8469
+  benchmark: 96.8386
+- date: '2026-12-28'
+  proxy: 96.1865
+  benchmark: 96.6828
+- date: '2026-12-29'
+  proxy: 97.4371
+  benchmark: 96.3495
+- date: '2026-12-30'
+  proxy: 96.7578
+  benchmark: 95.5421
+- date: '2026-12-31'
+  proxy: 96.8658
+  benchmark: 94.6842
+proxies:
+- ticker: XLE
+  name: Energy Select Sector SPDR Fund
+  type: ETF
+  region: US
+  expense: 0.08% gross expense ratio (State Street; issuer page checked 2026-12-18)
+  liquidity_note: December 31 volume 22.2 million shares, 0.76x its prior 20-session mean; the most liquid US energy sector ETF.
+  why_represents: Holds integrated oil and oil-services majors, the equities that price the crude war premium.
+  tracking_gap: 'It is cap-weighted toward integrated majors and refiners, so it lags spot crude when the move is purely geopolitical. Issuer: https://www.ssga.com/us/en/intermediary/etfs/funds/the-energy-select-sector-spdr-fund-xle'
+events:
+- event_time_utc: '2026-12-22T21:00:00Z'
+  title: Brent settled $3.29, or 3.63%, higher at $93.90 and WTI at $84.34 after Houthi attacks on Saudi energy sites and four tankers on fire in the Strait of Hormuz; XLE rose 1.49%.
+  source: Reuters via Euronext (December 22, 2026); Yahoo Finance closes
+  url: https://live.euronext.com/en/financial-news/oil-prices-more-3-escalating-middle-east-attacks
+  type: geopolitics
+  proxy_ret: 1.4864
+  benchmark_ret: -0.423
+  return_window: event-day (2026-12-21 to 2026-12-22 completed common-session closes)
+- event_time_utc: '2026-12-23T15:30:00Z'
+  title: The EIA reported a surprise 828,000-barrel crude build and Trump ruled out immediate action on Iran; Brent settled 3.46% lower at $90.65 and XLE rose 0.15%.
+  source: Reuters oil report (December 23, 2026); EIA; Yahoo Finance closes
+  url: https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026
+  type: macro
+  proxy_ret: 0.1465
+  benchmark_ret: 0.8249
+  return_window: event-day (2026-12-22 to 2026-12-23 completed common-session closes; EIA release 10:30 a.m. ET)
+- event_time_utc: '2026-12-29T21:00:00Z'
+  title: Brent settled at $89.37, down 0.87%, and WTI at $78.93, down 1.20%, before late Houthi claims of attacks on Saudi facilities; XLE rose 1.30%.
+  source: Yahoo Finance BZ=F and CL=F closes; CNBC oil report (December 30, 2026) for the late Houthi claim
+  url: https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html
+  type: macro
+  proxy_ret: 1.3002
+  benchmark_ret: -0.3447
+  return_window: event-day (2026-12-28 to 2026-12-29 completed common-session closes)
+- event_time_utc: '2026-12-30T15:30:00Z'
+  title: US crude stocks rose 5 million barrels to 428.3 million against a 2.1 million-barrel draw expected; Brent settled 2.62% lower at $87.03 and WTI 3.26% lower at $76.36; XLE fell 0.70%.
+  source: CNBC oil report (December 30, 2026); EIA Weekly Petroleum Status Report; Yahoo Finance closes
+  url: https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html
+  type: macro
+  proxy_ret: -0.6972
+  benchmark_ret: -0.838
+  return_window: event-day (2026-12-29 to 2026-12-30 completed common-session closes; EIA release 10:30 a.m. ET)
+- event_time_utc: '2026-12-31T21:00:00Z'
+  title: Brent settled 7.1% higher at $90.33 and WTI 5.9% higher at $80.87 after The New York Times reported Trump was weighing new strikes on Iran; XLE rose 0.11%.
+  source: CNBC oil report (December 31, 2026); Yahoo Finance closes
+  url: https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html
+  type: geopolitics
+  proxy_ret: 0.1117
+  benchmark_ret: -0.8979
+  return_window: event-day (2026-12-30 to 2026-12-31 completed common-session closes; report published late on December 30 after the prior close)
+depends_on:
+- event_name: First session after the US strikes on Iran
+  due_date: '2027-01-04T14:30:00Z'
+  why_matters: Oil markets were closed on January 1 when President Trump announced US and Israeli strikes on Iran; the January 4 session is the first price test of the strike risk.
+  if_bull: Brent holds above $90 and XLE leads the market higher.
+  if_bear: Brent gives back the 7.1% gain and falls back below $85.
+- event_name: EIA Weekly Petroleum Status Report
+  due_date: '2027-01-06T15:30:00Z'
+  why_matters: 'The next weekly inventory check after the 5 million-barrel build; the standard release is Wednesday 10:30 a.m. ET (estimate from the weekly cadence). Schedule: https://www.eia.gov/petroleum/supply/weekly/schedule.php'
+  if_bull: Inventories draw again and Brent holds above $85.
+  if_bear: Inventories rebuild and Brent tests $80.
+- event_name: OPEC+ 43rd ministerial meeting
+  due_date: '2027-06-06'
+  why_matters: 'The group deferred 2027 output levels to this meeting, or earlier if market conditions permit, and kept December quotas into January. Statement: https://www.opec.org/pr-detail/2063628-29-november-2026.html'
+  if_bull: OPEC+ deepens cuts and Brent retakes $100.
+  if_bear: Quotas rise and Brent breaks $80.
+theme_vs_noise:
+  persistence: true
+  breadth: true
+  volume_confirm: false
+  falsifiable_catalyst: true
+  repricing_logic: true
+  score: 4

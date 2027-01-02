@@ -1,0 +1,4636 @@
+{
+  "snapshot_date": "2027-01-01",
+  "week": "2026-W53",
+  "themes": [
+    {
+      "schema_v": 1,
+      "id": "ai-capex-supercycle",
+      "week": "2026-W53",
+      "title": "AI Capex: Curbs and Rates Close In",
+      "status": "Continuing",
+      "status_note": "Continuing: QQQ fell 1.06% to $662.52 and 2.69% on the week as the chip export law arrived and oil lifted yields.",
+      "conviction": "Med",
+      "horizon": "Cyclical 3-12m",
+      "created_at": "2026-07-06",
+      "updated_at": "2027-01-01",
+      "data_quality": "production",
+      "summary": "AI stocks ended the year under pressure. QQQ returned -2.69% over one week against -2.22% for the S&P 500, +0.66% over one month and +7.85% in 2026, closing at $662.52. The Export Controls Modernization Act, which bars Nvidia's advanced Blackwell chips to China, becomes law without the president's signature around January 1, and Beijing has promised countermeasures. On December 31 QQQ fell 1.06% and Micron 2.61% as oil's jump lifted yields. Continuing means policy and discount rates still cap the trade; watch China's January 10 rare-earth deadline and Nvidia's February results.",
+      "chain": [
+        {
+          "when": "Dec 17",
+          "label": "Nvidia jumped on Anthropic chip demand",
+          "detail": "Nvidia rose 11.75% on a report Anthropic sought about $17 billion for chips; QQQ gained 4.45%."
+        },
+        {
+          "when": "Dec 27",
+          "label": "Export curbs became law without a signature",
+          "detail": "Trump let the bill become law unsigned; it bars Nvidia's Blackwell chips to China from January 1."
+        },
+        {
+          "when": "Dec 30",
+          "label": "Fed minutes added rate pressure",
+          "detail": "Nvidia fell 2.46% and QQQ 0.75% as officials signalled more hikes and the S&P 500 fell 0.84%."
+        },
+        {
+          "when": "Dec 31",
+          "label": "Chips fell again as oil lifted yields",
+          "detail": "Nvidia fell 1.33%, Micron 2.61% and QQQ 1.06% while the S&P 500 lost 0.90%."
+        },
+        {
+          "when": "Jan 1",
+          "label": "The chip law arrives as China warns",
+          "detail": "The export law becomes law around January 1; Beijing promises countermeasures and weighs rare-earth curbs."
+        }
+      ],
+      "body_text": "QQQ closed at $662.52 on December 31, down 1.06%, 2.69% lower over one week against a 2.22% fall for the S&P 500, 0.66% higher over one month and 7.85% higher in 2026.\n\nThe pressure is policy and discount rates. The Export Controls Modernization Act, passed 331-0 in the House on December 21, became law without President Trump's signature on December 27 and takes effect around January 1; it bars Nvidia's advanced Blackwell chips to China, and Beijing has promised countermeasures. On December 30 the Fed's minutes showed almost all officials expect further rate increases and Nvidia fell 2.46%. On December 31, after a report that President Trump was weighing new strikes on Iran lifted oil and Treasury yields, Nvidia fell 1.33%, Micron 2.61% and QQQ 1.06% while the S&P 500 lost 0.90%. Nvidia ended 2026 down 27.69%.\n\nThe prior expectation was that demand would keep the trade rising. The marginal change is that export policy and a higher discount rate bite together. The competing explanation is tax-loss selling. So what: watch China's rare-earth deadline on January 10 and Nvidia's February results.",
+      "explainer": "Snapshot uses December 31 completed 16:00 ET closes for the NYSE and Nasdaq. QQQ returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; QQQ's December 31 volume was 0.82x, so it fails. The bill passed the House 331-0 on December 21 after the Senate cleared it; the president neither signed nor vetoed it, so it becomes law around January 1 (Reuters). Beijing said it would take resolute countermeasures; Reuters reported China is weighing broader rare-earth export restrictions, and its pause on wider rare-earth controls carries a January 10 deadline (InvestingLive). Nvidia's 2026 decline is from Yahoo closes.",
+      "performance": {
+        "proxy_ticker": "QQQ",
+        "proxy_price": 662.52,
+        "currency": "USD",
+        "return_type": "price",
+        "ret_1w": -2.6908,
+        "ret_1m": 0.664,
+        "ret_ytd": 0,
+        "benchmark_ticker": "^GSPC",
+        "benchmark_name": "S&P 500",
+        "benchmark_ret_1w": -2.2248,
+        "benchmark_ret_1m": -1.0772,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": -0.466,
+        "excess_1m": 1.7412,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
+        "benchmark_rationale": "The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return."
+      },
+      "series": [
+        {
+          "date": "2026-09-08",
+          "proxy": 100,
+          "benchmark": 100
+        },
+        {
+          "date": "2026-09-09",
+          "proxy": 99.7146,
+          "benchmark": 99.5157
+        },
+        {
+          "date": "2026-09-10",
+          "proxy": 98.6539,
+          "benchmark": 98.9337
+        },
+        {
+          "date": "2026-09-11",
+          "proxy": 99.5156,
+          "benchmark": 99.7845
+        },
+        {
+          "date": "2026-09-14",
+          "proxy": 98.7221,
+          "benchmark": 99.3023
+        },
+        {
+          "date": "2026-09-15",
+          "proxy": 98.0762,
+          "benchmark": 98.8559
+        },
+        {
+          "date": "2026-09-16",
+          "proxy": 98.1012,
+          "benchmark": 98.4139
+        },
+        {
+          "date": "2026-09-17",
+          "proxy": 99.7995,
+          "benchmark": 99.534
+        },
+        {
+          "date": "2026-09-18",
+          "proxy": 100.4302,
+          "benchmark": 99.7
+        },
+        {
+          "date": "2026-09-21",
+          "proxy": 103.217,
+          "benchmark": 101.1882
+        },
+        {
+          "date": "2026-09-22",
+          "proxy": 104.0509,
+          "benchmark": 101.1875
+        },
+        {
+          "date": "2026-09-23",
+          "proxy": 103.1809,
+          "benchmark": 100.4237
+        },
+        {
+          "date": "2026-09-24",
+          "proxy": 103.1655,
+          "benchmark": 100.3989
+        },
+        {
+          "date": "2026-09-25",
+          "proxy": 103.6388,
+          "benchmark": 100.9108
+        },
+        {
+          "date": "2026-09-28",
+          "proxy": 102.5294,
+          "benchmark": 100.1325
+        },
+        {
+          "date": "2026-09-29",
+          "proxy": 102.7243,
+          "benchmark": 99.9651
+        },
+        {
+          "date": "2026-09-30",
+          "proxy": 102.9804,
+          "benchmark": 99.7136
+        },
+        {
+          "date": "2026-10-01",
+          "proxy": 103.295,
+          "benchmark": 99.9079
+        },
+        {
+          "date": "2026-10-02",
+          "proxy": 104.346,
+          "benchmark": 100.6412
+        },
+        {
+          "date": "2026-10-05",
+          "proxy": 105.2676,
+          "benchmark": 101.3088
+        },
+        {
+          "date": "2026-10-06",
+          "proxy": 105.7492,
+          "benchmark": 101.895
+        },
+        {
+          "date": "2026-10-07",
+          "proxy": 105.4805,
+          "benchmark": 101.6713
+        },
+        {
+          "date": "2026-10-08",
+          "proxy": 104.0676,
+          "benchmark": 101.1968
+        },
+        {
+          "date": "2026-10-09",
+          "proxy": 104.5813,
+          "benchmark": 101.7987
+        },
+        {
+          "date": "2026-10-12",
+          "proxy": 103.8532,
+          "benchmark": 101.7426
+        },
+        {
+          "date": "2026-10-13",
+          "proxy": 103.5094,
+          "benchmark": 101.7193
+        },
+        {
+          "date": "2026-10-14",
+          "proxy": 101.4742,
+          "benchmark": 100.5919
+        },
+        {
+          "date": "2026-10-15",
+          "proxy": 101.3419,
+          "benchmark": 100.9193
+        },
+        {
+          "date": "2026-10-16",
+          "proxy": 98.8084,
+          "benchmark": 99.8165
+        },
+        {
+          "date": "2026-10-19",
+          "proxy": 100,
+          "benchmark": 100.2243
+        },
+        {
+          "date": "2026-10-20",
+          "proxy": 99.8984,
+          "benchmark": 100.5089
+        },
+        {
+          "date": "2026-10-21",
+          "proxy": 100.9522,
+          "benchmark": 101.0901
+        },
+        {
+          "date": "2026-10-22",
+          "proxy": 98.0664,
+          "benchmark": 99.8685
+        },
+        {
+          "date": "2026-10-23",
+          "proxy": 98.0567,
+          "benchmark": 99.3505
+        },
+        {
+          "date": "2026-10-26",
+          "proxy": 99.1425,
+          "benchmark": 100.0424
+        },
+        {
+          "date": "2026-10-27",
+          "proxy": 100.4023,
+          "benchmark": 100.6396
+        },
+        {
+          "date": "2026-10-28",
+          "proxy": 101.0092,
+          "benchmark": 100.9182
+        },
+        {
+          "date": "2026-10-29",
+          "proxy": 99.5796,
+          "benchmark": 100.6108
+        },
+        {
+          "date": "2026-10-30",
+          "proxy": 96.1203,
+          "benchmark": 98.7822
+        },
+        {
+          "date": "2026-11-02",
+          "proxy": 94.8118,
+          "benchmark": 98.2782
+        },
+        {
+          "date": "2026-11-03",
+          "proxy": 95.3951,
+          "benchmark": 98.6369
+        },
+        {
+          "date": "2026-11-04",
+          "proxy": 96.3236,
+          "benchmark": 100.1968
+        },
+        {
+          "date": "2026-11-05",
+          "proxy": 90.0732,
+          "benchmark": 95.8326
+        },
+        {
+          "date": "2026-11-06",
+          "proxy": 91.333,
+          "benchmark": 96.134
+        },
+        {
+          "date": "2026-11-09",
+          "proxy": 94.5696,
+          "benchmark": 98.3895
+        },
+        {
+          "date": "2026-11-10",
+          "proxy": 93.9306,
+          "benchmark": 98.0115
+        },
+        {
+          "date": "2026-11-11",
+          "proxy": 96.105,
+          "benchmark": 99.2945
+        },
+        {
+          "date": "2026-11-12",
+          "proxy": 95.7974,
+          "benchmark": 98.9429
+        },
+        {
+          "date": "2026-11-13",
+          "proxy": 94.6448,
+          "benchmark": 98.5424
+        },
+        {
+          "date": "2026-11-16",
+          "proxy": 92.1196,
+          "benchmark": 96.6517
+        },
+        {
+          "date": "2026-11-17",
+          "proxy": 91.4514,
+          "benchmark": 95.6605
+        },
+        {
+          "date": "2026-11-18",
+          "proxy": 91.8077,
+          "benchmark": 95.4403
+        },
+        {
+          "date": "2026-11-19",
+          "proxy": 89.7934,
+          "benchmark": 93.5142
+        },
+        {
+          "date": "2026-11-20",
+          "proxy": 84.6999,
+          "benchmark": 90.055
+        },
+        {
+          "date": "2026-11-23",
+          "proxy": 90.6273,
+          "benchmark": 94.3136
+        },
+        {
+          "date": "2026-11-24",
+          "proxy": 88.8273,
+          "benchmark": 93.8434
+        },
+        {
+          "date": "2026-11-25",
+          "proxy": 88.2468,
+          "benchmark": 93.6048
+        },
+        {
+          "date": "2026-11-27",
+          "proxy": 90.6217,
+          "benchmark": 95.0996
+        },
+        {
+          "date": "2026-11-30",
+          "proxy": 91.6184,
+          "benchmark": 95.7153
+        },
+        {
+          "date": "2026-12-01",
+          "proxy": 93.2694,
+          "benchmark": 96.4903
+        },
+        {
+          "date": "2026-12-02",
+          "proxy": 92.7474,
+          "benchmark": 96.452
+        },
+        {
+          "date": "2026-12-03",
+          "proxy": 93.5687,
+          "benchmark": 96.5135
+        },
+        {
+          "date": "2026-12-04",
+          "proxy": 91.0978,
+          "benchmark": 95.0942
+        },
+        {
+          "date": "2026-12-07",
+          "proxy": 89.6709,
+          "benchmark": 94.1229
+        },
+        {
+          "date": "2026-12-08",
+          "proxy": 90.4463,
+          "benchmark": 94.573
+        },
+        {
+          "date": "2026-12-09",
+          "proxy": 90.9976,
+          "benchmark": 94.5859
+        },
+        {
+          "date": "2026-12-10",
+          "proxy": 88.0617,
+          "benchmark": 91.8297
+        },
+        {
+          "date": "2026-12-11",
+          "proxy": 89.1712,
+          "benchmark": 92.0851
+        },
+        {
+          "date": "2026-12-14",
+          "proxy": 87.9503,
+          "benchmark": 91.0219
+        },
+        {
+          "date": "2026-12-15",
+          "proxy": 87.2167,
+          "benchmark": 89.8344
+        },
+        {
+          "date": "2026-12-16",
+          "proxy": 88.9443,
+          "benchmark": 90.885
+        },
+        {
+          "date": "2026-12-17",
+          "proxy": 92.9047,
+          "benchmark": 93.7849
+        },
+        {
+          "date": "2026-12-18",
+          "proxy": 94.3677,
+          "benchmark": 95.1497
+        },
+        {
+          "date": "2026-12-21",
+          "proxy": 94.3803,
+          "benchmark": 95.773
+        },
+        {
+          "date": "2026-12-22",
+          "proxy": 93.1552,
+          "benchmark": 95.3678
+        },
+        {
+          "date": "2026-12-23",
+          "proxy": 94.2786,
+          "benchmark": 96.1546
+        },
+        {
+          "date": "2026-12-24",
+          "proxy": 94.777,
+          "benchmark": 96.8386
+        },
+        {
+          "date": "2026-12-28",
+          "proxy": 94.4749,
+          "benchmark": 96.6828
+        },
+        {
+          "date": "2026-12-29",
+          "proxy": 93.925,
+          "benchmark": 96.3495
+        },
+        {
+          "date": "2026-12-30",
+          "proxy": 93.2165,
+          "benchmark": 95.5421
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 92.2267,
+          "benchmark": 94.6842
+        }
+      ],
+      "proxies": [
+        {
+          "ticker": "QQQ",
+          "name": "Invesco QQQ Trust",
+          "type": "ETF",
+          "region": "US",
+          "expense": "0.18% total expense ratio (Invesco; issuer page checked 2026-12-18)",
+          "liquidity_note": "December 31 volume 34.2 million shares, 0.82x its prior 20-session mean; among the most liquid US ETFs.",
+          "why_represents": "Holds the Nasdaq-100, the large-cap technology and AI-linked complex where capex expectations are priced.",
+          "tracking_gap": "It is a broad index proxy, not a pure AI basket: it includes consumer and healthcare names and caps weights, so it understates a chip-only move. Issuer: https://www.invesco.com/qqq-etf/en/home.html"
+        }
+      ],
+      "events": [
+        {
+          "event_time_utc": "2026-12-17T14:52:00Z",
+          "title": "Nvidia rose 11.75% on a report Anthropic sought about $17 billion to buy chips; QQQ gained 4.45% and the S&P 500 3.19%.",
+          "source": "Yahoo Finance citing Bloomberg (December 17, 2026)",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
+          "type": "earnings",
+          "proxy_ret": 4.4527,
+          "benchmark_ret": 3.1907,
+          "return_window": "event-day (2026-12-16 to 2026-12-17 completed common-session closes)"
+        },
+        {
+          "event_time_utc": "2026-12-17T21:06:58Z",
+          "title": "Micron reported $63.61 billion of revenue and guided to $68 billion, flagging export-control and consumer-demand headwinds; Micron fell 6.22% while QQQ rose 1.57%.",
+          "source": "Micron Technology fiscal Q1 2027 results (after the 2026-12-17 close); CNBC",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
+          "type": "earnings",
+          "proxy_ret": 1.5748,
+          "benchmark_ret": 1.4553,
+          "return_window": "next-session (2026-12-17 to 2026-12-18 completed common-session closes; results after the 2026-12-17 close)"
+        },
+        {
+          "event_time_utc": "2026-12-21T21:00:00Z",
+          "title": "The House passed the Export Controls Modernization Act 331-0 and S&P Global cut Nvidia to AA-; Nvidia fell 4.60% and QQQ 1.30% in the next session.",
+          "source": "ChipDispatch (December 22, 2026); Manufacturing Dive via Yahoo Finance; Yahoo Finance closes",
+          "url": "https://chipdispatch.com/articles/congress-approves-ai-chip-export-curbs-331-0-sending-bill-to-trump",
+          "type": "policy",
+          "proxy_ret": -1.298,
+          "benchmark_ret": -0.423,
+          "return_window": "next-session (2026-12-21 to 2026-12-22 completed common-session closes; House vote on December 21)"
+        },
+        {
+          "event_time_utc": "2026-12-27T22:40:00Z",
+          "title": "President Trump let the Export Controls Modernization Act become law without his signature; Broadcom rose 1.44% and Micron fell 1.83% while QQQ slipped 0.32% and the S&P 500 0.16%.",
+          "source": "CNBC (December 27, 2026, 5:40 p.m. ET); PBS/AP; Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+          "type": "policy",
+          "proxy_ret": -0.3187,
+          "benchmark_ret": -0.1609,
+          "return_window": "next-session (2026-12-24 to 2026-12-28 completed common-session closes; post made December 27)"
+        },
+        {
+          "event_time_utc": "2026-12-30T19:00:00Z",
+          "title": "The Fed's December minutes showed almost all participants expect further rate increases; Nvidia fell 2.46% and QQQ 0.75% while the S&P 500 fell 0.84%.",
+          "source": "Federal Reserve FOMC minutes of December 8-9, 2026; CNBC; Yahoo Finance closes",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "type": "macro",
+          "proxy_ret": -0.7544,
+          "benchmark_ret": -0.838,
+          "return_window": "event-day (2026-12-29 to 2026-12-30 completed common-session closes; minutes released 2:00 p.m. ET)"
+        },
+        {
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "Chip shares fell with the broader market as oil's jump lifted yields: Nvidia lost 1.33%, Micron 2.61% and QQQ 1.06% while the S&P 500 fell 0.90%.",
+          "source": "CNBC market report (December 31, 2026); Reuters (December 31, 2026); Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+          "type": "macro",
+          "proxy_ret": -1.0618,
+          "benchmark_ret": -0.8979,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes)"
+        }
+      ],
+      "depends_on": [
+        {
+          "event_name": "China's rare-earth export pause deadline",
+          "due_date": "2027-01-10",
+          "why_matters": "China's suspension of its broader rare-earth export controls carries a January 10 deadline; Reuters reported Beijing is weighing a possible outright ban if the chip law takes effect. Source: https://www.tradingview.com/news/forexlive:ad6ed2328094b:0-china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/",
+          "if_bull": "Beijing renews the pause quietly and chip shares recover.",
+          "if_bear": "China restricts rare-earth exports and chip shares fall again."
+        },
+        {
+          "event_name": "FOMC decision",
+          "due_date": "2027-01-27T19:00:00Z",
+          "why_matters": "Another hike raises the discount rate on long-duration AI shares; the January 26-27 meeting carries no projections. Calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "if_bull": "The Fed pauses and AI-linked shares re-rate higher.",
+          "if_bear": "Another hike is delivered and the capex trade de-rates further."
+        },
+        {
+          "event_name": "Nvidia fiscal 2027 fourth-quarter results",
+          "due_date": "2027-02-24",
+          "why_matters": "Projected late-February report; Nvidia had not announced the date as of January 1 (last year's Q4 report was February 25). It is the next test of data-center demand after the export bill and the rating cut.",
+          "if_bull": "Data-center revenue beats and capex orders hold.",
+          "if_bear": "Guidance shows orders being deferred and the AI trade de-rates again."
+        }
+      ],
+      "theme_vs_noise": {
+        "persistence": true,
+        "breadth": true,
+        "volume_confirm": false,
+        "falsifiable_catalyst": true,
+        "repricing_logic": true,
+        "score": 4
+      }
+    },
+    {
+      "schema_v": 1,
+      "id": "ca-bank-earnings-momentum",
+      "week": "2026-W53",
+      "title": "Canadian Banks: Still No Margin Relief",
+      "status": "Dead",
+      "status_note": "Dead: ZEB fell 1.04% to C$68.47 on December 31 and is 3.00% lower on the month against a 0.64% gain for the TSX.",
+      "conviction": "Low",
+      "horizon": "Cyclical 3-12m",
+      "created_at": "2026-08-27",
+      "updated_at": "2027-01-01",
+      "data_quality": "production",
+      "summary": "The rate-hike margin thesis still has not paid. ZEB returned -1.11% over one week against -0.81% for the S&P/TSX Composite, -3.00% over one month against +0.64%, and +17.44% in 2026, closing at C$68.47. The Bank of Canada raised its policy rate to 2.75% on December 9, yet the six-bank basket trails the index by 3.64 points over one month. Dead means five dividend raises and two rate hikes have not lifted the group; watch first-quarter results in February.",
+      "chain": [
+        {
+          "when": "Dec 9",
+          "label": "The Bank of Canada raised rates to 2.75%",
+          "detail": "The Bank raised its policy rate 25 basis points; ZEB fell 0.84% while the TSX rose 0.72%."
+        },
+        {
+          "when": "Dec 23",
+          "label": "October GDP rebounded 0.2%",
+          "detail": "Mining rose 3.2% and services fell 0.2%; ZEB rose 0.97% while the TSX rose 0.92%."
+        },
+        {
+          "when": "Dec 31",
+          "label": "The basket still trails the index on the month",
+          "detail": "ZEB closed at C$68.47, 3.00% lower over one month against a 0.64% gain for the TSX."
+        }
+      ],
+      "body_text": "ZEB closed at C$68.47 on December 31, down 1.04%, 1.11% lower over one week against a 0.81% fall for the S&P/TSX Composite, 3.00% lower over one month against a 0.64% gain, and 17.44% higher in 2026.\n\nThe thesis was that Bank of Canada hikes would widen net interest margins. The Bank raised its policy rate 25 basis points to 2.75% on December 9, and November CPI later slowed to 2.4% from 3.1%. October GDP rose 0.2% on December 23. Five of the Big Six raised dividends with fiscal 2026 results. Yet the group still trails the TSX by 3.64 points over one month, and ZEB fell 1.04% on December 31 while the index lost 0.41%.\n\nThe marginal change is a modest growth rebound that has not lifted banks relative to the index. The competing explanation is year-end consolidation after a 17.44% year. So what: the January 27 Bank of Canada decision and first-quarter results in February.",
+      "explainer": "Snapshot uses December 31 Toronto closes at 16:00 ET (21:00 UTC), a full session. ZEB returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns; ZEB pays monthly distributions the price series omits. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; ZEB's December 31 volume was 0.67x, so it fails. The Bank of Canada decision was released at 09:45 ET on December 9 and the policy rate is 2.75% (https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/). November CPI and October GDP are from Statistics Canada daily releases; GDP was released at 08:30 ET on December 23. The next Bank of Canada decision is January 27, 2027 at 09:45 ET, per the Bank's published 2027 schedule.",
+      "performance": {
+        "proxy_ticker": "ZEB.TO",
+        "proxy_price": 68.47,
+        "currency": "CAD",
+        "return_type": "price",
+        "ret_1w": -1.1121,
+        "ret_1m": -3.0033,
+        "ret_ytd": 0,
+        "benchmark_ticker": "^GSPTSE",
+        "benchmark_name": "S&P/TSX Composite",
+        "benchmark_ret_1w": -0.8099,
+        "benchmark_ret_1m": 0.636,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": -0.3022,
+        "excess_1m": -3.6393,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/ZEB.TO?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
+        "benchmark_rationale": "The S&P/TSX Composite is the home-market opportunity cost for a Canadian bank basket."
+      },
+      "series": [
+        {
+          "date": "2026-09-08",
+          "proxy": 100,
+          "benchmark": 100
+        },
+        {
+          "date": "2026-09-09",
+          "proxy": 98.9417,
+          "benchmark": 99.4007
+        },
+        {
+          "date": "2026-09-10",
+          "proxy": 99.2632,
+          "benchmark": 98.2925
+        },
+        {
+          "date": "2026-09-11",
+          "proxy": 99.9062,
+          "benchmark": 98.8218
+        },
+        {
+          "date": "2026-09-14",
+          "proxy": 99.866,
+          "benchmark": 98.8356
+        },
+        {
+          "date": "2026-09-15",
+          "proxy": 99.5847,
+          "benchmark": 98.5023
+        },
+        {
+          "date": "2026-09-16",
+          "proxy": 99.5981,
+          "benchmark": 98.251
+        },
+        {
+          "date": "2026-09-17",
+          "proxy": 100.4153,
+          "benchmark": 99.3112
+        },
+        {
+          "date": "2026-09-18",
+          "proxy": 100.8439,
+          "benchmark": 99.1241
+        },
+        {
+          "date": "2026-09-21",
+          "proxy": 102.4246,
+          "benchmark": 99.6852
+        },
+        {
+          "date": "2026-09-22",
+          "proxy": 101.4735,
+          "benchmark": 100.5883
+        },
+        {
+          "date": "2026-09-23",
+          "proxy": 99.3034,
+          "benchmark": 98.971
+        },
+        {
+          "date": "2026-09-24",
+          "proxy": 99.491,
+          "benchmark": 98.8467
+        },
+        {
+          "date": "2026-09-25",
+          "proxy": 100.7904,
+          "benchmark": 99.108
+        },
+        {
+          "date": "2026-09-28",
+          "proxy": 100.4019,
+          "benchmark": 98.2471
+        },
+        {
+          "date": "2026-09-29",
+          "proxy": 99.5847,
+          "benchmark": 98.1652
+        },
+        {
+          "date": "2026-09-30",
+          "proxy": 98.2183,
+          "benchmark": 97.5439
+        },
+        {
+          "date": "2026-10-01",
+          "proxy": 97.9236,
+          "benchmark": 97.3194
+        },
+        {
+          "date": "2026-10-02",
+          "proxy": 98.3523,
+          "benchmark": 98.2825
+        },
+        {
+          "date": "2026-10-05",
+          "proxy": 97.8433,
+          "benchmark": 98.3266
+        },
+        {
+          "date": "2026-10-06",
+          "proxy": 98.4059,
+          "benchmark": 98.6889
+        },
+        {
+          "date": "2026-10-07",
+          "proxy": 95.7669,
+          "benchmark": 97.0069
+        },
+        {
+          "date": "2026-10-08",
+          "proxy": 95.1641,
+          "benchmark": 97.2934
+        },
+        {
+          "date": "2026-10-09",
+          "proxy": 96.5439,
+          "benchmark": 98.7307
+        },
+        {
+          "date": "2026-10-13",
+          "proxy": 98.1916,
+          "benchmark": 99.6149
+        },
+        {
+          "date": "2026-10-14",
+          "proxy": 97.6289,
+          "benchmark": 98.509
+        },
+        {
+          "date": "2026-10-15",
+          "proxy": 98.9149,
+          "benchmark": 100.0388
+        },
+        {
+          "date": "2026-10-16",
+          "proxy": 99.0087,
+          "benchmark": 100.1481
+        },
+        {
+          "date": "2026-10-19",
+          "proxy": 98.2987,
+          "benchmark": 99.4616
+        },
+        {
+          "date": "2026-10-20",
+          "proxy": 99.1025,
+          "benchmark": 99.9582
+        },
+        {
+          "date": "2026-10-21",
+          "proxy": 100.777,
+          "benchmark": 100.5589
+        },
+        {
+          "date": "2026-10-22",
+          "proxy": 100.4956,
+          "benchmark": 99.5859
+        },
+        {
+          "date": "2026-10-23",
+          "proxy": 99.7991,
+          "benchmark": 99.0729
+        },
+        {
+          "date": "2026-10-26",
+          "proxy": 100.8171,
+          "benchmark": 99.5047
+        },
+        {
+          "date": "2026-10-27",
+          "proxy": 101.6745,
+          "benchmark": 100.134
+        },
+        {
+          "date": "2026-10-28",
+          "proxy": 102.1701,
+          "benchmark": 100.3931
+        },
+        {
+          "date": "2026-10-29",
+          "proxy": 102.7997,
+          "benchmark": 100.3485
+        },
+        {
+          "date": "2026-10-30",
+          "proxy": 100.9109,
+          "benchmark": 98.6073
+        },
+        {
+          "date": "2026-11-02",
+          "proxy": 101.9424,
+          "benchmark": 99.1086
+        },
+        {
+          "date": "2026-11-03",
+          "proxy": 101.4334,
+          "benchmark": 98.3645
+        },
+        {
+          "date": "2026-11-04",
+          "proxy": 104.1393,
+          "benchmark": 100.6043
+        },
+        {
+          "date": "2026-11-05",
+          "proxy": 100.9511,
+          "benchmark": 98.5666
+        },
+        {
+          "date": "2026-11-06",
+          "proxy": 101.152,
+          "benchmark": 99.0754
+        },
+        {
+          "date": "2026-11-09",
+          "proxy": 102.6658,
+          "benchmark": 100.8947
+        },
+        {
+          "date": "2026-11-10",
+          "proxy": 102.2907,
+          "benchmark": 100.1312
+        },
+        {
+          "date": "2026-11-11",
+          "proxy": 103.282,
+          "benchmark": 100.7989
+        },
+        {
+          "date": "2026-11-12",
+          "proxy": 102.9069,
+          "benchmark": 100.039
+        },
+        {
+          "date": "2026-11-13",
+          "proxy": 102.7863,
+          "benchmark": 99.9524
+        },
+        {
+          "date": "2026-11-16",
+          "proxy": 101.2726,
+          "benchmark": 98.8899
+        },
+        {
+          "date": "2026-11-17",
+          "proxy": 99.5579,
+          "benchmark": 97.7638
+        },
+        {
+          "date": "2026-11-18",
+          "proxy": 96.8922,
+          "benchmark": 95.723
+        },
+        {
+          "date": "2026-11-19",
+          "proxy": 95.9143,
+          "benchmark": 94.202
+        },
+        {
+          "date": "2026-11-20",
+          "proxy": 93.4762,
+          "benchmark": 91.88
+        },
+        {
+          "date": "2026-11-23",
+          "proxy": 95.9544,
+          "benchmark": 94.3499
+        },
+        {
+          "date": "2026-11-24",
+          "proxy": 95.3382,
+          "benchmark": 94.0182
+        },
+        {
+          "date": "2026-11-25",
+          "proxy": 94.7086,
+          "benchmark": 94.6209
+        },
+        {
+          "date": "2026-11-26",
+          "proxy": 94.9498,
+          "benchmark": 95.3044
+        },
+        {
+          "date": "2026-11-27",
+          "proxy": 94.4273,
+          "benchmark": 96.4477
+        },
+        {
+          "date": "2026-11-30",
+          "proxy": 94.5613,
+          "benchmark": 96.7547
+        },
+        {
+          "date": "2026-12-01",
+          "proxy": 93.5298,
+          "benchmark": 96.8682
+        },
+        {
+          "date": "2026-12-02",
+          "proxy": 95.0301,
+          "benchmark": 98.0207
+        },
+        {
+          "date": "2026-12-03",
+          "proxy": 94.9364,
+          "benchmark": 98.1964
+        },
+        {
+          "date": "2026-12-04",
+          "proxy": 95.1775,
+          "benchmark": 98.161
+        },
+        {
+          "date": "2026-12-07",
+          "proxy": 94.9498,
+          "benchmark": 97.7161
+        },
+        {
+          "date": "2026-12-08",
+          "proxy": 95.633,
+          "benchmark": 98.0677
+        },
+        {
+          "date": "2026-12-09",
+          "proxy": 94.8292,
+          "benchmark": 98.7711
+        },
+        {
+          "date": "2026-12-10",
+          "proxy": 93.0743,
+          "benchmark": 96.4638
+        },
+        {
+          "date": "2026-12-11",
+          "proxy": 92.0563,
+          "benchmark": 96.0936
+        },
+        {
+          "date": "2026-12-14",
+          "proxy": 90.355,
+          "benchmark": 95.2133
+        },
+        {
+          "date": "2026-12-15",
+          "proxy": 89.9531,
+          "benchmark": 94.7341
+        },
+        {
+          "date": "2026-12-16",
+          "proxy": 90.2344,
+          "benchmark": 94.79
+        },
+        {
+          "date": "2026-12-17",
+          "proxy": 90.8908,
+          "benchmark": 95.5901
+        },
+        {
+          "date": "2026-12-18",
+          "proxy": 91.2659,
+          "benchmark": 96.2799
+        },
+        {
+          "date": "2026-12-21",
+          "proxy": 91.2391,
+          "benchmark": 96.7708
+        },
+        {
+          "date": "2026-12-22",
+          "proxy": 91.4401,
+          "benchmark": 96.7586
+        },
+        {
+          "date": "2026-12-23",
+          "proxy": 92.3242,
+          "benchmark": 97.6516
+        },
+        {
+          "date": "2026-12-24",
+          "proxy": 92.7528,
+          "benchmark": 98.1652
+        },
+        {
+          "date": "2026-12-29",
+          "proxy": 93.1547,
+          "benchmark": 98.367
+        },
+        {
+          "date": "2026-12-30",
+          "proxy": 92.6859,
+          "benchmark": 97.7737
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 91.7214,
+          "benchmark": 97.3701
+        }
+      ],
+      "proxies": [
+        {
+          "ticker": "ZEB.TO",
+          "name": "BMO Equal Weight Banks Index ETF",
+          "type": "ETF",
+          "region": "Canada",
+          "expense": "0.28% management expense ratio (BMO Global Asset Management; unchanged from the approved W44 bundle)",
+          "liquidity_note": "December 31 volume 1.0 million shares, 0.67x its prior 20-session mean; the main TSX-listed bank basket.",
+          "why_represents": "Holds the Big Six Canadian banks in equal weight, the group whose margins and credit the thesis tracks.",
+          "tracking_gap": "Equal weighting differs from the cap-weighted TSX financials; it excludes insurers and asset managers, and its price return omits dividends. Issuer: https://www.bmo.com/gam/ca/en/investor/etf/zeb"
+        }
+      ],
+      "events": [
+        {
+          "event_time_utc": "2026-12-09T14:45:00Z",
+          "title": "The Bank of Canada raised its policy rate 25 basis points to 2.75% on December 9; ZEB fell 0.84% while the S&P/TSX Composite rose 0.72%.",
+          "source": "Bank of Canada policy rate announcement (December 9, 2026, 09:45 ET); Yahoo Finance closes",
+          "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+          "type": "policy",
+          "proxy_ret": -0.8405,
+          "benchmark_ret": 0.7173,
+          "return_window": "event-day (2026-12-08 to 2026-12-09 completed common-session closes; decision at 09:45 ET)"
+        },
+        {
+          "event_time_utc": "2026-12-23T13:30:00Z",
+          "title": "October GDP rose 0.2% after a 0.3% contraction, led by a 3.2% jump in mining and oil extraction; ZEB rose 0.97% and the TSX 0.92%.",
+          "source": "Statistics Canada, Gross domestic product by industry, October 2026 (08:30 ET)",
+          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm",
+          "type": "macro",
+          "proxy_ret": 0.9669,
+          "benchmark_ret": 0.923,
+          "return_window": "event-day (2026-12-22 to 2026-12-23 completed common-session closes; release at 08:30 ET)"
+        },
+        {
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "ZEB fell 1.04% to C$68.47 while the S&P/TSX Composite fell 0.41%; the basket is 3.00% lower on the month against a 0.64% gain for the index.",
+          "source": "Yahoo Finance closing observation (proxy and benchmark histories captured)",
+          "url": "https://finance.yahoo.com/quote/ZEB.TO/",
+          "type": "macro",
+          "proxy_ret": -1.0406,
+          "benchmark_ret": -0.4128,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes)"
+        }
+      ],
+      "depends_on": [
+        {
+          "event_name": "Bank of Canada policy decision",
+          "due_date": "2027-01-27T14:45:00Z",
+          "why_matters": "The first decision after October GDP rebounded 0.2% and November CPI slowed to 2.4%, with a Monetary Policy Report; the Bank's 2027 schedule lists January 27 at 9:45 a.m. ET. Schedule: https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications",
+          "if_bull": "The Bank signals 2.75% is the peak and bank shares find a floor.",
+          "if_bear": "Another hike is signalled and the group makes a new low."
+        },
+        {
+          "event_name": "Big Six fiscal 2027 first-quarter results",
+          "due_date": "2027-02-23",
+          "why_matters": "Expected late February: Scotiabank February 23, BMO and National February 24, TD and CIBC February 25 (dates from prior-year reporting patterns, issuer calendars not yet published).",
+          "if_bull": "Provisions stay low and the group outperforms the TSX.",
+          "if_bear": "Provisions rise and the underperformance extends."
+        }
+      ],
+      "theme_vs_noise": {
+        "persistence": true,
+        "breadth": true,
+        "volume_confirm": false,
+        "falsifiable_catalyst": true,
+        "repricing_logic": false,
+        "score": 3
+      }
+    },
+    {
+      "schema_v": 1,
+      "id": "crypto-quantum-unwind",
+      "week": "2026-W53",
+      "title": "Crypto: Bitcoin Ends 2026 Down 44%",
+      "status": "Continuing",
+      "status_note": "Continuing: IBIT rose 2.05% to $27.86 on December 31 but is 15.37% lower on the month; bitcoin slid to $47,200 on Jan 1.",
+      "conviction": "Med",
+      "horizon": "Tactical 2-8w",
+      "created_at": "2026-12-08",
+      "updated_at": "2027-01-01",
+      "data_quality": "production",
+      "summary": "Bitcoin's year ended deep in the red. IBIT returned -0.85% over one week against -2.22% for the S&P 500, -15.37% over one month and -43.89% in 2026, closing at $27.86. Bitcoin closed 2026 at $49,323 after a late squeeze on December 30; US spot bitcoin ETFs recorded their first annual net outflows, $7.29 billion. On January 1, after the cutoff and after US strikes on Iran, bitcoin fell about 4% to roughly $47,200. Continuing means the drawdown still dominates; watch whether $47,000 holds and the January 13 CPI.",
+      "chain": [
+        {
+          "when": "Dec 3",
+          "label": "The quantum warning hit crypto",
+          "detail": "Bitcoin slid 12% as the NSA and technology companies urged a post-quantum shift; IBIT fell 12.01%."
+        },
+        {
+          "when": "Dec 9",
+          "label": "The Fed raised rates and projected 4.6% for 2027",
+          "detail": "The median projection put the funds rate at 4.6% at the end of 2027; IBIT still rose 5.66%."
+        },
+        {
+          "when": "Dec 22",
+          "label": "Quantum notes sparked a relief rally",
+          "detail": "Anthropic published cryptography notes; bitcoin rose about 6% and IBIT gained 5.22%."
+        },
+        {
+          "when": "Dec 30",
+          "label": "A late squeeze lifted bitcoin 3.96%",
+          "detail": "Bitcoin closed at $49,938 after a late squeeze; IBIT added just 0.70% in the session."
+        },
+        {
+          "when": "Jan 1",
+          "label": "Iran strikes knocked bitcoin to about $47,200",
+          "detail": "Bitcoin fell about 4% after President Trump announced US strikes on Iran; markets were closed for New Year's Day."
+        }
+      ],
+      "body_text": "IBIT closed at $27.86 on December 31, up 2.05%, 0.85% lower over one week against a 2.22% fall for the S&P 500, 15.37% lower over one month and 43.89% lower in 2026.\n\nBitcoin closed 2026 at $49,323, down 1.23% on December 31 and 43.6% for the year. On December 30 it had jumped 3.96% to $49,938 in a late squeeze after the US close that liquidated about $32.3 million of shorts; IBIT added 0.70% that session and 2.05% on December 31. US spot bitcoin ETFs recorded $7.29 billion of net outflows in 2026, their first annual withdrawals, with $155.9 million returning in the final week. On January 1, after the cutoff, bitcoin fell about 4% to roughly $47,200 as President Trump announced US strikes on Iran.\n\nThe prior expectation was that ETF demand would cushion drawdowns. The marginal change is that the year's outflows confirm the opposite. The competing explanation is a thin-holiday squeeze. So what: watch whether $47,000 holds and the January 13 CPI.",
+      "explainer": "Snapshot uses December 31 US closes (21:00 UTC). IBIT returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; IBIT's December 31 volume was 0.73x, so it fails. IBIT's 16:00 ET close and bitcoin's 24-hour price are stamped at different times: the Yahoo BTC-USD daily close was $49,323 on December 31 and the December 30 row was restated to $49,938 from an evening quote near $51,374. The 2026 ETF outflow and the $155.9 million final-week inflow are Cointelegraph calculations from Farside data (January 1). The January 1 slide to about $47,200 is from CoinGecko and Binance quotes reported by Bloomingbit and BSC News; President Trump's strike statement came at about 6:18 p.m. ET.",
+      "performance": {
+        "proxy_ticker": "IBIT",
+        "proxy_price": 27.86,
+        "currency": "USD",
+        "return_type": "price",
+        "ret_1w": -0.8541,
+        "ret_1m": -15.3706,
+        "ret_ytd": 0,
+        "benchmark_ticker": "^GSPC",
+        "benchmark_name": "S&P 500",
+        "benchmark_ret_1w": -2.2248,
+        "benchmark_ret_1m": -1.0772,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": 1.3707,
+        "excess_1m": -14.2934,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/IBIT?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
+        "benchmark_rationale": "The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return."
+      },
+      "series": [
+        {
+          "date": "2026-09-08",
+          "proxy": 100,
+          "benchmark": 100
+        },
+        {
+          "date": "2026-09-09",
+          "proxy": 99.7747,
+          "benchmark": 99.5157
+        },
+        {
+          "date": "2026-09-10",
+          "proxy": 98.4005,
+          "benchmark": 98.9337
+        },
+        {
+          "date": "2026-09-11",
+          "proxy": 98.6033,
+          "benchmark": 99.7845
+        },
+        {
+          "date": "2026-09-14",
+          "proxy": 100.7885,
+          "benchmark": 99.3023
+        },
+        {
+          "date": "2026-09-15",
+          "proxy": 97.1165,
+          "benchmark": 98.8559
+        },
+        {
+          "date": "2026-09-16",
+          "proxy": 96.9588,
+          "benchmark": 98.4139
+        },
+        {
+          "date": "2026-09-17",
+          "proxy": 97.5445,
+          "benchmark": 99.534
+        },
+        {
+          "date": "2026-09-18",
+          "proxy": 103.672,
+          "benchmark": 99.7
+        },
+        {
+          "date": "2026-09-21",
+          "proxy": 110.4077,
+          "benchmark": 101.1882
+        },
+        {
+          "date": "2026-09-22",
+          "proxy": 110.0023,
+          "benchmark": 101.1875
+        },
+        {
+          "date": "2026-09-23",
+          "proxy": 107.8621,
+          "benchmark": 100.4237
+        },
+        {
+          "date": "2026-09-24",
+          "proxy": 107.7044,
+          "benchmark": 100.3989
+        },
+        {
+          "date": "2026-09-25",
+          "proxy": 107.1638,
+          "benchmark": 100.9108
+        },
+        {
+          "date": "2026-09-28",
+          "proxy": 106.3528,
+          "benchmark": 100.1325
+        },
+        {
+          "date": "2026-09-29",
+          "proxy": 106.6231,
+          "benchmark": 99.9651
+        },
+        {
+          "date": "2026-09-30",
+          "proxy": 106.6456,
+          "benchmark": 99.7136
+        },
+        {
+          "date": "2026-10-01",
+          "proxy": 108.0424,
+          "benchmark": 99.9079
+        },
+        {
+          "date": "2026-10-02",
+          "proxy": 107.5242,
+          "benchmark": 100.6412
+        },
+        {
+          "date": "2026-10-05",
+          "proxy": 109.394,
+          "benchmark": 101.3088
+        },
+        {
+          "date": "2026-10-06",
+          "proxy": 109.2363,
+          "benchmark": 101.895
+        },
+        {
+          "date": "2026-10-07",
+          "proxy": 106.3528,
+          "benchmark": 101.6713
+        },
+        {
+          "date": "2026-10-08",
+          "proxy": 104.2127,
+          "benchmark": 101.1968
+        },
+        {
+          "date": "2026-10-09",
+          "proxy": 104.866,
+          "benchmark": 101.7987
+        },
+        {
+          "date": "2026-10-12",
+          "proxy": 105.5643,
+          "benchmark": 101.7426
+        },
+        {
+          "date": "2026-10-13",
+          "proxy": 106.1726,
+          "benchmark": 101.7193
+        },
+        {
+          "date": "2026-10-14",
+          "proxy": 104.1676,
+          "benchmark": 100.5919
+        },
+        {
+          "date": "2026-10-15",
+          "proxy": 104.9561,
+          "benchmark": 100.9193
+        },
+        {
+          "date": "2026-10-16",
+          "proxy": 103.9649,
+          "benchmark": 99.8165
+        },
+        {
+          "date": "2026-10-19",
+          "proxy": 104.3028,
+          "benchmark": 100.2243
+        },
+        {
+          "date": "2026-10-20",
+          "proxy": 105.2264,
+          "benchmark": 100.5089
+        },
+        {
+          "date": "2026-10-21",
+          "proxy": 107.772,
+          "benchmark": 101.0901
+        },
+        {
+          "date": "2026-10-22",
+          "proxy": 103.7621,
+          "benchmark": 99.8685
+        },
+        {
+          "date": "2026-10-23",
+          "proxy": 103.5368,
+          "benchmark": 99.3505
+        },
+        {
+          "date": "2026-10-26",
+          "proxy": 101.8698,
+          "benchmark": 100.0424
+        },
+        {
+          "date": "2026-10-27",
+          "proxy": 102.9511,
+          "benchmark": 100.6396
+        },
+        {
+          "date": "2026-10-28",
+          "proxy": 103.9423,
+          "benchmark": 100.9182
+        },
+        {
+          "date": "2026-10-29",
+          "proxy": 102.9736,
+          "benchmark": 100.6108
+        },
+        {
+          "date": "2026-10-30",
+          "proxy": 97.6797,
+          "benchmark": 98.7822
+        },
+        {
+          "date": "2026-11-02",
+          "proxy": 97.6571,
+          "benchmark": 98.2782
+        },
+        {
+          "date": "2026-11-03",
+          "proxy": 99.2341,
+          "benchmark": 98.6369
+        },
+        {
+          "date": "2026-11-04",
+          "proxy": 102.1176,
+          "benchmark": 100.1968
+        },
+        {
+          "date": "2026-11-05",
+          "proxy": 96.9362,
+          "benchmark": 95.8326
+        },
+        {
+          "date": "2026-11-06",
+          "proxy": 96.5983,
+          "benchmark": 96.134
+        },
+        {
+          "date": "2026-11-09",
+          "proxy": 95.3368,
+          "benchmark": 98.3895
+        },
+        {
+          "date": "2026-11-10",
+          "proxy": 93.895,
+          "benchmark": 98.0115
+        },
+        {
+          "date": "2026-11-11",
+          "proxy": 95.1566,
+          "benchmark": 99.2945
+        },
+        {
+          "date": "2026-11-12",
+          "proxy": 90.9214,
+          "benchmark": 98.9429
+        },
+        {
+          "date": "2026-11-13",
+          "proxy": 87.7225,
+          "benchmark": 98.5424
+        },
+        {
+          "date": "2026-11-16",
+          "proxy": 82.879,
+          "benchmark": 96.6517
+        },
+        {
+          "date": "2026-11-17",
+          "proxy": 81.4147,
+          "benchmark": 95.6605
+        },
+        {
+          "date": "2026-11-18",
+          "proxy": 79.6576,
+          "benchmark": 95.4403
+        },
+        {
+          "date": "2026-11-19",
+          "proxy": 79.0268,
+          "benchmark": 93.5142
+        },
+        {
+          "date": "2026-11-20",
+          "proxy": 74.3861,
+          "benchmark": 90.055
+        },
+        {
+          "date": "2026-11-23",
+          "proxy": 77.9905,
+          "benchmark": 94.3136
+        },
+        {
+          "date": "2026-11-24",
+          "proxy": 76.0532,
+          "benchmark": 93.8434
+        },
+        {
+          "date": "2026-11-25",
+          "proxy": 76.7515,
+          "benchmark": 93.6048
+        },
+        {
+          "date": "2026-11-27",
+          "proxy": 76.2784,
+          "benchmark": 95.0996
+        },
+        {
+          "date": "2026-11-30",
+          "proxy": 74.1608,
+          "benchmark": 95.7153
+        },
+        {
+          "date": "2026-12-01",
+          "proxy": 77.0218,
+          "benchmark": 96.4903
+        },
+        {
+          "date": "2026-12-02",
+          "proxy": 75.9631,
+          "benchmark": 96.452
+        },
+        {
+          "date": "2026-12-03",
+          "proxy": 66.8394,
+          "benchmark": 96.5135
+        },
+        {
+          "date": "2026-12-04",
+          "proxy": 62.0635,
+          "benchmark": 95.0942
+        },
+        {
+          "date": "2026-12-07",
+          "proxy": 60.7344,
+          "benchmark": 94.1229
+        },
+        {
+          "date": "2026-12-08",
+          "proxy": 60.4866,
+          "benchmark": 94.573
+        },
+        {
+          "date": "2026-12-09",
+          "proxy": 63.9108,
+          "benchmark": 94.5859
+        },
+        {
+          "date": "2026-12-10",
+          "proxy": 60.2726,
+          "benchmark": 91.8297
+        },
+        {
+          "date": "2026-12-11",
+          "proxy": 59.2025,
+          "benchmark": 92.0851
+        },
+        {
+          "date": "2026-12-14",
+          "proxy": 59.2476,
+          "benchmark": 91.0219
+        },
+        {
+          "date": "2026-12-15",
+          "proxy": 57.8283,
+          "benchmark": 89.8344
+        },
+        {
+          "date": "2026-12-16",
+          "proxy": 55.7783,
+          "benchmark": 90.885
+        },
+        {
+          "date": "2026-12-17",
+          "proxy": 58.6844,
+          "benchmark": 93.7849
+        },
+        {
+          "date": "2026-12-18",
+          "proxy": 58.1663,
+          "benchmark": 95.1497
+        },
+        {
+          "date": "2026-12-21",
+          "proxy": 56.9272,
+          "benchmark": 95.773
+        },
+        {
+          "date": "2026-12-22",
+          "proxy": 59.9009,
+          "benchmark": 95.3678
+        },
+        {
+          "date": "2026-12-23",
+          "proxy": 60.0811,
+          "benchmark": 96.1546
+        },
+        {
+          "date": "2026-12-24",
+          "proxy": 63.3025,
+          "benchmark": 96.8386
+        },
+        {
+          "date": "2026-12-28",
+          "proxy": 61.9959,
+          "benchmark": 96.6828
+        },
+        {
+          "date": "2026-12-29",
+          "proxy": 61.0723,
+          "benchmark": 96.3495
+        },
+        {
+          "date": "2026-12-30",
+          "proxy": 61.5003,
+          "benchmark": 95.5421
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 62.7619,
+          "benchmark": 94.6842
+        }
+      ],
+      "proxies": [
+        {
+          "ticker": "IBIT",
+          "name": "iShares Bitcoin Trust ETF",
+          "type": "ETF",
+          "region": "US",
+          "expense": "0.25% sponsor fee (iShares; prospectus, checked 2026-12-18)",
+          "liquidity_note": "December 31 volume 60.1 million shares, 0.73x its prior 20-session mean; the largest US spot bitcoin ETF.",
+          "why_represents": "Holds spot bitcoin, so it tracks the asset whose drawdown the theme describes without futures roll.",
+          "tracking_gap": "It trades on US hours while bitcoin trades around the clock, so an overnight move in bitcoin reaches the fund at the next open, and the fund can trade at a premium or discount to net asset value. Issuer: https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf"
+        }
+      ],
+      "events": [
+        {
+          "event_time_utc": "2026-12-03T10:19:00Z",
+          "title": "Bitcoin slid 12% as the NSA and technology companies urged a faster move to post-quantum cryptography; IBIT fell 12.01% and $2 billion was liquidated.",
+          "source": "CNBC (published 05:19 ET; NSA/CISA statement and company letter)",
+          "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+          "type": "geopolitics",
+          "proxy_ret": -12.0107,
+          "benchmark_ret": 0.0638,
+          "return_window": "event-day (2026-12-02 to 2026-12-03 completed common-session closes; report published before the open)"
+        },
+        {
+          "event_time_utc": "2026-12-09T19:00:00Z",
+          "title": "The Fed raised rates a quarter point; bitcoin had reached $50,420 before the decision and IBIT rose 5.66% that session.",
+          "source": "Federal Reserve FOMC statement (14:00 ET) and Yahoo Finance closes",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "type": "policy",
+          "proxy_ret": 5.6611,
+          "benchmark_ret": 0.0136,
+          "return_window": "event-day (2026-12-08 to 2026-12-09 completed common-session closes; decision at 14:00 ET)"
+        },
+        {
+          "event_time_utc": "2026-12-22T18:49:00Z",
+          "title": "Anthropic published 222 Claude-authored cryptography notes, including a review of Bitcoin's proposed post-quantum upgrade; bitcoin rose about 6% and IBIT rose 5.22%.",
+          "source": "Anthropic crypto-notes repository (initial release commit 1:49 p.m. ET, December 22, 2026); Bitcoin Magazine report; Yahoo Finance closes",
+          "url": "https://github.com/anthropics/crypto-notes",
+          "type": "geopolitics",
+          "proxy_ret": 5.2236,
+          "benchmark_ret": -0.423,
+          "return_window": "event-day (2026-12-21 to 2026-12-22 completed common-session closes; repository published at 1:49 p.m. ET)"
+        },
+        {
+          "event_time_utc": "2026-12-29T21:00:00Z",
+          "title": "Bitcoin slipped to about $48,033 as Treasury yields rose; IBIT fell 1.49% while the S&P 500 lost 0.34%.",
+          "source": "Market close report (December 29, 2026); Yahoo Finance closes",
+          "url": "https://ndaq.com/market-close-tuesday-december-29-2026-dow-50455-94-sp-500-7393-40-nasdaq-24936-33",
+          "type": "macro",
+          "proxy_ret": -1.4898,
+          "benchmark_ret": -0.3447,
+          "return_window": "event-day (2026-12-28 to 2026-12-29 completed common-session closes)"
+        },
+        {
+          "event_time_utc": "2026-12-30T21:00:00Z",
+          "title": "Bitcoin rose 3.96% to $49,938 in a late squeeze after the US close; IBIT rose 0.70% in the session and the S&P 500 fell 0.84%.",
+          "source": "Bitcoin Magazine (December 30, 2026); BBN Times citing SoSoValue; Yahoo Finance closes",
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+          "type": "macro",
+          "proxy_ret": 0.7008,
+          "benchmark_ret": -0.838,
+          "return_window": "event-day (2026-12-29 to 2026-12-30 completed common-session closes; bitcoin's move came after the US cash close)"
+        },
+        {
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "IBIT rose 2.05% to $27.86 while the S&P 500 fell 0.90%; bitcoin closed 2026 at $49,323, down 43.6% for the year.",
+          "source": "Yahoo Finance closes (December 31, 2026); Cointelegraph (January 1, 2027)",
+          "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+          "type": "macro",
+          "proxy_ret": 2.0513,
+          "benchmark_ret": -0.8979,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes)"
+        }
+      ],
+      "depends_on": [
+        {
+          "event_name": "US CPI, December",
+          "due_date": "2027-01-13T13:30:00Z",
+          "why_matters": "The next inflation print sets the rate path that has driven the unwind; BLS schedule: https://www.bls.gov/schedule/news_release/cpi.htm",
+          "if_bull": "Core CPI cools and bitcoin holds above $50,000.",
+          "if_bear": "Core CPI stays near 3% and bitcoin makes a new low."
+        },
+        {
+          "event_name": "FOMC decision",
+          "due_date": "2027-01-27T19:00:00Z",
+          "why_matters": "The January decision tests the 4.6% 2027 path that knocked crypto back; no projections are scheduled at this meeting. Calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "if_bull": "The Fed signals a pause and crypto rallies.",
+          "if_bear": "Another hike is priced and the drawdown extends."
+        },
+        {
+          "event_name": "First US session after the January 1 strikes",
+          "due_date": "2027-01-04T14:30:00Z",
+          "why_matters": "Crypto trades through the holiday; the first full session after the US strikes on Iran is the first chance for ETF flows to react.",
+          "if_bull": "IBIT holds $27 and bitcoin stays above $47,000.",
+          "if_bear": "Bitcoin breaks $45,000 and ETF outflows resume."
+        }
+      ],
+      "theme_vs_noise": {
+        "persistence": true,
+        "breadth": true,
+        "volume_confirm": false,
+        "falsifiable_catalyst": true,
+        "repricing_logic": true,
+        "score": 4
+      }
+    },
+    {
+      "schema_v": 1,
+      "id": "cyber-ai-defense-spend",
+      "week": "2026-W53",
+      "title": "Cyber: Gemini Breach Caps a 72% Year",
+      "status": "Continuing",
+      "status_note": "Continuing: CIBR fell 1.23% to $122.77 on December 31 as cyber names took profits; volume faded to 1.04x average.",
+      "conviction": "Med",
+      "horizon": "Tactical 2-8w",
+      "created_at": "2026-12-18",
+      "updated_at": "2027-01-01",
+      "data_quality": "production",
+      "summary": "Cybersecurity stocks closed a record year with a pause. CIBR returned +2.99% over one week against -2.22% for the S&P 500, +21.31% over one month and +71.83% in 2026, closing at $122.77. The fund rose 3.03% on December 30 to a record $124.30 after Alphabet's Gemini breach, then fell 1.23% on December 31 as traders took profits and volume faded to 1.04 times average; Datadog dropped about 4% on a reported hack. Continuing means attacks on AI keep forcing budgets higher; watch Palo Alto's February results.",
+      "chain": [
+        {
+          "when": "Dec 24",
+          "label": "The group closed at records before Christmas",
+          "detail": "CIBR rose 0.84% to a record $119.20 while the S&P 500 gained 0.71%."
+        },
+        {
+          "when": "Dec 29",
+          "label": "Google disclosed stolen Gemini model code",
+          "detail": "An intruder copied code from two Gemini 4 models; CIBR rose 1.35% and the S&P 500 fell 0.34%."
+        },
+        {
+          "when": "Dec 30",
+          "label": "Security stocks rallied on 1.86x average volume",
+          "detail": "CIBR rose 3.03% to a record $124.30; CrowdStrike, Palo Alto and Fortinet each gained about 3%."
+        },
+        {
+          "when": "Dec 31",
+          "label": "The rally paused and volume faded",
+          "detail": "CIBR fell 1.23% on 1.04x average volume and Palo Alto 1.67%; the S&P 500 lost 0.90%."
+        }
+      ],
+      "body_text": "CIBR closed at $122.77 on December 31, down 1.23%, 2.99% higher over one week against a 2.22% fall for the S&P 500, 21.31% higher over one month and 71.83% higher in 2026.\n\nThe trigger was a new AI security breach. Alphabet disclosed on December 29 that an intruder used an employee credential to enter a cloud testing environment and copy code from two Gemini 4 models, Hydrogen and Carbon; the intrusion happened on December 24 and 25. CIBR rose 1.35% on December 29 and 3.03% on December 30 to a record $124.30 on 6.2 million shares, 1.86 times its prior 20-session average volume. On December 31 the group paused: CIBR fell 1.23%, Palo Alto Networks 1.67% and Okta 2.00% while the S&P 500 fell 0.90%, and Datadog dropped about 4% after a report that it had been hacked.\n\nThe prior expectation was steady, discretionary security budgets. The marginal change is that AI-era attacks now force emergency spending. The competing explanation is that the December 30 spike was momentum buying. So what: watch Palo Alto's February results and CrowdStrike's March results.",
+      "explainer": "Snapshot uses December 31 US closes (21:00 UTC). CIBR returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; CIBR's December 31 volume was 1.04x, so it fails this edition (December 30 was 1.86x). Record close: $124.30 on December 30. The Gemini disclosure is from Alphabet's December 29 blog post and 8-K, reported by CBS News and NBC News; the intrusion occurred December 24-25. The December 31 cyber moves and the Datadog report are from CNBC's December 31 market blog.",
+      "performance": {
+        "proxy_ticker": "CIBR",
+        "proxy_price": 122.77,
+        "currency": "USD",
+        "return_type": "price",
+        "ret_1w": 2.995,
+        "ret_1m": 21.3142,
+        "ret_ytd": 0,
+        "benchmark_ticker": "^GSPC",
+        "benchmark_name": "S&P 500",
+        "benchmark_ret_1w": -2.2248,
+        "benchmark_ret_1m": -1.0772,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": 5.2198,
+        "excess_1m": 22.3914,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/CIBR?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
+        "benchmark_rationale": "The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return."
+      },
+      "series": [
+        {
+          "date": "2026-09-08",
+          "proxy": 100,
+          "benchmark": 100
+        },
+        {
+          "date": "2026-09-09",
+          "proxy": 100.4999,
+          "benchmark": 99.5157
+        },
+        {
+          "date": "2026-09-10",
+          "proxy": 100.1596,
+          "benchmark": 98.9337
+        },
+        {
+          "date": "2026-09-11",
+          "proxy": 100.4148,
+          "benchmark": 99.7845
+        },
+        {
+          "date": "2026-09-14",
+          "proxy": 106.4248,
+          "benchmark": 99.3023
+        },
+        {
+          "date": "2026-09-15",
+          "proxy": 107.4354,
+          "benchmark": 98.8559
+        },
+        {
+          "date": "2026-09-16",
+          "proxy": 106.6908,
+          "benchmark": 98.4139
+        },
+        {
+          "date": "2026-09-17",
+          "proxy": 108.1374,
+          "benchmark": 99.534
+        },
+        {
+          "date": "2026-09-18",
+          "proxy": 106.2334,
+          "benchmark": 99.7
+        },
+        {
+          "date": "2026-09-21",
+          "proxy": 109.6585,
+          "benchmark": 101.1882
+        },
+        {
+          "date": "2026-09-22",
+          "proxy": 109.1107,
+          "benchmark": 101.1875
+        },
+        {
+          "date": "2026-09-23",
+          "proxy": 110.6372,
+          "benchmark": 100.4237
+        },
+        {
+          "date": "2026-09-24",
+          "proxy": 109.7649,
+          "benchmark": 100.3989
+        },
+        {
+          "date": "2026-09-25",
+          "proxy": 107.3822,
+          "benchmark": 100.9108
+        },
+        {
+          "date": "2026-09-28",
+          "proxy": 108.1481,
+          "benchmark": 100.1325
+        },
+        {
+          "date": "2026-09-29",
+          "proxy": 108.4672,
+          "benchmark": 99.9651
+        },
+        {
+          "date": "2026-09-30",
+          "proxy": 109.6585,
+          "benchmark": 99.7136
+        },
+        {
+          "date": "2026-10-01",
+          "proxy": 110.3925,
+          "benchmark": 99.9079
+        },
+        {
+          "date": "2026-10-02",
+          "proxy": 111.3711,
+          "benchmark": 100.6412
+        },
+        {
+          "date": "2026-10-05",
+          "proxy": 112.7646,
+          "benchmark": 101.3088
+        },
+        {
+          "date": "2026-10-06",
+          "proxy": 115.0197,
+          "benchmark": 101.895
+        },
+        {
+          "date": "2026-10-07",
+          "proxy": 113.3603,
+          "benchmark": 101.6713
+        },
+        {
+          "date": "2026-10-08",
+          "proxy": 112.9667,
+          "benchmark": 101.1968
+        },
+        {
+          "date": "2026-10-09",
+          "proxy": 117.0088,
+          "benchmark": 101.7987
+        },
+        {
+          "date": "2026-10-12",
+          "proxy": 114.6687,
+          "benchmark": 101.7426
+        },
+        {
+          "date": "2026-10-13",
+          "proxy": 114.3176,
+          "benchmark": 101.7193
+        },
+        {
+          "date": "2026-10-14",
+          "proxy": 110.35,
+          "benchmark": 100.5919
+        },
+        {
+          "date": "2026-10-15",
+          "proxy": 110.1266,
+          "benchmark": 100.9193
+        },
+        {
+          "date": "2026-10-16",
+          "proxy": 105.1165,
+          "benchmark": 99.8165
+        },
+        {
+          "date": "2026-10-19",
+          "proxy": 106.2866,
+          "benchmark": 100.2243
+        },
+        {
+          "date": "2026-10-20",
+          "proxy": 106.7971,
+          "benchmark": 100.5089
+        },
+        {
+          "date": "2026-10-21",
+          "proxy": 109.7011,
+          "benchmark": 101.0901
+        },
+        {
+          "date": "2026-10-22",
+          "proxy": 109.3607,
+          "benchmark": 99.8685
+        },
+        {
+          "date": "2026-10-23",
+          "proxy": 112.8816,
+          "benchmark": 99.3505
+        },
+        {
+          "date": "2026-10-26",
+          "proxy": 115.3388,
+          "benchmark": 100.0424
+        },
+        {
+          "date": "2026-10-27",
+          "proxy": 116.6365,
+          "benchmark": 100.6396
+        },
+        {
+          "date": "2026-10-28",
+          "proxy": 114.7963,
+          "benchmark": 100.9182
+        },
+        {
+          "date": "2026-10-29",
+          "proxy": 111.6902,
+          "benchmark": 100.6108
+        },
+        {
+          "date": "2026-10-30",
+          "proxy": 107.4673,
+          "benchmark": 98.7822
+        },
+        {
+          "date": "2026-11-02",
+          "proxy": 102.9146,
+          "benchmark": 98.2782
+        },
+        {
+          "date": "2026-11-03",
+          "proxy": 103.4145,
+          "benchmark": 98.6369
+        },
+        {
+          "date": "2026-11-04",
+          "proxy": 103.5634,
+          "benchmark": 100.1968
+        },
+        {
+          "date": "2026-11-05",
+          "proxy": 96.8089,
+          "benchmark": 95.8326
+        },
+        {
+          "date": "2026-11-06",
+          "proxy": 96.8408,
+          "benchmark": 96.134
+        },
+        {
+          "date": "2026-11-09",
+          "proxy": 100.7127,
+          "benchmark": 98.3895
+        },
+        {
+          "date": "2026-11-10",
+          "proxy": 100.6595,
+          "benchmark": 98.0115
+        },
+        {
+          "date": "2026-11-11",
+          "proxy": 102.3827,
+          "benchmark": 99.2945
+        },
+        {
+          "date": "2026-11-12",
+          "proxy": 102.6061,
+          "benchmark": 98.9429
+        },
+        {
+          "date": "2026-11-13",
+          "proxy": 101.0956,
+          "benchmark": 98.5424
+        },
+        {
+          "date": "2026-11-16",
+          "proxy": 99.1703,
+          "benchmark": 96.6517
+        },
+        {
+          "date": "2026-11-17",
+          "proxy": 97.5747,
+          "benchmark": 95.6605
+        },
+        {
+          "date": "2026-11-18",
+          "proxy": 102.1806,
+          "benchmark": 95.4403
+        },
+        {
+          "date": "2026-11-19",
+          "proxy": 102.4997,
+          "benchmark": 93.5142
+        },
+        {
+          "date": "2026-11-20",
+          "proxy": 97.2556,
+          "benchmark": 90.055
+        },
+        {
+          "date": "2026-11-23",
+          "proxy": 100.9254,
+          "benchmark": 94.3136
+        },
+        {
+          "date": "2026-11-24",
+          "proxy": 100.3723,
+          "benchmark": 93.8434
+        },
+        {
+          "date": "2026-11-25",
+          "proxy": 100.8722,
+          "benchmark": 93.6048
+        },
+        {
+          "date": "2026-11-27",
+          "proxy": 103.9145,
+          "benchmark": 95.0996
+        },
+        {
+          "date": "2026-11-30",
+          "proxy": 107.6481,
+          "benchmark": 95.7153
+        },
+        {
+          "date": "2026-12-01",
+          "proxy": 107.7651,
+          "benchmark": 96.4903
+        },
+        {
+          "date": "2026-12-02",
+          "proxy": 108.7331,
+          "benchmark": 96.452
+        },
+        {
+          "date": "2026-12-03",
+          "proxy": 117.796,
+          "benchmark": 96.5135
+        },
+        {
+          "date": "2026-12-04",
+          "proxy": 118.5725,
+          "benchmark": 95.0942
+        },
+        {
+          "date": "2026-12-07",
+          "proxy": 114.4985,
+          "benchmark": 94.1229
+        },
+        {
+          "date": "2026-12-08",
+          "proxy": 119.7107,
+          "benchmark": 94.573
+        },
+        {
+          "date": "2026-12-09",
+          "proxy": 116.5727,
+          "benchmark": 94.5859
+        },
+        {
+          "date": "2026-12-10",
+          "proxy": 112.9773,
+          "benchmark": 91.8297
+        },
+        {
+          "date": "2026-12-11",
+          "proxy": 112.8391,
+          "benchmark": 92.0851
+        },
+        {
+          "date": "2026-12-14",
+          "proxy": 111.7009,
+          "benchmark": 91.0219
+        },
+        {
+          "date": "2026-12-15",
+          "proxy": 113.573,
+          "benchmark": 89.8344
+        },
+        {
+          "date": "2026-12-16",
+          "proxy": 115.4239,
+          "benchmark": 90.885
+        },
+        {
+          "date": "2026-12-17",
+          "proxy": 118.7108,
+          "benchmark": 93.7849
+        },
+        {
+          "date": "2026-12-18",
+          "proxy": 123.7741,
+          "benchmark": 95.1497
+        },
+        {
+          "date": "2026-12-21",
+          "proxy": 125.5186,
+          "benchmark": 95.773
+        },
+        {
+          "date": "2026-12-22",
+          "proxy": 124.391,
+          "benchmark": 95.3678
+        },
+        {
+          "date": "2026-12-23",
+          "proxy": 125.7419,
+          "benchmark": 96.1546
+        },
+        {
+          "date": "2026-12-24",
+          "proxy": 126.795,
+          "benchmark": 96.8386
+        },
+        {
+          "date": "2026-12-28",
+          "proxy": 126.6142,
+          "benchmark": 96.6828
+        },
+        {
+          "date": "2026-12-29",
+          "proxy": 128.3268,
+          "benchmark": 96.3495
+        },
+        {
+          "date": "2026-12-30",
+          "proxy": 132.22,
+          "benchmark": 95.5421
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 130.5925,
+          "benchmark": 94.6842
+        }
+      ],
+      "proxies": [
+        {
+          "ticker": "CIBR",
+          "name": "First Trust NASDAQ Cybersecurity ETF",
+          "type": "ETF",
+          "region": "US",
+          "expense": "0.58% total expense ratio (First Trust; issuer page, fee as of 2/2/2026)",
+          "liquidity_note": "December 31 volume 3.6 million shares, 1.04x its prior 20-session mean (1.86x on December 30); broad cybersecurity basket.",
+          "why_represents": "Holds listed cybersecurity and network-security companies whose revenue rises when attacks force spending.",
+          "tracking_gap": "It is a global basket of security vendors, not a pure US government-spending proxy, and is cap-weighted toward leaders. Issuer: https://www.ftportfolios.com/retail/etf/etfsummary.aspx?Ticker=CIBR"
+        }
+      ],
+      "events": [
+        {
+          "event_time_utc": "2026-12-24T18:00:00Z",
+          "title": "CIBR rose 0.84% to a record $119.20 while the S&P 500 gained 0.71% as cybersecurity stocks closed at highs before Christmas.",
+          "source": "CNBC market report (December 24, 2026); Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+          "type": "macro",
+          "proxy_ret": 0.8375,
+          "benchmark_ret": 0.7114,
+          "return_window": "event-day (2026-12-23 to 2026-12-24 completed common-session closes; 13:00 ET early close)"
+        },
+        {
+          "event_time_utc": "2026-12-28T21:00:00Z",
+          "title": "Wyoming declared a state of emergency after AI-assisted attacks on state servers and Halo took hosted HaloPSA offline; CIBR slipped 0.14% while the S&P 500 fell 0.16%.",
+          "source": "Buckrail and BreachNews (December 28, 2026); Yahoo Finance closes",
+          "url": "https://buckrail.com/gordon-declares-state-of-emergency-over-cyberattacks-on-wyo-servers/",
+          "type": "geopolitics",
+          "proxy_ret": -0.1426,
+          "benchmark_ret": -0.1609,
+          "return_window": "event-day (2026-12-24 to 2026-12-28 completed common-session closes)"
+        },
+        {
+          "event_time_utc": "2026-12-29T21:00:00Z",
+          "title": "Alphabet disclosed that an intruder copied code from two Gemini 4 models using an employee credential; CIBR rose 1.35% while the S&P 500 fell 0.34%.",
+          "source": "CBS News (December 29, 2026); Google security blog; Yahoo Finance closes",
+          "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach",
+          "type": "geopolitics",
+          "proxy_ret": 1.3526,
+          "benchmark_ret": -0.3447,
+          "return_window": "event-day (2026-12-28 to 2026-12-29 completed common-session closes)"
+        },
+        {
+          "event_time_utc": "2026-12-30T21:00:00Z",
+          "title": "Cyber stocks rose for a second day after the Gemini breach; CIBR gained 3.03% to a record $124.30 on 1.86x its 20-session average volume, with HACK up 3.70%.",
+          "source": "CNBC market report (December 30, 2026); Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+          "type": "geopolitics",
+          "proxy_ret": 3.0338,
+          "benchmark_ret": -0.838,
+          "return_window": "event-day (2026-12-29 to 2026-12-30 completed common-session closes)"
+        },
+        {
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "Cybersecurity stocks paused after their record run: CIBR fell 1.23% and Palo Alto Networks 1.67% while the S&P 500 fell 0.90%; Datadog slid about 4% on a reported hack.",
+          "source": "CNBC market report (December 31, 2026); Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+          "type": "macro",
+          "proxy_ret": -1.2309,
+          "benchmark_ret": -0.8979,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes)"
+        }
+      ],
+      "depends_on": [
+        {
+          "event_name": "Palo Alto Networks fiscal 2027 second-quarter results",
+          "due_date": "2027-02-16",
+          "why_matters": "First read on whether AI-driven security demand is lifting guidance; projected from the prior-year cadence, issuer has not announced the date.",
+          "if_bull": "Revenue and next-generation security ARR accelerate and guidance rises.",
+          "if_bear": "Growth decelerates and the spending wave looks priced in."
+        },
+        {
+          "event_name": "CrowdStrike fiscal 2027 fourth-quarter results",
+          "due_date": "2027-03-02",
+          "why_matters": "Tests whether the spending wave reaches endpoint and cloud security; projected from the prior-year cadence, issuer has not announced the date.",
+          "if_bull": "Subscription revenue and guidance beat expectations.",
+          "if_bear": "Billings slow and the group de-rates."
+        }
+      ],
+      "theme_vs_noise": {
+        "persistence": true,
+        "breadth": true,
+        "volume_confirm": false,
+        "falsifiable_catalyst": true,
+        "repricing_logic": true,
+        "score": 4
+      }
+    },
+    {
+      "schema_v": 1,
+      "id": "gold-war-premium-unwind",
+      "week": "2026-W53",
+      "title": "Gold: A Haven Bid Returns on Iran Risk",
+      "status": "Continuing",
+      "status_note": "Continuing: GLD rose 1.44% to $326.88 on December 31 on the Iran strike report, but fell 1.67% on the week.",
+      "conviction": "Med",
+      "horizon": "Tactical 2-8w",
+      "created_at": "2026-10-27",
+      "updated_at": "2027-01-01",
+      "data_quality": "production",
+      "summary": "Gold found a haven bid on the last day of the year. GLD returned -1.67% over one week against -2.22% for the S&P 500, -1.59% over one month and -17.52% in 2026, closing at $326.88. Spot gold rose 1.45% to $3,576 an ounce on December 31 as the Iran strike report lifted oil, after a five-week low the day before; GLD added 1.44% while the S&P 500 fell 0.90%. For the year gold still fell the most since 2013. Continuing means real rates and the dollar set the price; watch the January 13 CPI and the January 27 FOMC.",
+      "chain": [
+        {
+          "when": "Dec 9",
+          "label": "The Fed raised rates and its 2027 path",
+          "detail": "The target range rose to 4.00-4.25% and the median projection put the funds rate at 4.6% at the end of 2027."
+        },
+        {
+          "when": "Dec 23",
+          "label": "Core PCE hit a three-year high of 3.4%",
+          "detail": "Core PCE rose to 3.4%; GLD still rose 0.49% while the S&P 500 gained 0.82%."
+        },
+        {
+          "when": "Dec 30",
+          "label": "The Fed minutes confirmed more hikes",
+          "detail": "Spot gold slipped 0.4% to $3,528.97, near a five-week low, and GLD fell 0.62%."
+        },
+        {
+          "when": "Dec 31",
+          "label": "A haven bid returned as Iran risk rose",
+          "detail": "Spot gold rose 1.45% to $3,576 and GLD gained 1.44% after a report of new Iran strike plans."
+        },
+        {
+          "when": "Dec 31",
+          "label": "Gold still ends 2026 down 17.5%",
+          "detail": "GLD is 17.52% lower for the year, its steepest fall since 2013, even after the December 31 rebound."
+        }
+      ],
+      "body_text": "GLD closed at $326.88 on December 31, up 1.44%, 1.67% lower over one week against a 2.22% fall for the S&P 500, 1.59% lower over one month and 17.52% lower in 2026.\n\nThe trigger is a haven bid returning. Spot gold had touched $3,513.48 on December 30, its lowest since November 25, after the Fed's December minutes showed almost all officials expect further rate increases. On December 31, after The New York Times reported President Trump was weighing new strikes on Iran, spot gold rose 1.45% to $3,576 and the Yahoo gold futures close was $3,596.70; GLD added 1.44% while the S&P 500 fell 0.90%. The dollar index still gained 0.41% to 107.44.\n\nThe prior expectation was that war headlines would restore a haven bid. The marginal change is that the bid arrived, but only after a five-week low. The competing explanation is year-end portfolio rebalancing. So what: watch whether the January 1 strikes hold gold above $3,500 into the January 13 CPI.",
+      "explainer": "Snapshot uses December 31 US closes (21:00 UTC). GLD returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns; GLD's price approximates one-tenth of an ounce of gold. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; GLD's December 31 volume was 0.79x, so it fails. Spot gold, its 1.45% rise to $3,576 and the $3,513.48 December 30 low are Kitco quotes reported by 1Trader; the gold futures close (Yahoo GC=F) was $3,596.70. The 22-month dollar high and the December 30 spot and futures levels are from CNBC's December 30 gold report. Spot gold is a 24-hour quote and is not the return series. Spot gold fell about 17.4% in 2026, its steepest annual fall since 2013 (1Trader). The January 1 US strikes on Iran were announced by President Trump on Truth Social (Reuters, Associated Press).",
+      "performance": {
+        "proxy_ticker": "GLD",
+        "proxy_price": 326.88,
+        "currency": "USD",
+        "return_type": "price",
+        "ret_1w": -1.6725,
+        "ret_1m": -1.5866,
+        "ret_ytd": 0,
+        "benchmark_ticker": "^GSPC",
+        "benchmark_name": "S&P 500",
+        "benchmark_ret_1w": -2.2248,
+        "benchmark_ret_1m": -1.0772,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": 0.5523,
+        "excess_1m": -0.5094,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
+        "benchmark_rationale": "The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return."
+      },
+      "series": [
+        {
+          "date": "2026-09-08",
+          "proxy": 100,
+          "benchmark": 100
+        },
+        {
+          "date": "2026-09-09",
+          "proxy": 100.9081,
+          "benchmark": 99.5157
+        },
+        {
+          "date": "2026-09-10",
+          "proxy": 99.1594,
+          "benchmark": 98.9337
+        },
+        {
+          "date": "2026-09-11",
+          "proxy": 99.7623,
+          "benchmark": 99.7845
+        },
+        {
+          "date": "2026-09-14",
+          "proxy": 98.2788,
+          "benchmark": 99.3023
+        },
+        {
+          "date": "2026-09-15",
+          "proxy": 98.6065,
+          "benchmark": 98.8559
+        },
+        {
+          "date": "2026-09-16",
+          "proxy": 98.0036,
+          "benchmark": 98.4139
+        },
+        {
+          "date": "2026-09-17",
+          "proxy": 99.6598,
+          "benchmark": 99.534
+        },
+        {
+          "date": "2026-09-18",
+          "proxy": 100.3628,
+          "benchmark": 99.7
+        },
+        {
+          "date": "2026-09-21",
+          "proxy": 99.6648,
+          "benchmark": 101.1882
+        },
+        {
+          "date": "2026-09-22",
+          "proxy": 100.0876,
+          "benchmark": 101.1875
+        },
+        {
+          "date": "2026-09-23",
+          "proxy": 98.2888,
+          "benchmark": 100.4237
+        },
+        {
+          "date": "2026-09-24",
+          "proxy": 97.9911,
+          "benchmark": 100.3989
+        },
+        {
+          "date": "2026-09-25",
+          "proxy": 98.4214,
+          "benchmark": 100.9108
+        },
+        {
+          "date": "2026-09-28",
+          "proxy": 94.5437,
+          "benchmark": 100.1325
+        },
+        {
+          "date": "2026-09-29",
+          "proxy": 95.7896,
+          "benchmark": 99.9651
+        },
+        {
+          "date": "2026-09-30",
+          "proxy": 95.2767,
+          "benchmark": 99.7136
+        },
+        {
+          "date": "2026-10-01",
+          "proxy": 95.757,
+          "benchmark": 99.9079
+        },
+        {
+          "date": "2026-10-02",
+          "proxy": 95.1016,
+          "benchmark": 100.6412
+        },
+        {
+          "date": "2026-10-05",
+          "proxy": 94.954,
+          "benchmark": 101.3088
+        },
+        {
+          "date": "2026-10-06",
+          "proxy": 95.6344,
+          "benchmark": 101.895
+        },
+        {
+          "date": "2026-10-07",
+          "proxy": 94.0358,
+          "benchmark": 101.6713
+        },
+        {
+          "date": "2026-10-08",
+          "proxy": 94.7213,
+          "benchmark": 101.1968
+        },
+        {
+          "date": "2026-10-09",
+          "proxy": 96.2123,
+          "benchmark": 101.7987
+        },
+        {
+          "date": "2026-10-12",
+          "proxy": 95.6044,
+          "benchmark": 101.7426
+        },
+        {
+          "date": "2026-10-13",
+          "proxy": 95.4843,
+          "benchmark": 101.7193
+        },
+        {
+          "date": "2026-10-14",
+          "proxy": 94.0633,
+          "benchmark": 100.5919
+        },
+        {
+          "date": "2026-10-15",
+          "proxy": 95.7445,
+          "benchmark": 100.9193
+        },
+        {
+          "date": "2026-10-16",
+          "proxy": 95.5694,
+          "benchmark": 99.8165
+        },
+        {
+          "date": "2026-10-19",
+          "proxy": 94.989,
+          "benchmark": 100.2243
+        },
+        {
+          "date": "2026-10-20",
+          "proxy": 94.4786,
+          "benchmark": 100.5089
+        },
+        {
+          "date": "2026-10-21",
+          "proxy": 94.8039,
+          "benchmark": 101.0901
+        },
+        {
+          "date": "2026-10-22",
+          "proxy": 92.3146,
+          "benchmark": 99.8685
+        },
+        {
+          "date": "2026-10-23",
+          "proxy": 91.7167,
+          "benchmark": 99.3505
+        },
+        {
+          "date": "2026-10-26",
+          "proxy": 92.0194,
+          "benchmark": 100.0424
+        },
+        {
+          "date": "2026-10-27",
+          "proxy": 93.1352,
+          "benchmark": 100.6396
+        },
+        {
+          "date": "2026-10-28",
+          "proxy": 93.4429,
+          "benchmark": 100.9182
+        },
+        {
+          "date": "2026-10-29",
+          "proxy": 92.207,
+          "benchmark": 100.6108
+        },
+        {
+          "date": "2026-10-30",
+          "proxy": 89.0073,
+          "benchmark": 98.7822
+        },
+        {
+          "date": "2026-11-02",
+          "proxy": 90.4758,
+          "benchmark": 98.2782
+        },
+        {
+          "date": "2026-11-03",
+          "proxy": 89.8779,
+          "benchmark": 98.6369
+        },
+        {
+          "date": "2026-11-04",
+          "proxy": 93.1877,
+          "benchmark": 100.1968
+        },
+        {
+          "date": "2026-11-05",
+          "proxy": 93.9383,
+          "benchmark": 95.8326
+        },
+        {
+          "date": "2026-11-06",
+          "proxy": 93.1952,
+          "benchmark": 96.134
+        },
+        {
+          "date": "2026-11-09",
+          "proxy": 94.949,
+          "benchmark": 98.3895
+        },
+        {
+          "date": "2026-11-10",
+          "proxy": 92.4047,
+          "benchmark": 98.0115
+        },
+        {
+          "date": "2026-11-11",
+          "proxy": 91.3565,
+          "benchmark": 99.2945
+        },
+        {
+          "date": "2026-11-12",
+          "proxy": 88.7847,
+          "benchmark": 98.9429
+        },
+        {
+          "date": "2026-11-13",
+          "proxy": 88.9248,
+          "benchmark": 98.5424
+        },
+        {
+          "date": "2026-11-16",
+          "proxy": 88.2943,
+          "benchmark": 96.6517
+        },
+        {
+          "date": "2026-11-17",
+          "proxy": 88.1817,
+          "benchmark": 95.6605
+        },
+        {
+          "date": "2026-11-18",
+          "proxy": 85.3573,
+          "benchmark": 95.4403
+        },
+        {
+          "date": "2026-11-19",
+          "proxy": 83.8537,
+          "benchmark": 93.5142
+        },
+        {
+          "date": "2026-11-20",
+          "proxy": 80.774,
+          "benchmark": 90.055
+        },
+        {
+          "date": "2026-11-23",
+          "proxy": 83.3133,
+          "benchmark": 94.3136
+        },
+        {
+          "date": "2026-11-24",
+          "proxy": 81.4195,
+          "benchmark": 93.8434
+        },
+        {
+          "date": "2026-11-25",
+          "proxy": 81.9198,
+          "benchmark": 93.6048
+        },
+        {
+          "date": "2026-11-27",
+          "proxy": 83.6586,
+          "benchmark": 95.0996
+        },
+        {
+          "date": "2026-11-30",
+          "proxy": 83.0957,
+          "benchmark": 95.7153
+        },
+        {
+          "date": "2026-12-01",
+          "proxy": 82.7129,
+          "benchmark": 96.4903
+        },
+        {
+          "date": "2026-12-02",
+          "proxy": 83.9112,
+          "benchmark": 96.452
+        },
+        {
+          "date": "2026-12-03",
+          "proxy": 85.765,
+          "benchmark": 96.5135
+        },
+        {
+          "date": "2026-12-04",
+          "proxy": 86.7883,
+          "benchmark": 95.0942
+        },
+        {
+          "date": "2026-12-07",
+          "proxy": 86.6557,
+          "benchmark": 94.1229
+        },
+        {
+          "date": "2026-12-08",
+          "proxy": 86.2128,
+          "benchmark": 94.573
+        },
+        {
+          "date": "2026-12-09",
+          "proxy": 88.2393,
+          "benchmark": 94.5859
+        },
+        {
+          "date": "2026-12-10",
+          "proxy": 84.5942,
+          "benchmark": 91.8297
+        },
+        {
+          "date": "2026-12-11",
+          "proxy": 85.2572,
+          "benchmark": 92.0851
+        },
+        {
+          "date": "2026-12-14",
+          "proxy": 83.8987,
+          "benchmark": 91.0219
+        },
+        {
+          "date": "2026-12-15",
+          "proxy": 84.8419,
+          "benchmark": 89.8344
+        },
+        {
+          "date": "2026-12-16",
+          "proxy": 83.8312,
+          "benchmark": 90.885
+        },
+        {
+          "date": "2026-12-17",
+          "proxy": 84.8569,
+          "benchmark": 93.7849
+        },
+        {
+          "date": "2026-12-18",
+          "proxy": 83.556,
+          "benchmark": 95.1497
+        },
+        {
+          "date": "2026-12-21",
+          "proxy": 82.8805,
+          "benchmark": 95.773
+        },
+        {
+          "date": "2026-12-22",
+          "proxy": 82.4777,
+          "benchmark": 95.3678
+        },
+        {
+          "date": "2026-12-23",
+          "proxy": 82.8855,
+          "benchmark": 96.1546
+        },
+        {
+          "date": "2026-12-24",
+          "proxy": 83.1682,
+          "benchmark": 96.8386
+        },
+        {
+          "date": "2026-12-28",
+          "proxy": 82.3126,
+          "benchmark": 96.6828
+        },
+        {
+          "date": "2026-12-29",
+          "proxy": 81.1168,
+          "benchmark": 96.3495
+        },
+        {
+          "date": "2026-12-30",
+          "proxy": 80.6139,
+          "benchmark": 95.5421
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 81.7772,
+          "benchmark": 94.6842
+        }
+      ],
+      "proxies": [
+        {
+          "ticker": "GLD",
+          "name": "SPDR Gold Shares",
+          "type": "ETF",
+          "region": "US",
+          "expense": "0.40% expense ratio (State Street/World Gold Trust Services; unchanged from the approved W44 bundle)",
+          "liquidity_note": "December 31 volume 6.4 million shares, 0.79x its prior 20-session mean; the largest physically backed gold ETF.",
+          "why_represents": "Holds allocated gold bullion, so it tracks the spot price the war premium sits on.",
+          "tracking_gap": "It trades on US hours while spot gold trades nearly 24 hours, so overnight moves are delayed, and its premium to NAV can widen in stress. Issuer: https://www.spdrgoldshares.com/"
+        }
+      ],
+      "events": [
+        {
+          "event_time_utc": "2026-12-09T19:00:00Z",
+          "title": "The Fed raised the target range a quarter point to 4.00-4.25% and projected a 4.6% funds rate for end-2027; GLD rose 2.35% while the S&P 500 was flat.",
+          "source": "Federal Reserve FOMC statement and projections (December 9, 2026); Yahoo Finance closes",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "type": "policy",
+          "proxy_ret": 2.3505,
+          "benchmark_ret": 0.0136,
+          "return_window": "event-day (2026-12-08 to 2026-12-09 completed common-session closes; decision at 2:00 p.m. ET)"
+        },
+        {
+          "event_time_utc": "2026-12-23T13:30:00Z",
+          "title": "November core PCE inflation rose to 3.4%, a three-year high, while headline PCE eased to 3.8% from a revised 3.9%; GLD rose 0.49% while the S&P 500 gained 0.82%.",
+          "source": "BEA Personal Income and Outlays, November 2026 (8:30 a.m. ET); CNBC; Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+          "type": "macro",
+          "proxy_ret": 0.4944,
+          "benchmark_ret": 0.8249,
+          "return_window": "event-day (2026-12-22 to 2026-12-23 completed common-session closes; release at 8:30 a.m. ET)"
+        },
+        {
+          "event_time_utc": "2026-12-29T21:00:00Z",
+          "title": "Spot gold slid 1.5% to $3,540.74 and February futures settled 1.1% lower at $3,564.20 as the dollar firmed and Treasury yields rose; GLD fell 1.45%.",
+          "source": "CNBC gold report (December 29, 2026); Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/29/gold-price-today-metals-federal-reserve.html",
+          "type": "macro",
+          "proxy_ret": -1.4528,
+          "benchmark_ret": -0.3447,
+          "return_window": "event-day (2026-12-28 to 2026-12-29 completed common-session closes)"
+        },
+        {
+          "event_time_utc": "2026-12-30T21:00:00Z",
+          "title": "Gold fell to a five-week low as the dollar held near a 22-month high and the Fed's minutes showed almost all officials expect further hikes; spot gold fell 0.4% to $3,528.97 and GLD lost 0.62%.",
+          "source": "CNBC gold report (December 30, 2026); Federal Reserve minutes; Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html",
+          "type": "macro",
+          "proxy_ret": -0.6199,
+          "benchmark_ret": -0.838,
+          "return_window": "event-day (2026-12-29 to 2026-12-30 completed common-session closes)"
+        },
+        {
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "Spot gold rose 1.45% to $3,576 and GLD gained 1.44% as the Iran strike report lifted oil, while the S&P 500 fell 0.90%.",
+          "source": "Kitco quotes via 1Trader (January 1, 2027); CNBC (December 31, 2026); Yahoo Finance closes",
+          "url": "https://1trader.com/en/gold-price-2027-01-01",
+          "type": "macro",
+          "proxy_ret": 1.4431,
+          "benchmark_ret": -0.8979,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes)"
+        }
+      ],
+      "depends_on": [
+        {
+          "event_name": "FOMC decision",
+          "due_date": "2027-01-27T19:00:00Z",
+          "why_matters": "The January meeting tests the 4.6% 2027 path; no projections are scheduled at this meeting. Calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "if_bull": "The Fed pauses and the dollar softens.",
+          "if_bear": "Another hike is signalled and real yields rise again."
+        },
+        {
+          "event_name": "US CPI, December",
+          "due_date": "2027-01-13T13:30:00Z",
+          "why_matters": "Core inflation at 3.4% keeps the rate path in focus; BLS schedule: https://www.bls.gov/schedule/news_release/cpi.htm",
+          "if_bull": "Core CPI cools and gold retakes $3,650.",
+          "if_bear": "Core CPI stays firm and gold breaks below $3,500."
+        }
+      ],
+      "theme_vs_noise": {
+        "persistence": true,
+        "breadth": true,
+        "volume_confirm": false,
+        "falsifiable_catalyst": true,
+        "repricing_logic": true,
+        "score": 4
+      }
+    },
+    {
+      "schema_v": 1,
+      "id": "oil-war-premium",
+      "week": "2026-W53",
+      "title": "Oil: War Premium Returns to $90 Brent",
+      "status": "Continuing",
+      "status_note": "Continuing: Brent settled 7.1% higher at $90.33 on the Iran strike report; XLE closed at $62.74, up 1.06% on the week.",
+      "conviction": "Med",
+      "horizon": "Tactical 2-8w",
+      "created_at": "2026-09-01",
+      "updated_at": "2027-01-01",
+      "data_quality": "production",
+      "summary": "The war premium rebuilt into year-end. XLE returned +1.06% over one week against -2.22% for the S&P 500, +0.84% over one month and +40.33% in 2026, closing at $62.74. Brent settled 7.1% higher at $90.33 and WTI 5.9% higher at $80.87 on December 31 after The New York Times reported that President Trump was weighing new strikes on Iran; XLE added just 0.11%. Late on January 1 the US and Israel struck Iran, with markets closed until January 4. Continuing means supply risk is back at the centre; watch the January 6 EIA report.",
+      "chain": [
+        {
+          "when": "Dec 22",
+          "label": "Attacks on Saudi energy sites lifted crude",
+          "detail": "Brent settled at $93.90, up 3.63%, and WTI at $84.34 after Houthi strikes; XLE rose 1.49%."
+        },
+        {
+          "when": "Dec 23",
+          "label": "A surprise US crude build reversed the rally",
+          "detail": "The EIA reported an 828,000-barrel build; Brent fell 3.46% to $90.65 while XLE rose 0.15%."
+        },
+        {
+          "when": "Dec 30",
+          "label": "A 5 million-barrel build sent Brent to $87.03",
+          "detail": "EIA stocks rose to 428.3 million; XLE fell 0.70% and the S&P 500 0.84%."
+        },
+        {
+          "when": "Dec 31",
+          "label": "A strike report sent Brent up 7.1% to $90.33",
+          "detail": "The New York Times said Trump was weighing new strikes on Iran; XLE rose 0.11% while the S&P 500 fell 0.90%."
+        },
+        {
+          "when": "Jan 1",
+          "label": "US and Israel struck Iran; markets closed",
+          "detail": "President Trump announced the strikes late on January 1; oil markets were shut until January 4."
+        }
+      ],
+      "body_text": "XLE closed at $62.74 on December 31, up 0.11%, 1.06% higher over one week against a 2.22% fall for the S&P 500, 0.84% higher over one month and 40.33% higher in 2026.\n\nThe trigger is the war premium returning. The New York Times reported late on December 30 that President Trump was weighing a fresh round of major strikes on Iran; Brent settled 7.1% higher at $90.33 and WTI 5.9% higher at $80.87 on December 31, while XLE rose just 0.11% as airlines fell on higher fuel costs. That followed a 5.0 million-barrel US crude build on December 30 that had pushed Brent 2.62% lower to $87.03. Late on January 1, after the cutoff, President Trump said the US had struck Iran and Israel confirmed it joined; oil markets were closed until January 4.\n\nThe prior expectation was that rising inventories would cap the premium. The marginal change is that a real strike is again a live possibility. The competing explanation is that thin holiday trade exaggerated the move. So what: watch the January 6 EIA report and the first session after the strikes.",
+      "explainer": "Snapshot uses December 31 settlements. Brent is the ICE March 2027 contract, which settled at $90.33, up 7.1% from the prior March settlement after the February contract expired (CNBC); Yahoo BZ=F prints the February contract at $87.03 on December 30 and $90.33 on December 31, so its series shows +3.79% across the roll. WTI is the NYMEX February contract: $80.87, up 5.9%. XLE returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; XLE's December 31 volume was 0.76x, so it fails. A war premium is the extra price crude carries when buyers fear supply lost to conflict. The January 1 strike announcement was a Truth Social post by President Trump reported by Reuters and the Associated Press, when markets were closed for New Year's Day.",
+      "performance": {
+        "proxy_ticker": "XLE",
+        "proxy_price": 62.74,
+        "currency": "USD",
+        "return_type": "price",
+        "ret_1w": 1.0631,
+        "ret_1m": 0.8357,
+        "ret_ytd": 0,
+        "benchmark_ticker": "^GSPC",
+        "benchmark_name": "S&P 500",
+        "benchmark_ret_1w": -2.2248,
+        "benchmark_ret_1m": -1.0772,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": 3.2879,
+        "excess_1m": 1.9129,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/XLE?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
+        "benchmark_rationale": "The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return."
+      },
+      "series": [
+        {
+          "date": "2026-09-08",
+          "proxy": 100,
+          "benchmark": 100
+        },
+        {
+          "date": "2026-09-09",
+          "proxy": 100.8337,
+          "benchmark": 99.5157
+        },
+        {
+          "date": "2026-09-10",
+          "proxy": 100.247,
+          "benchmark": 98.9337
+        },
+        {
+          "date": "2026-09-11",
+          "proxy": 100.5713,
+          "benchmark": 99.7845
+        },
+        {
+          "date": "2026-09-14",
+          "proxy": 99.6295,
+          "benchmark": 99.3023
+        },
+        {
+          "date": "2026-09-15",
+          "proxy": 101.791,
+          "benchmark": 98.8559
+        },
+        {
+          "date": "2026-09-16",
+          "proxy": 98.8575,
+          "benchmark": 98.4139
+        },
+        {
+          "date": "2026-09-17",
+          "proxy": 99.5523,
+          "benchmark": 99.534
+        },
+        {
+          "date": "2026-09-18",
+          "proxy": 99.2898,
+          "benchmark": 99.7
+        },
+        {
+          "date": "2026-09-21",
+          "proxy": 96.4335,
+          "benchmark": 101.1882
+        },
+        {
+          "date": "2026-09-22",
+          "proxy": 95.3837,
+          "benchmark": 101.1875
+        },
+        {
+          "date": "2026-09-23",
+          "proxy": 96.2946,
+          "benchmark": 100.4237
+        },
+        {
+          "date": "2026-09-24",
+          "proxy": 96.6497,
+          "benchmark": 100.3989
+        },
+        {
+          "date": "2026-09-25",
+          "proxy": 95.7851,
+          "benchmark": 100.9108
+        },
+        {
+          "date": "2026-09-28",
+          "proxy": 95.8777,
+          "benchmark": 100.1325
+        },
+        {
+          "date": "2026-09-29",
+          "proxy": 95.0131,
+          "benchmark": 99.9651
+        },
+        {
+          "date": "2026-09-30",
+          "proxy": 94.9514,
+          "benchmark": 99.7136
+        },
+        {
+          "date": "2026-10-01",
+          "proxy": 96.8041,
+          "benchmark": 99.9079
+        },
+        {
+          "date": "2026-10-02",
+          "proxy": 96.9894,
+          "benchmark": 100.6412
+        },
+        {
+          "date": "2026-10-05",
+          "proxy": 97.962,
+          "benchmark": 101.3088
+        },
+        {
+          "date": "2026-10-06",
+          "proxy": 98.4252,
+          "benchmark": 101.895
+        },
+        {
+          "date": "2026-10-07",
+          "proxy": 97.8231,
+          "benchmark": 101.6713
+        },
+        {
+          "date": "2026-10-08",
+          "proxy": 100.7256,
+          "benchmark": 101.1968
+        },
+        {
+          "date": "2026-10-09",
+          "proxy": 100.4786,
+          "benchmark": 101.7987
+        },
+        {
+          "date": "2026-10-12",
+          "proxy": 101.9145,
+          "benchmark": 101.7426
+        },
+        {
+          "date": "2026-10-13",
+          "proxy": 103.7517,
+          "benchmark": 101.7193
+        },
+        {
+          "date": "2026-10-14",
+          "proxy": 104.4156,
+          "benchmark": 100.5919
+        },
+        {
+          "date": "2026-10-15",
+          "proxy": 102.7636,
+          "benchmark": 100.9193
+        },
+        {
+          "date": "2026-10-16",
+          "proxy": 105.3574,
+          "benchmark": 99.8165
+        },
+        {
+          "date": "2026-10-19",
+          "proxy": 104.6781,
+          "benchmark": 100.2243
+        },
+        {
+          "date": "2026-10-20",
+          "proxy": 104.9406,
+          "benchmark": 100.5089
+        },
+        {
+          "date": "2026-10-21",
+          "proxy": 105.2339,
+          "benchmark": 101.0901
+        },
+        {
+          "date": "2026-10-22",
+          "proxy": 104.323,
+          "benchmark": 99.8685
+        },
+        {
+          "date": "2026-10-23",
+          "proxy": 107.0403,
+          "benchmark": 99.3505
+        },
+        {
+          "date": "2026-10-26",
+          "proxy": 107.5189,
+          "benchmark": 100.0424
+        },
+        {
+          "date": "2026-10-27",
+          "proxy": 105.3111,
+          "benchmark": 100.6396
+        },
+        {
+          "date": "2026-10-28",
+          "proxy": 105.6816,
+          "benchmark": 100.9182
+        },
+        {
+          "date": "2026-10-29",
+          "proxy": 106.0831,
+          "benchmark": 100.6108
+        },
+        {
+          "date": "2026-10-30",
+          "proxy": 108.1056,
+          "benchmark": 98.7822
+        },
+        {
+          "date": "2026-11-02",
+          "proxy": 103.8289,
+          "benchmark": 98.2782
+        },
+        {
+          "date": "2026-11-03",
+          "proxy": 102.9489,
+          "benchmark": 98.6369
+        },
+        {
+          "date": "2026-11-04",
+          "proxy": 98.0701,
+          "benchmark": 100.1968
+        },
+        {
+          "date": "2026-11-05",
+          "proxy": 95.1521,
+          "benchmark": 95.8326
+        },
+        {
+          "date": "2026-11-06",
+          "proxy": 95.1366,
+          "benchmark": 96.134
+        },
+        {
+          "date": "2026-11-09",
+          "proxy": 95.6307,
+          "benchmark": 98.3895
+        },
+        {
+          "date": "2026-11-10",
+          "proxy": 96.0476,
+          "benchmark": 98.0115
+        },
+        {
+          "date": "2026-11-11",
+          "proxy": 97.8385,
+          "benchmark": 99.2945
+        },
+        {
+          "date": "2026-11-12",
+          "proxy": 99.3207,
+          "benchmark": 98.9429
+        },
+        {
+          "date": "2026-11-13",
+          "proxy": 100.2933,
+          "benchmark": 98.5424
+        },
+        {
+          "date": "2026-11-16",
+          "proxy": 98.3326,
+          "benchmark": 96.6517
+        },
+        {
+          "date": "2026-11-17",
+          "proxy": 97.8231,
+          "benchmark": 95.6605
+        },
+        {
+          "date": "2026-11-18",
+          "proxy": 94.6271,
+          "benchmark": 95.4403
+        },
+        {
+          "date": "2026-11-19",
+          "proxy": 94.0096,
+          "benchmark": 93.5142
+        },
+        {
+          "date": "2026-11-20",
+          "proxy": 93.4229,
+          "benchmark": 90.055
+        },
+        {
+          "date": "2026-11-23",
+          "proxy": 92.4348,
+          "benchmark": 94.3136
+        },
+        {
+          "date": "2026-11-24",
+          "proxy": 93.3303,
+          "benchmark": 93.8434
+        },
+        {
+          "date": "2026-11-25",
+          "proxy": 94.025,
+          "benchmark": 93.6048
+        },
+        {
+          "date": "2026-11-27",
+          "proxy": 95.2138,
+          "benchmark": 95.0996
+        },
+        {
+          "date": "2026-11-30",
+          "proxy": 96.063,
+          "benchmark": 95.7153
+        },
+        {
+          "date": "2026-12-01",
+          "proxy": 97.4062,
+          "benchmark": 96.4903
+        },
+        {
+          "date": "2026-12-02",
+          "proxy": 98.2554,
+          "benchmark": 96.452
+        },
+        {
+          "date": "2026-12-03",
+          "proxy": 97.0048,
+          "benchmark": 96.5135
+        },
+        {
+          "date": "2026-12-04",
+          "proxy": 97.1283,
+          "benchmark": 95.0942
+        },
+        {
+          "date": "2026-12-07",
+          "proxy": 96.4799,
+          "benchmark": 94.1229
+        },
+        {
+          "date": "2026-12-08",
+          "proxy": 96.7423,
+          "benchmark": 94.573
+        },
+        {
+          "date": "2026-12-09",
+          "proxy": 96.9894,
+          "benchmark": 94.5859
+        },
+        {
+          "date": "2026-12-10",
+          "proxy": 95.3991,
+          "benchmark": 91.8297
+        },
+        {
+          "date": "2026-12-11",
+          "proxy": 90.8137,
+          "benchmark": 92.0851
+        },
+        {
+          "date": "2026-12-14",
+          "proxy": 89.9799,
+          "benchmark": 91.0219
+        },
+        {
+          "date": "2026-12-15",
+          "proxy": 87.942,
+          "benchmark": 89.8344
+        },
+        {
+          "date": "2026-12-16",
+          "proxy": 88.2971,
+          "benchmark": 90.885
+        },
+        {
+          "date": "2026-12-17",
+          "proxy": 90.6129,
+          "benchmark": 93.7849
+        },
+        {
+          "date": "2026-12-18",
+          "proxy": 92.7127,
+          "benchmark": 95.1497
+        },
+        {
+          "date": "2026-12-21",
+          "proxy": 93.4846,
+          "benchmark": 95.773
+        },
+        {
+          "date": "2026-12-22",
+          "proxy": 94.8742,
+          "benchmark": 95.3678
+        },
+        {
+          "date": "2026-12-23",
+          "proxy": 95.0131,
+          "benchmark": 96.1546
+        },
+        {
+          "date": "2026-12-24",
+          "proxy": 95.8469,
+          "benchmark": 96.8386
+        },
+        {
+          "date": "2026-12-28",
+          "proxy": 96.1865,
+          "benchmark": 96.6828
+        },
+        {
+          "date": "2026-12-29",
+          "proxy": 97.4371,
+          "benchmark": 96.3495
+        },
+        {
+          "date": "2026-12-30",
+          "proxy": 96.7578,
+          "benchmark": 95.5421
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 96.8658,
+          "benchmark": 94.6842
+        }
+      ],
+      "proxies": [
+        {
+          "ticker": "XLE",
+          "name": "Energy Select Sector SPDR Fund",
+          "type": "ETF",
+          "region": "US",
+          "expense": "0.08% gross expense ratio (State Street; issuer page checked 2026-12-18)",
+          "liquidity_note": "December 31 volume 22.2 million shares, 0.76x its prior 20-session mean; the most liquid US energy sector ETF.",
+          "why_represents": "Holds integrated oil and oil-services majors, the equities that price the crude war premium.",
+          "tracking_gap": "It is cap-weighted toward integrated majors and refiners, so it lags spot crude when the move is purely geopolitical. Issuer: https://www.ssga.com/us/en/intermediary/etfs/funds/the-energy-select-sector-spdr-fund-xle"
+        }
+      ],
+      "events": [
+        {
+          "event_time_utc": "2026-12-22T21:00:00Z",
+          "title": "Brent settled $3.29, or 3.63%, higher at $93.90 and WTI at $84.34 after Houthi attacks on Saudi energy sites and four tankers on fire in the Strait of Hormuz; XLE rose 1.49%.",
+          "source": "Reuters via Euronext (December 22, 2026); Yahoo Finance closes",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-more-3-escalating-middle-east-attacks",
+          "type": "geopolitics",
+          "proxy_ret": 1.4864,
+          "benchmark_ret": -0.423,
+          "return_window": "event-day (2026-12-21 to 2026-12-22 completed common-session closes)"
+        },
+        {
+          "event_time_utc": "2026-12-23T15:30:00Z",
+          "title": "The EIA reported a surprise 828,000-barrel crude build and Trump ruled out immediate action on Iran; Brent settled 3.46% lower at $90.65 and XLE rose 0.15%.",
+          "source": "Reuters oil report (December 23, 2026); EIA; Yahoo Finance closes",
+          "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026",
+          "type": "macro",
+          "proxy_ret": 0.1465,
+          "benchmark_ret": 0.8249,
+          "return_window": "event-day (2026-12-22 to 2026-12-23 completed common-session closes; EIA release 10:30 a.m. ET)"
+        },
+        {
+          "event_time_utc": "2026-12-29T21:00:00Z",
+          "title": "Brent settled at $89.37, down 0.87%, and WTI at $78.93, down 1.20%, before late Houthi claims of attacks on Saudi facilities; XLE rose 1.30%.",
+          "source": "Yahoo Finance BZ=F and CL=F closes; CNBC oil report (December 30, 2026) for the late Houthi claim",
+          "url": "https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html",
+          "type": "macro",
+          "proxy_ret": 1.3002,
+          "benchmark_ret": -0.3447,
+          "return_window": "event-day (2026-12-28 to 2026-12-29 completed common-session closes)"
+        },
+        {
+          "event_time_utc": "2026-12-30T15:30:00Z",
+          "title": "US crude stocks rose 5 million barrels to 428.3 million against a 2.1 million-barrel draw expected; Brent settled 2.62% lower at $87.03 and WTI 3.26% lower at $76.36; XLE fell 0.70%.",
+          "source": "CNBC oil report (December 30, 2026); EIA Weekly Petroleum Status Report; Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html",
+          "type": "macro",
+          "proxy_ret": -0.6972,
+          "benchmark_ret": -0.838,
+          "return_window": "event-day (2026-12-29 to 2026-12-30 completed common-session closes; EIA release 10:30 a.m. ET)"
+        },
+        {
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "Brent settled 7.1% higher at $90.33 and WTI 5.9% higher at $80.87 after The New York Times reported Trump was weighing new strikes on Iran; XLE rose 0.11%.",
+          "source": "CNBC oil report (December 31, 2026); Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+          "type": "geopolitics",
+          "proxy_ret": 0.1117,
+          "benchmark_ret": -0.8979,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes; report published late on December 30 after the prior close)"
+        }
+      ],
+      "depends_on": [
+        {
+          "event_name": "First session after the US strikes on Iran",
+          "due_date": "2027-01-04T14:30:00Z",
+          "why_matters": "Oil markets were closed on January 1 when President Trump announced US and Israeli strikes on Iran; the January 4 session is the first price test of the strike risk.",
+          "if_bull": "Brent holds above $90 and XLE leads the market higher.",
+          "if_bear": "Brent gives back the 7.1% gain and falls back below $85."
+        },
+        {
+          "event_name": "EIA Weekly Petroleum Status Report",
+          "due_date": "2027-01-06T15:30:00Z",
+          "why_matters": "The next weekly inventory check after the 5 million-barrel build; the standard release is Wednesday 10:30 a.m. ET (estimate from the weekly cadence). Schedule: https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+          "if_bull": "Inventories draw again and Brent holds above $85.",
+          "if_bear": "Inventories rebuild and Brent tests $80."
+        },
+        {
+          "event_name": "OPEC+ 43rd ministerial meeting",
+          "due_date": "2027-06-06",
+          "why_matters": "The group deferred 2027 output levels to this meeting, or earlier if market conditions permit, and kept December quotas into January. Statement: https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+          "if_bull": "OPEC+ deepens cuts and Brent retakes $100.",
+          "if_bear": "Quotas rise and Brent breaks $80."
+        }
+      ],
+      "theme_vs_noise": {
+        "persistence": true,
+        "breadth": true,
+        "volume_confirm": false,
+        "falsifiable_catalyst": true,
+        "repricing_logic": true,
+        "score": 4
+      }
+    },
+    {
+      "schema_v": 1,
+      "id": "us-rates-repricing",
+      "week": "2026-W53",
+      "title": "US Rates: 10-Year Ends 2026 at 5.20%",
+      "status": "Continuing",
+      "status_note": "Continuing: the 10-year closed at 5.200%, up 14.4 bp as Brent jumped 7.1%; TLT fell 1.74% to $77.79 on 1.78x volume.",
+      "conviction": "Med",
+      "horizon": "Tactical 2-8w",
+      "created_at": "2026-09-30",
+      "updated_at": "2027-01-01",
+      "data_quality": "production",
+      "summary": "US borrowing costs ended 2026 at the year's high. TLT returned -2.36% over one week against -2.22% for the S&P 500, -4.56% over one month and -10.75% in 2026, closing at $77.79. The 10-year Treasury yield closed at 5.200% on December 31, up 14.4 basis points as Brent jumped 7.1% on a report that President Trump was weighing new strikes on Iran; the 30-year was 5.581% and the 2-year 4.983%. The Fed's December minutes pointed to more hikes. Continuing means the term-premium trade is intact; watch the January 13 CPI and January 27 FOMC.",
+      "chain": [
+        {
+          "when": "Dec 9",
+          "label": "The Fed raised rates and its 2027 path",
+          "detail": "The target range rose to 4.00-4.25% and the median projection put the funds rate at 4.6% at the end of 2027."
+        },
+        {
+          "when": "Dec 23",
+          "label": "Core PCE hit a three-year high",
+          "detail": "November core PCE was 3.4%; the 10-year held above 5% and TLT was flat."
+        },
+        {
+          "when": "Dec 30",
+          "label": "Fed minutes confirmed a bias to more hikes",
+          "detail": "Minutes said almost all officials expect further increases; the 10-year closed at 5.056% and TLT fell 0.35%."
+        },
+        {
+          "when": "Dec 31",
+          "label": "Oil's jump lifted the 10-year to 5.200%",
+          "detail": "Brent rose 7.1% on a report of new Iran strikes; the 10-year closed at 5.200% and TLT fell 1.74%."
+        },
+        {
+          "when": "Dec 31",
+          "label": "The 10-year ends 2026 at 5.20%",
+          "detail": "The 10-year ended a calendar year above 5.1% for the first time since 2000; TLT is 10.75% lower in 2026."
+        }
+      ],
+      "body_text": "TLT closed at $77.79 on December 31, down 1.74%, 2.36% lower over one week against a 2.22% fall for the S&P 500, 4.56% lower over one month and 10.75% lower in 2026. The 10-year Treasury yield closed at 5.200% on the Yahoo index, up 14.4 basis points; the 30-year was 5.581% and the 5-year 5.031%.\n\nThe trigger is a fresh oil shock. The New York Times reported late on December 30 that President Trump was weighing major new strikes on Iran; Brent settled 7.1% higher at $90.33 on December 31 and the 2-year yield rose to 4.983%. That adds to the Fed's December minutes, which showed almost all officials expect further increases and some saw merit in a 50-basis-point move, and to November core PCE of 3.4%. Markets price an 85% chance of a January hike (CME via CNBC).\n\nThe prior expectation was that slower growth would pull yields lower. The marginal change is that energy risk now adds to inflation pressure. The competing explanation is thin holiday trading. So what: the January 13 CPI and January 27 FOMC decide the 5% test.",
+      "explainer": "Snapshot uses December 31 US closes (21:00 UTC). TLT returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns; TLT pays monthly distributions the price series omits. 1W anchors December 24, 1M November 30, and YTD the last session of 2026 (December 31), so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Yields are Yahoo index closes (^TNX, ^TYX, ^FVX) in percent; a basis point is 0.01 percentage point. The Treasury market closed at 2:00 p.m. ET on December 31. Volume confirmation needs 1.25 times the prior 20 sessions; TLT's December 31 volume was 1.78x, so it passes. The 85% January-hike odds are CME FedWatch via CNBC, which notes the 10-year ended a calendar year above 5.1% for the first time since 2000. The New York Times report was published late on December 30; CNBC reported it and said the Pentagon declined to comment. The 2027 path is the median in the Fed's December projections: https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "performance": {
+        "proxy_ticker": "TLT",
+        "proxy_price": 77.79,
+        "currency": "USD",
+        "return_type": "price",
+        "ret_1w": -2.3597,
+        "ret_1m": -4.5639,
+        "ret_ytd": 0,
+        "benchmark_ticker": "^GSPC",
+        "benchmark_name": "S&P 500",
+        "benchmark_ret_1w": -2.2248,
+        "benchmark_ret_1m": -1.0772,
+        "benchmark_ret_ytd": 0,
+        "excess_1w": -0.1349,
+        "excess_1m": -3.4867,
+        "excess_ytd": 0,
+        "as_of_utc": "2026-12-31T21:00:00Z",
+        "source": "Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits",
+        "benchmark_rationale": "The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return."
+      },
+      "series": [
+        {
+          "date": "2026-09-08",
+          "proxy": 100,
+          "benchmark": 100
+        },
+        {
+          "date": "2026-09-09",
+          "proxy": 99.4282,
+          "benchmark": 99.5157
+        },
+        {
+          "date": "2026-09-10",
+          "proxy": 98.2725,
+          "benchmark": 98.9337
+        },
+        {
+          "date": "2026-09-11",
+          "proxy": 98.382,
+          "benchmark": 99.7845
+        },
+        {
+          "date": "2026-09-14",
+          "proxy": 98.455,
+          "benchmark": 99.3023
+        },
+        {
+          "date": "2026-09-15",
+          "proxy": 98.1874,
+          "benchmark": 98.8559
+        },
+        {
+          "date": "2026-09-16",
+          "proxy": 98.3942,
+          "benchmark": 98.4139
+        },
+        {
+          "date": "2026-09-17",
+          "proxy": 99.4891,
+          "benchmark": 99.534
+        },
+        {
+          "date": "2026-09-18",
+          "proxy": 98.8443,
+          "benchmark": 99.7
+        },
+        {
+          "date": "2026-09-21",
+          "proxy": 99.5134,
+          "benchmark": 101.1882
+        },
+        {
+          "date": "2026-09-22",
+          "proxy": 99.4526,
+          "benchmark": 101.1875
+        },
+        {
+          "date": "2026-09-23",
+          "proxy": 97.8832,
+          "benchmark": 100.4237
+        },
+        {
+          "date": "2026-09-24",
+          "proxy": 96.618,
+          "benchmark": 100.3989
+        },
+        {
+          "date": "2026-09-25",
+          "proxy": 96.4964,
+          "benchmark": 100.9108
+        },
+        {
+          "date": "2026-09-28",
+          "proxy": 95.6448,
+          "benchmark": 100.1325
+        },
+        {
+          "date": "2026-09-29",
+          "proxy": 95.1703,
+          "benchmark": 99.9651
+        },
+        {
+          "date": "2026-09-30",
+          "proxy": 94.6229,
+          "benchmark": 99.7136
+        },
+        {
+          "date": "2026-10-01",
+          "proxy": 94.5377,
+          "benchmark": 99.9079
+        },
+        {
+          "date": "2026-10-02",
+          "proxy": 94.2579,
+          "benchmark": 100.6412
+        },
+        {
+          "date": "2026-10-05",
+          "proxy": 93.8078,
+          "benchmark": 101.3088
+        },
+        {
+          "date": "2026-10-06",
+          "proxy": 94.0146,
+          "benchmark": 101.895
+        },
+        {
+          "date": "2026-10-07",
+          "proxy": 93.8565,
+          "benchmark": 101.6713
+        },
+        {
+          "date": "2026-10-08",
+          "proxy": 94.7324,
+          "benchmark": 101.1968
+        },
+        {
+          "date": "2026-10-09",
+          "proxy": 94.8662,
+          "benchmark": 101.7987
+        },
+        {
+          "date": "2026-10-12",
+          "proxy": 94.9513,
+          "benchmark": 101.7426
+        },
+        {
+          "date": "2026-10-13",
+          "proxy": 95.3406,
+          "benchmark": 101.7193
+        },
+        {
+          "date": "2026-10-14",
+          "proxy": 95.9732,
+          "benchmark": 100.5919
+        },
+        {
+          "date": "2026-10-15",
+          "proxy": 97.2871,
+          "benchmark": 100.9193
+        },
+        {
+          "date": "2026-10-16",
+          "proxy": 97.3844,
+          "benchmark": 99.8165
+        },
+        {
+          "date": "2026-10-19",
+          "proxy": 96.6667,
+          "benchmark": 100.2243
+        },
+        {
+          "date": "2026-10-20",
+          "proxy": 97.4818,
+          "benchmark": 100.5089
+        },
+        {
+          "date": "2026-10-21",
+          "proxy": 97.6156,
+          "benchmark": 101.0901
+        },
+        {
+          "date": "2026-10-22",
+          "proxy": 99.4404,
+          "benchmark": 99.8685
+        },
+        {
+          "date": "2026-10-23",
+          "proxy": 98.9538,
+          "benchmark": 99.3505
+        },
+        {
+          "date": "2026-10-26",
+          "proxy": 99.3674,
+          "benchmark": 100.0424
+        },
+        {
+          "date": "2026-10-27",
+          "proxy": 99.3066,
+          "benchmark": 100.6396
+        },
+        {
+          "date": "2026-10-28",
+          "proxy": 98.528,
+          "benchmark": 100.9182
+        },
+        {
+          "date": "2026-10-29",
+          "proxy": 99.1363,
+          "benchmark": 100.6108
+        },
+        {
+          "date": "2026-10-30",
+          "proxy": 99.562,
+          "benchmark": 98.7822
+        },
+        {
+          "date": "2026-11-02",
+          "proxy": 99.4282,
+          "benchmark": 98.2782
+        },
+        {
+          "date": "2026-11-03",
+          "proxy": 98.674,
+          "benchmark": 98.6369
+        },
+        {
+          "date": "2026-11-04",
+          "proxy": 99.4647,
+          "benchmark": 100.1968
+        },
+        {
+          "date": "2026-11-05",
+          "proxy": 99.6715,
+          "benchmark": 95.8326
+        },
+        {
+          "date": "2026-11-06",
+          "proxy": 99.6594,
+          "benchmark": 96.134
+        },
+        {
+          "date": "2026-11-09",
+          "proxy": 99.708,
+          "benchmark": 98.3895
+        },
+        {
+          "date": "2026-11-10",
+          "proxy": 98.3942,
+          "benchmark": 98.0115
+        },
+        {
+          "date": "2026-11-11",
+          "proxy": 98.4428,
+          "benchmark": 99.2945
+        },
+        {
+          "date": "2026-11-12",
+          "proxy": 96.983,
+          "benchmark": 98.9429
+        },
+        {
+          "date": "2026-11-13",
+          "proxy": 96.5693,
+          "benchmark": 98.5424
+        },
+        {
+          "date": "2026-11-16",
+          "proxy": 96.5693,
+          "benchmark": 96.6517
+        },
+        {
+          "date": "2026-11-17",
+          "proxy": 96.7762,
+          "benchmark": 95.6605
+        },
+        {
+          "date": "2026-11-18",
+          "proxy": 97.5912,
+          "benchmark": 95.4403
+        },
+        {
+          "date": "2026-11-19",
+          "proxy": 97.7494,
+          "benchmark": 93.5142
+        },
+        {
+          "date": "2026-11-20",
+          "proxy": 99.0876,
+          "benchmark": 90.055
+        },
+        {
+          "date": "2026-11-23",
+          "proxy": 99.3796,
+          "benchmark": 94.3136
+        },
+        {
+          "date": "2026-11-24",
+          "proxy": 99.1363,
+          "benchmark": 93.8434
+        },
+        {
+          "date": "2026-11-25",
+          "proxy": 100.0487,
+          "benchmark": 93.6048
+        },
+        {
+          "date": "2026-11-27",
+          "proxy": 98.8686,
+          "benchmark": 95.0996
+        },
+        {
+          "date": "2026-11-30",
+          "proxy": 99.1606,
+          "benchmark": 95.7153
+        },
+        {
+          "date": "2026-12-01",
+          "proxy": 97.1776,
+          "benchmark": 96.4903
+        },
+        {
+          "date": "2026-12-02",
+          "proxy": 97.0803,
+          "benchmark": 96.452
+        },
+        {
+          "date": "2026-12-03",
+          "proxy": 97.1655,
+          "benchmark": 96.5135
+        },
+        {
+          "date": "2026-12-04",
+          "proxy": 97.944,
+          "benchmark": 95.0942
+        },
+        {
+          "date": "2026-12-07",
+          "proxy": 98.09,
+          "benchmark": 94.1229
+        },
+        {
+          "date": "2026-12-08",
+          "proxy": 97.7859,
+          "benchmark": 94.573
+        },
+        {
+          "date": "2026-12-09",
+          "proxy": 98.6253,
+          "benchmark": 94.5859
+        },
+        {
+          "date": "2026-12-10",
+          "proxy": 99.2093,
+          "benchmark": 91.8297
+        },
+        {
+          "date": "2026-12-11",
+          "proxy": 99.4891,
+          "benchmark": 92.0851
+        },
+        {
+          "date": "2026-12-14",
+          "proxy": 100.1703,
+          "benchmark": 91.0219
+        },
+        {
+          "date": "2026-12-15",
+          "proxy": 100.1582,
+          "benchmark": 89.8344
+        },
+        {
+          "date": "2026-12-16",
+          "proxy": 99.3187,
+          "benchmark": 90.885
+        },
+        {
+          "date": "2026-12-17",
+          "proxy": 98.0292,
+          "benchmark": 93.7849
+        },
+        {
+          "date": "2026-12-18",
+          "proxy": 97.7372,
+          "benchmark": 95.1497
+        },
+        {
+          "date": "2026-12-21",
+          "proxy": 97.2993,
+          "benchmark": 95.773
+        },
+        {
+          "date": "2026-12-22",
+          "proxy": 97.1776,
+          "benchmark": 95.3678
+        },
+        {
+          "date": "2026-12-23",
+          "proxy": 97.1898,
+          "benchmark": 96.1546
+        },
+        {
+          "date": "2026-12-24",
+          "proxy": 96.9221,
+          "benchmark": 96.8386
+        },
+        {
+          "date": "2026-12-28",
+          "proxy": 96.9221,
+          "benchmark": 96.6828
+        },
+        {
+          "date": "2026-12-29",
+          "proxy": 96.6545,
+          "benchmark": 96.3495
+        },
+        {
+          "date": "2026-12-30",
+          "proxy": 96.3139,
+          "benchmark": 95.5421
+        },
+        {
+          "date": "2026-12-31",
+          "proxy": 94.635,
+          "benchmark": 94.6842
+        }
+      ],
+      "proxies": [
+        {
+          "ticker": "TLT",
+          "name": "iShares 20+ Year Treasury Bond ETF",
+          "type": "ETF",
+          "region": "US",
+          "expense": "0.15% expense ratio (iShares; issuer page checked 2026-12-18)",
+          "liquidity_note": "December 31 volume 55.4 million shares, 1.78x its prior 20-session mean; the main long-duration Treasury ETF.",
+          "why_represents": "Holds 20-year-and-longer Treasuries, so its price falls when long yields rise: the inverse expression of the theme.",
+          "tracking_gap": "It is an inverse proxy: a rising-yield thesis is expressed by falling TLT, and the fund's duration falls as bonds age. Issuer: https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf"
+        }
+      ],
+      "events": [
+        {
+          "event_time_utc": "2026-12-09T19:00:00Z",
+          "title": "The Fed raised the target range a quarter point to 4.00-4.25% and projected a 4.6% funds rate for end-2027; TLT rose 0.86% and the S&P 500 was flat.",
+          "source": "Federal Reserve FOMC statement and projections (December 9, 2026); Yahoo Finance closes",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "type": "policy",
+          "proxy_ret": 0.8584,
+          "benchmark_ret": 0.0136,
+          "return_window": "event-day (2026-12-08 to 2026-12-09 completed common-session closes; decision at 2:00 p.m. ET)"
+        },
+        {
+          "event_time_utc": "2026-12-23T13:30:00Z",
+          "title": "November core PCE rose to 3.4%, a three-year high; the 10-year yield held above 5% and TLT was flat while the S&P 500 gained 0.82%.",
+          "source": "BEA Personal Income and Outlays, November 2026 (8:30 a.m. ET); CNBC; Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+          "type": "macro",
+          "proxy_ret": 0.0125,
+          "benchmark_ret": 0.8249,
+          "return_window": "event-day (2026-12-22 to 2026-12-23 completed common-session closes; release at 8:30 a.m. ET)"
+        },
+        {
+          "event_time_utc": "2026-12-29T21:00:00Z",
+          "title": "The 10-year Treasury yield rose to 5.064% as chip shares fell; TLT lost 0.28% while the S&P 500 slipped 0.34%.",
+          "source": "Market close report (December 29, 2026); Yahoo Finance closes",
+          "url": "https://ndaq.com/market-close-tuesday-december-29-2026-dow-50455-94-sp-500-7393-40-nasdaq-24936-33",
+          "type": "macro",
+          "proxy_ret": -0.2761,
+          "benchmark_ret": -0.3447,
+          "return_window": "event-day (2026-12-28 to 2026-12-29 completed common-session closes)"
+        },
+        {
+          "event_time_utc": "2026-12-30T19:00:00Z",
+          "title": "The Fed's December minutes showed almost all officials expect further rate increases; the 10-year closed at 5.056% and TLT fell 0.35% while the S&P 500 lost 0.84%.",
+          "source": "Federal Reserve FOMC minutes of December 8-9, 2026; CNBC; Yahoo Finance closes",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "type": "macro",
+          "proxy_ret": -0.3524,
+          "benchmark_ret": -0.838,
+          "return_window": "event-day (2026-12-29 to 2026-12-30 completed common-session closes; minutes released 2:00 p.m. ET)"
+        },
+        {
+          "event_time_utc": "2026-12-31T21:00:00Z",
+          "title": "A report that President Trump weighed new Iran strikes lifted Brent 7.1% and the 10-year Treasury yield to 5.200%; TLT fell 1.74% while the S&P 500 fell 0.90%.",
+          "source": "CNBC Treasury market report (December 31, 2026); The New York Times report via CNBC (late December 30); Yahoo Finance closes",
+          "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+          "type": "macro",
+          "proxy_ret": -1.7431,
+          "benchmark_ret": -0.8979,
+          "return_window": "event-day (2026-12-30 to 2026-12-31 completed common-session closes; Treasury market closed at 2:00 p.m. ET)"
+        }
+      ],
+      "depends_on": [
+        {
+          "event_name": "First session after the US strikes on Iran",
+          "due_date": "2027-01-04T14:30:00Z",
+          "why_matters": "Treasury markets were closed early on December 31 and shut on January 1 when President Trump announced strikes on Iran; the January 4 session is the first yield test of the strike risk.",
+          "if_bull": "The 10-year holds above 5.20% and TLT extends its slide.",
+          "if_bear": "The 10-year falls back below 5.10% as havens are bought."
+        },
+        {
+          "event_name": "FOMC decision",
+          "due_date": "2027-01-27T19:00:00Z",
+          "why_matters": "The next test of the 4.6% 2027 path; no projections are scheduled at this meeting, so the statement and press conference carry it. Calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "if_bull": "The Fed signals another hike and the 10-year holds above 5.00%.",
+          "if_bear": "The Fed pauses and the 10-year breaks below 4.80%."
+        },
+        {
+          "event_name": "US CPI, December",
+          "due_date": "2027-01-13T13:30:00Z",
+          "why_matters": "Inflation decides whether the long end re-prices higher; BLS schedule: https://www.bls.gov/schedule/news_release/cpi.htm",
+          "if_bull": "Core CPI stays near 3% and term premium rebuilds.",
+          "if_bear": "Core CPI cools and long yields keep falling."
+        }
+      ],
+      "theme_vs_noise": {
+        "persistence": true,
+        "breadth": true,
+        "volume_confirm": true,
+        "falsifiable_catalyst": true,
+        "repricing_logic": true,
+        "score": 5
+      }
+    }
+  ],
+  "market_snapshot": {
+    "week": "2026-W53",
+    "as_of_utc": "2026-12-31T21:00:00Z",
+    "data_quality": "production",
+    "news_as_of_utc": "2027-01-02T01:00:00Z",
+    "observation_note": "Equities and ETFs: December 31 completed 16:00 ET closes for the NYSE and Nasdaq and the 16:00 ET TSX close; all were full sessions and both markets are closed January 1 for New Year's Day, so the next session is January 4. US equity and ETF closes and volume are Yahoo daily rows. Treasury yields are the Yahoo index closes (^TNX, ^TYX, ^FVX); the cash Treasury market closed early at 2:00 p.m. ET. Brent is the ICE March 2027 settlement of $90.33, up 7.1% from the prior March settlement after the February contract expired (CNBC); Yahoo BZ=F carries the February settle of $87.03 on December 30 and $90.33 on December 31, so its series shows +3.79% across the roll. WTI is the NYMEX February settlement of $80.87, up 5.9%. Gold is the Yahoo GC=F February futures close of $3,596.70; spot gold closed at $3,576 (Kitco via 1Trader). USDCAD and the VIX are Yahoo daily closes, not equity fixings. After the cutoff, President Trump said late on January 1 that the US had struck Iran; markets were closed and no price in this strip reflects that news.",
+    "regime": {
+      "stance": "Oil shock into year-end: 10-year 5.20%, Brent $90",
+      "oneliner": "Stocks fell a fourth straight day and the 10-year yield ended 2026 at 5.20% as Brent jumped 7.1% on a report that Trump weighed new Iran strikes; late on January 1 the US and Israel did strike Iran.",
+      "keywords": [
+        "10Y 5.20%",
+        "Brent $90.33",
+        "VIX 17.69",
+        "Gold $3,576"
+      ]
+    },
+    "benchmarks": [
+      {
+        "ticker": "^GSPC",
+        "name": "SPX",
+        "value": 7265.6099,
+        "chg_1d": -0.8979,
+        "chg_unit": "%",
+        "observation_date": "2026-12-31",
+        "convention": "Equity index close, 16:00 ET"
+      },
+      {
+        "ticker": "^NDX",
+        "name": "NDX",
+        "value": 27264.3594,
+        "chg_1d": -1.0554,
+        "chg_unit": "%",
+        "observation_date": "2026-12-31",
+        "convention": "Equity index close, 16:00 ET"
+      },
+      {
+        "ticker": "^GSPTSE",
+        "name": "TSX",
+        "value": 35173.1016,
+        "chg_1d": -0.4128,
+        "chg_unit": "%",
+        "observation_date": "2026-12-31",
+        "convention": "TSX close, 16:00 ET; full session on December 31"
+      },
+      {
+        "ticker": "^TNX",
+        "name": "US 10Y",
+        "value": 5.2,
+        "chg_1d": 14.4,
+        "chg_unit": "bp",
+        "observation_date": "2026-12-31",
+        "convention": "Yahoo yield-index daily close; change in basis points; cash Treasury market closed early at 2:00 p.m. ET"
+      },
+      {
+        "ticker": "USDCAD=X",
+        "name": "USD/CAD",
+        "value": 1.4424,
+        "chg_1d": 0.0902,
+        "chg_unit": "%",
+        "observation_date": "2026-12-31",
+        "convention": "Yahoo daily FX close, not an equity fixing"
+      },
+      {
+        "ticker": "BZ=F",
+        "name": "Brent",
+        "value": 90.33,
+        "chg_1d": 7.1,
+        "chg_unit": "%",
+        "observation_date": "2026-12-31",
+        "convention": "ICE March 2027 Brent settlement, 90.33, +7.1% (CNBC); the February contract expired, so Yahoo BZ=F's December 30 row is the February contract at 87.03 and its series shows +3.79% across the roll"
+      },
+      {
+        "ticker": "CL=F",
+        "name": "WTI",
+        "value": 80.87,
+        "chg_1d": 5.91,
+        "chg_unit": "%",
+        "observation_date": "2026-12-31",
+        "convention": "NYMEX February 2027 WTI settlement, 80.87, +5.9% (CNBC)"
+      },
+      {
+        "ticker": "GC=F",
+        "name": "Gold",
+        "value": 3596.7,
+        "chg_1d": 1.7857,
+        "chg_unit": "%",
+        "observation_date": "2026-12-31",
+        "convention": "February 2027 gold futures close, Yahoo GC=F; spot gold $3,576 (Kitco via 1Trader)"
+      },
+      {
+        "ticker": "^VIX",
+        "name": "VIX",
+        "value": 17.69,
+        "chg_1d": 5.1724,
+        "chg_unit": "%",
+        "observation_date": "2026-12-31",
+        "convention": "Yahoo volatility index close, 16:15 ET"
+      }
+    ],
+    "yesterday_diff": [
+      {
+        "theme_id": "ai-capex-supercycle",
+        "change": "continuing",
+        "note": "Continuing: QQQ fell 2.69% on the week to $662.52, 1.06% of it on December 31 as oil lifted yields and the chip export law arrived."
+      },
+      {
+        "theme_id": "crypto-quantum-unwind",
+        "change": "continuing",
+        "note": "Continuing: IBIT rose 2.05% to $27.86 on December 31; bitcoin closed 2026 at $49,323 and slid to about $47,200 on January 1 after US strikes on Iran."
+      },
+      {
+        "theme_id": "gold-war-premium-unwind",
+        "change": "continuing",
+        "note": "Continuing: GLD rose 1.44% to $326.88 on December 31 as the Iran strike report revived haven demand, but fell 1.67% on the week."
+      },
+      {
+        "theme_id": "oil-war-premium",
+        "change": "continuing",
+        "note": "Continuing: XLE rose 1.06% on the week to $62.74 while Brent settled 7.1% higher at $90.33 on the Iran strike report."
+      },
+      {
+        "theme_id": "us-rates-repricing",
+        "change": "continuing",
+        "note": "Continuing: the 10-year closed at 5.200% and TLT fell 2.36% on the week to $77.79 as oil jumped."
+      },
+      {
+        "theme_id": "cyber-ai-defense-spend",
+        "change": "continuing",
+        "note": "Continuing: CIBR fell 1.23% to $122.77 on December 31 as cyber names took profits, after a 2.99% weekly gain."
+      },
+      {
+        "theme_id": "ca-bank-earnings-momentum",
+        "change": "dead",
+        "note": "Dead: ZEB fell 1.11% on the week to C$68.47 and is 3.00% lower on the month against a 0.64% gain for the TSX."
+      }
+    ]
+  },
+  "commentary": {
+    "week": "2026-W53",
+    "data_quality": "production",
+    "sources": [
+      {
+        "firm": "Federal Reserve",
+        "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026 (December 30)",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+        "key_takeaway": "Almost all participants judged further increases in the target range would likely be appropriate; most said progress on inflation had stalled, a couple saw merit in a 50 basis point move, and the target range is 4.00-4.25%.",
+        "related_themes": [
+          "us-rates-repricing",
+          "gold-war-premium-unwind",
+          "ai-capex-supercycle",
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "Federal Reserve",
+        "title": "FOMC statement, December 9, 2026",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "key_takeaway": "The Committee raised the target range a quarter point to 4.00-4.25% on a 12-0 vote and said it will deliver price stability; the December projections pointed to at least two more hikes in 2027.",
+        "related_themes": [
+          "us-rates-repricing",
+          "gold-war-premium-unwind",
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "Federal Reserve",
+        "title": "FOMC meeting calendar",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "key_takeaway": "The next meeting is January 26-27, 2027; no projections are scheduled at that meeting.",
+        "related_themes": [
+          "us-rates-repricing",
+          "gold-war-premium-unwind",
+          "ai-capex-supercycle",
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show (December 30)",
+        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+        "key_takeaway": "Almost all participants judged further increases would likely be appropriate; a couple saw merit in a 50 basis point move if inflation failed to progress; the dot plot pointed to at least two more hikes in 2027.",
+        "related_themes": [
+          "us-rates-repricing",
+          "gold-war-premium-unwind",
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "Stock market news for Dec. 30, 2026: Dow drops nearly 500 points as tech weakness drags market to a third losing day",
+        "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+        "key_takeaway": "The S&P 500 fell 0.84% to 7,331.44 and the Nasdaq 0.83%; Nvidia and Meta fell about 2% while CrowdStrike, Palo Alto Networks and Fortinet gained about 3% after the Gemini breach disclosure.",
+        "related_themes": [
+          "ai-capex-supercycle",
+          "cyber-ai-defense-spend",
+          "us-rates-repricing"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "Stock market news for Dec. 31, 2026 (December 31, 2026)",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+        "key_takeaway": "The S&P 500 fell 0.90% to 7,265.61, the Dow 0.88% to 49,520.78 and the Nasdaq 0.96% to 24,493.17 for a fourth straight loss; CME FedWatch showed a more than 85% chance of a January hike; cybersecurity names pulled back and Datadog fell about 4%.",
+        "related_themes": [
+          "ai-capex-supercycle",
+          "cyber-ai-defense-spend",
+          "us-rates-repricing"
+        ]
+      },
+      {
+        "firm": "Market close report",
+        "title": "Market Close - Tuesday, December 29, 2026: Dow 50,455.94, S&P 500 7,393.40, Nasdaq 24,936.33",
+        "url": "https://ndaq.com/market-close-tuesday-december-29-2026-dow-50455-94-sp-500-7393-40-nasdaq-24936-33",
+        "key_takeaway": "The S&P 500 fell 0.34% and the Nasdaq 0.61% as chip shares led declines; Micron fell 4.54% and Nvidia 1.23%; the 10-year yield was 5.06%.",
+        "related_themes": [
+          "ai-capex-supercycle",
+          "us-rates-repricing",
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "Gold falls to five-week low as dollar firms, Fed minutes signal more hikes (December 30)",
+        "url": "https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html",
+        "key_takeaway": "Spot gold fell 0.4% to $3,528.97 after touching $3,513.48, its lowest since November 25; February futures settled at $3,533.60; markets price an 85% chance of a January hike.",
+        "related_themes": [
+          "gold-war-premium-unwind",
+          "us-rates-repricing"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "Gold falls more than 1% as dollar firms, traders eye Fed minutes (December 29)",
+        "url": "https://www.cnbc.com/2026/12/29/gold-price-today-metals-federal-reserve.html",
+        "key_takeaway": "Spot gold slid 1.5% to $3,540.74 and February futures settled 1.1% lower at $3,564.20 as the dollar firmed and Treasury yields rose.",
+        "related_themes": [
+          "gold-war-premium-unwind"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities (December 30)",
+        "url": "https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html",
+        "key_takeaway": "Brent settled $2.34 lower at $87.03 and WTI $2.57 lower at $76.36 after EIA crude stocks rose 5 million barrels to 428.3 million versus a 2.1 million-barrel draw expected.",
+        "related_themes": [
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "Reuters via Euronext",
+        "title": "Oil prices up more than 3% on escalating Middle East attacks (December 22)",
+        "url": "https://live.euronext.com/en/financial-news/oil-prices-more-3-escalating-middle-east-attacks",
+        "key_takeaway": "Brent settled at $93.90, up 3.6%, and WTI at $84.34 after Houthi attacks on Saudi energy sites and four tankers on fire in the Strait of Hormuz.",
+        "related_themes": [
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "House of Saud",
+        "title": "Brent crude falls $3.25 to settle at $90.65 a barrel (December 23)",
+        "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026",
+        "key_takeaway": "The EIA reported an 828,000-barrel build to 423.3 million against a 764,000-barrel draw expected; Brent settled 3.46% lower and WTI 3.62% lower at $81.29.",
+        "related_themes": [
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "EIA",
+        "title": "Weekly Petroleum Status Report, week ended December 25, 2026 (December 30)",
+        "url": "https://ir.eia.gov/wpsr/summary.txt",
+        "key_takeaway": "Commercial crude inventories rose about 5.0 million barrels to 428.3 million, about 1% above the five-year average; distillate stocks rose 4.4 million barrels and gasoline fell 0.5 million.",
+        "related_themes": [
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "Trump says he will let export control bill become law without his signature (December 27)",
+        "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+        "key_takeaway": "Trump said he would not sign the Export Controls Modernization Act but would let it become law without his signature; it bars Nvidia's advanced Blackwell chips to China and requires congressional notification for other sales.",
+        "related_themes": [
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "PBS/AP",
+        "title": "Trump says he won't sign AI chips export control bill but it can become law without him (December 27)",
+        "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+        "key_takeaway": "The export controls become law January 1; the bill bans Nvidia's more advanced Blackwell chips to China and requires the administration to notify Congress when certain chips are approved for sale to China.",
+        "related_themes": [
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "ChipDispatch",
+        "title": "Congress passes AI-chip export curbs 331-0; Nvidia leads semiconductor selloff (December 22)",
+        "url": "https://chipdispatch.com/articles/congress-approves-ai-chip-export-curbs-331-0-sending-bill-to-trump",
+        "key_takeaway": "The House passed the Export Controls Modernization Act 331-0; S&P Global cut Nvidia to AA- and Nvidia fell 4.6% while the semiconductor ETF lost 4.7%.",
+        "related_themes": [
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "PCE inflation November: core inflation accelerated to a three-year high (December 23)",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+        "key_takeaway": "Headline PCE was 3.8% year over year and core PCE rose to 3.4%, a three-year high; the 10-year Treasury yield rose above 5.02%.",
+        "related_themes": [
+          "us-rates-repricing",
+          "gold-war-premium-unwind",
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "Google",
+        "title": "Unauthorized external access to a standalone cloud testing environment (December 29)",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "key_takeaway": "An attacker exploited a vulnerability involving an employee credential to copy code from two Gemini 4 models, Hydrogen and Carbon, on December 24-25; Google saw no access to customer, user or training data.",
+        "related_themes": [
+          "cyber-ai-defense-spend",
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "CBS News",
+        "title": "Hacker stole code from two of Google's Gemini AI models (December 29)",
+        "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach",
+        "key_takeaway": "Alphabet said the hacker used an employee's credentials to enter a cloud testing environment hosting Gemini 4 Hydrogen and Gemini 4 Carbon; Google blocked the access.",
+        "related_themes": [
+          "cyber-ai-defense-spend"
+        ]
+      },
+      {
+        "firm": "NBC News (Reuters)",
+        "title": "Google says hacker stole code of two Gemini AI models in data breach (December 29)",
+        "url": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960",
+        "key_takeaway": "Repeated reporting that the attacker exploited a vulnerability involving an employee credential; experts called it the first disclosed theft of AI technology from a major Silicon Valley firm.",
+        "related_themes": [
+          "cyber-ai-defense-spend"
+        ]
+      },
+      {
+        "firm": "BleepingComputer",
+        "title": "Google confirms hackers stole Gemini 4 AI model code in breach (December 29)",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+        "key_takeaway": "Alphabet's Form 8-K said the attack occurred on December 24 and 25 and the attacker exploited an employee credential to breach a standalone cloud testing environment.",
+        "related_themes": [
+          "cyber-ai-defense-spend"
+        ]
+      },
+      {
+        "firm": "BreachNews",
+        "title": "Halo takes hosted HaloPSA platform offline after public Halo2Shell exploit (December 28)",
+        "url": "https://breachnews.com/cyber-attacks/halopsa-hosted-platform-offline-halo2shell-public-exploit",
+        "key_takeaway": "Halo Service Solutions took every hosted HaloPSA instance offline on December 27 after a researcher published the Halo2Shell exploit chain at about 20:35 UTC; hosted instances were patched and restored on December 28.",
+        "related_themes": [
+          "cyber-ai-defense-spend"
+        ]
+      },
+      {
+        "firm": "Buckrail",
+        "title": "Gordon declares state of emergency over cyberattacks on Wyo servers (December 28)",
+        "url": "https://buckrail.com/gordon-declares-state-of-emergency-over-cyberattacks-on-wyo-servers/",
+        "key_takeaway": "Wyoming Governor Mark Gordon declared a state of emergency after four attacks in the last month on state systems; five National Guard members were assigned during a Monday afternoon press conference.",
+        "related_themes": [
+          "cyber-ai-defense-spend"
+        ]
+      },
+      {
+        "firm": "Morningstar / Dow Jones",
+        "title": "Cybersecurity stocks climb amid high-profile cyberattacks (December 30)",
+        "url": "https://www.morningstar.com/news/dow-jones/202612302952/cybersecurity-stocks-climb-amid-high-profile-cyberattacks",
+        "key_takeaway": "Cybersecurity stocks climbed amid heightened concerns about cyber threats following several high-profile attacks, including the Google Gemini breach and an incident at RS Group.",
+        "related_themes": [
+          "cyber-ai-defense-spend"
+        ]
+      },
+      {
+        "firm": "Bitcoin Magazine",
+        "title": "Bitcoin price roars toward $50,000 in late-day rally (December 30)",
+        "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+        "key_takeaway": "Bitcoin reached $49,946.35 at 5:11 p.m. ET in a late surge after US stocks closed lower, with about $32.3 million of short positions liquidated; the move began at 4:13 p.m. ET and no clear news cause was established.",
+        "related_themes": [
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "BBN Times",
+        "title": "Bitcoin price today: BTC jumps to within $54 of $50,000 as it shrugs off Fed warning (December 30)",
+        "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-nears-50000-fed-minutes",
+        "key_takeaway": "Bitcoin rose from about $48,200 to $49,946 in roughly an hour after the US close; US spot bitcoin ETFs lost $12.7 million on Tuesday, ending three days of inflows; the Fear and Greed Index was 10.",
+        "related_themes": [
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "TokenPost",
+        "title": "Bitcoin climbs above $51,000 on OKX with 4.34% intraday gain (December 30)",
+        "url": "https://www.tokenpost.com/news/investing/84420",
+        "key_takeaway": "Bitcoin was quoted at $51,011.30 on OKX, a 4.34% intraday gain, as the late-evening rally extended.",
+        "related_themes": [
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "Statistics Canada",
+        "title": "Gross domestic product by industry, October 2026 (December 23)",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm",
+        "key_takeaway": "Real GDP rose 0.2% in October after a 0.3% contraction, led by a 3.2% jump in mining and oil extraction while services fell 0.2%.",
+        "related_themes": [
+          "ca-bank-earnings-momentum"
+        ]
+      },
+      {
+        "firm": "Bank of Canada",
+        "title": "Policy interest rate",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+        "key_takeaway": "The Bank of Canada raised its policy rate 25 basis points to 2.75% on December 9, 2026; the next decision is January 27, 2027.",
+        "related_themes": [
+          "ca-bank-earnings-momentum"
+        ]
+      },
+      {
+        "firm": "OPEC",
+        "title": "OPEC+ 43rd ministerial meeting statement (November 29)",
+        "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+        "key_takeaway": "The group deferred its 2027 output levels to a June 6, 2027 meeting, or earlier if market conditions permit, and kept December quotas into January.",
+        "related_themes": [
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "Invesco",
+        "title": "QQQ ETF facts and fees",
+        "url": "https://www.invesco.com/qqq-etf/en/home.html",
+        "key_takeaway": "QQQ total expense ratio 0.18%; the fund holds the Nasdaq-100 and is among the most liquid US ETFs.",
+        "related_themes": [
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "iShares",
+        "title": "iShares Bitcoin Trust ETF (IBIT)",
+        "url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+        "key_takeaway": "IBIT sponsor fee 0.25%; the fund holds spot bitcoin and is the largest US spot bitcoin ETF.",
+        "related_themes": [
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "SPDR Gold Shares",
+        "title": "SPDR Gold Shares (GLD)",
+        "url": "https://www.spdrgoldshares.com/",
+        "key_takeaway": "GLD expense ratio 0.40%; the fund holds allocated gold bullion.",
+        "related_themes": [
+          "gold-war-premium-unwind"
+        ]
+      },
+      {
+        "firm": "State Street",
+        "title": "Energy Select Sector SPDR Fund (XLE)",
+        "url": "https://www.ssga.com/us/en/intermediary/etfs/funds/the-energy-select-sector-spdr-fund-xle",
+        "key_takeaway": "XLE gross expense ratio 0.08%; the fund holds integrated oil and oil-services companies.",
+        "related_themes": [
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "iShares",
+        "title": "iShares 20+ Year Treasury Bond ETF (TLT)",
+        "url": "https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf",
+        "key_takeaway": "TLT expense ratio 0.15%; the fund holds 20-year-and-longer Treasuries.",
+        "related_themes": [
+          "us-rates-repricing"
+        ]
+      },
+      {
+        "firm": "First Trust",
+        "title": "First Trust NASDAQ Cybersecurity ETF (CIBR)",
+        "url": "https://www.ftportfolios.com/retail/etf/etfsummary.aspx?Ticker=CIBR",
+        "key_takeaway": "CIBR total expense ratio 0.58%; the fund holds listed cybersecurity and network-security companies.",
+        "related_themes": [
+          "cyber-ai-defense-spend"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes (December 31, 2026)",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+        "key_takeaway": "Brent rose 7% to close at $90.33 and WTI 5.9% to settle at $80.87 after The New York Times reported Trump was weighing major new strikes on Iran; Brent gained 48% and WTI 41% in 2026.",
+        "related_themes": [
+          "oil-war-premium",
+          "us-rates-repricing",
+          "gold-war-premium-unwind"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report (December 31, 2026)",
+        "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+        "key_takeaway": "The 10-year yield rose more than 14 basis points to 5.20%, the first year-end above 5.1% since 2000; the 2-year rose to 4.983% and the 30-year to 5.581% after The New York Times reported Trump was seriously weighing new Iran strikes.",
+        "related_themes": [
+          "us-rates-repricing",
+          "gold-war-premium-unwind",
+          "ai-capex-supercycle",
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "CNBC",
+        "title": "Copper prices jump the most since July 2025 after Trump's 15% tariff (December 31, 2026)",
+        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "key_takeaway": "Trump put a 15% tariff on refined copper imports from January 1, rising to 30% from January 1, 2028; copper futures rose about 10% and Freeport-McMoRan 12.5%.",
+        "related_themes": [
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "Reuters",
+        "title": "US stocks stumble to end 2026, down for fourth straight day (December 31, 2026)",
+        "url": "https://finance.yahoo.com/news/wall-st-headed-weakest-since-144555348.html",
+        "key_takeaway": "The S&P 500 lost 65.83 points, or 0.90%, to 7,265.61 and the Nasdaq 0.96% to 24,493.17; reports that Trump was weighing new Iran strikes sparked an oil surge that lifted Treasury yields; the S&P 500 gained 6.14% in 2026.",
+        "related_themes": [
+          "us-rates-repricing",
+          "oil-war-premium",
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "Reuters",
+        "title": "US weekly jobless claims edge up from cyber-attack induced lows (December 31, 2026)",
+        "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-edged-140924925.html",
+        "key_takeaway": "Initial claims rose 6,000 to 188,000 for the week ended December 26, against 190,000 expected, from a revised 182,000; cyberattacks on state benefits systems muddied the reading.",
+        "related_themes": [
+          "us-rates-repricing"
+        ]
+      },
+      {
+        "firm": "Reuters",
+        "title": "US chip curbs on China set to become law, risking renewed trade tensions (January 1, 2027)",
+        "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+        "key_takeaway": "The Export Controls Modernization Act becomes law without Trump's signature; Beijing warned of countermeasures and Reuters reported it is weighing broader rare-earth export restrictions, including a possible ban.",
+        "related_themes": [
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "InvestingLive via TradingView",
+        "title": "China vows chip-law retaliation, but January 10 is the first real rare earth test (January 1, 2027)",
+        "url": "https://www.tradingview.com/news/forexlive:ad6ed2328094b:0-china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/",
+        "key_takeaway": "China's suspension of its broader rare-earth export controls carries a January 10 deadline and the chip law sits outside the tariff truce, making that date the first hard test of Beijing's response.",
+        "related_themes": [
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "Reuters via Yahoo Finance",
+        "title": "Trump says US struck Iran in missile, aerial and drone attack (January 1, 2027)",
+        "url": "https://yahoo.com/news/us/articles/trump-says-us-struck-iran-233112365.html",
+        "key_takeaway": "Trump said the United States struck Iran on January 1 in a missile, aerial and drone attack and warned Iran's energy infrastructure would be obliterated if it attacked regional energy.",
+        "related_themes": [
+          "oil-war-premium",
+          "gold-war-premium-unwind",
+          "us-rates-repricing",
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "Politico via Yahoo Finance",
+        "title": "US and Israel launch new strikes on Iran (January 1, 2027)",
+        "url": "https://yahoo.com/news/politics/articles/trump-launches-strikes-iran-232838506.html",
+        "key_takeaway": "The US and Israel launched a major new round of airstrikes on Iran late Friday Eastern time; Trump announced the strikes on Truth Social and said they should have been done long ago.",
+        "related_themes": [
+          "oil-war-premium",
+          "gold-war-premium-unwind"
+        ]
+      },
+      {
+        "firm": "Associated Press via Yahoo Finance",
+        "title": "President Trump says US and Israel have launched joint campaign against Iran (January 1, 2027)",
+        "url": "https://yahoo.com/news/world/articles/iranian-state-media-reports-explosions-224108629.html",
+        "key_takeaway": "Trump said the US and Israel launched new joint strikes on Iran; Iran's state broadcaster said it had fired a first wave of missiles toward Israel and air raid sirens sounded in Jerusalem.",
+        "related_themes": [
+          "oil-war-premium",
+          "gold-war-premium-unwind",
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "The Guardian",
+        "title": "Middle East crisis live: Trump says US conducted major strikes on Iran (January 1, 2027)",
+        "url": "https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "key_takeaway": "Live coverage of the January 1 US and Israeli strikes on Iran, Trump's Truth Social announcement, Iranian missile launches at Israel and the Israeli home-front alerts.",
+        "related_themes": [
+          "oil-war-premium",
+          "gold-war-premium-unwind"
+        ]
+      },
+      {
+        "firm": "Cointelegraph",
+        "title": "Bitcoin starts 2027 below $50K after 43.6% annual loss (January 1, 2027)",
+        "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+        "key_takeaway": "Bitcoin ended 2026 down 43.6%, including a 17.2% December decline; CoinGlass put 24-hour crypto long liquidations at $182 million.",
+        "related_themes": [
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "Cointelegraph",
+        "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (January 1, 2027)",
+        "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
+        "key_takeaway": "US spot bitcoin ETFs recorded $7.29 billion of net outflows in 2026, their first calendar year of withdrawals, with $155.9 million returning in the final week.",
+        "related_themes": [
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "BSC News",
+        "title": "Bitcoin price sinks 4% to $47,170 as Iran strike reports spread (January 1, 2027)",
+        "url": "https://bsc.news/news/bitcoin-btc-price-sinks-47000-iran",
+        "key_takeaway": "Bitcoin fell to $47,170, down about 4% in 24 hours, as reports of strikes on Iran spread late on January 1; it had peaked at $49,595 at 11:05 UTC.",
+        "related_themes": [
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "Bloomingbit",
+        "title": "Bitcoin slides after US strikes on Iran, putting $47,000 level at risk (January 1, 2027)",
+        "url": "https://en.bloomingbit.io/feed/news/127854",
+        "key_takeaway": "Bitcoin traded around $47,400, down about 4% from a day earlier, after the US and Israel resumed strikes on Iran; about $170 million of futures positions were liquidated in the hour the airstrike prospect came into focus.",
+        "related_themes": [
+          "crypto-quantum-unwind"
+        ]
+      },
+      {
+        "firm": "1Trader (Kitco quotes)",
+        "title": "Gold price today 1 Jan 2027: XAUUSD rebounds to $3,576 (January 1, 2027)",
+        "url": "https://1trader.com/en/gold-price-2027-01-01",
+        "key_takeaway": "Spot gold ended the last trading day of 2026 around $3,576, up about 1.45%, as worries that the US could strike Iran sent oil sharply higher; gold fell about 17.4% in 2026, its steepest annual fall since 2013.",
+        "related_themes": [
+          "gold-war-premium-unwind",
+          "us-rates-repricing"
+        ]
+      },
+      {
+        "firm": "NDAQ Market Close",
+        "title": "Market Close — Thursday, December 31, 2026: Dow 49,520.78, S&P 500 7,265.61, Nasdaq 24,493.17 (December 31, 2026)",
+        "url": "https://ndaq.com/market-close-thursday-december-31-2026",
+        "key_takeaway": "Stocks closed lower on the final trading day of 2026 as oil climbed on reports that Trump was weighing new Iran strikes; the 2-year Treasury yield jumped to 4.983% and Micron fell 2.61%.",
+        "related_themes": [
+          "us-rates-repricing",
+          "ai-capex-supercycle",
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "BNN Bloomberg",
+        "title": "U.S. stocks losing ground, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026 (December 31, 2026)",
+        "url": "https://bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026",
+        "key_takeaway": "The 10-year Treasury yield rose to 5.21% from 5.06% and the 2-year climbed to 4.99% from 4.83% as a broad selloff hit stocks and oil surged; about 95% of S&P 500 stocks fell.",
+        "related_themes": [
+          "us-rates-repricing",
+          "ai-capex-supercycle"
+        ]
+      },
+      {
+        "firm": "The White House",
+        "title": "Further strengthening actions taken to adjust imports of copper into the United States (December 30, 2026)",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+        "key_takeaway": "Proclamation imposing a 15% additional duty on refined copper imports from January 1, 2027, rising to 30% from January 1, 2028.",
+        "related_themes": [
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "The War Zone via Yahoo Finance",
+        "title": "Trump mulls new Iran strikes while Pentagon reworks contingency plans for a retaliation from Cuba (December 31, 2026)",
+        "url": "https://yahoo.com/news/politics/articles/trump-mulls-iran-strikes-while-203829451.html",
+        "key_takeaway": "Trump told Axios on December 31 he had not made a decision on new Iran strikes; Iranian foreign minister Araghchi said Iran's forces were loaded and locked; tankers were heading back toward the Middle East.",
+        "related_themes": [
+          "oil-war-premium",
+          "gold-war-premium-unwind"
+        ]
+      },
+      {
+        "firm": "Xinhua",
+        "title": "Trump weighs new strikes on Iran: U.S. media (December 30, 2026)",
+        "url": "https://english.news.cn/20261231/f1103ab4e630492a8e0f162bfb27d039/c.html",
+        "key_takeaway": "Senior US officials gathered at Mar-a-Lago on Wednesday evening to discuss Iran options after weeks of stalled diplomacy, US media reported; no decision had been made.",
+        "related_themes": [
+          "oil-war-premium",
+          "gold-war-premium-unwind"
+        ]
+      },
+      {
+        "firm": "The Gold Herald (Bloomberg via Swissinfo)",
+        "title": "Markets close 2026 with Brent near $90, the 10-year yield at 5.2% and the dollar at a 22-month high (December 31, 2026)",
+        "url": "https://thegoldherald.com/news/gh-news-20261231-year-end-close-brent-90-ten-year-5-2pct",
+        "key_takeaway": "Brent jumped about 7% to settle above $90 and the 10-year yield closed near 5.2%, its highest year-end since 1999; the dollar hit a 22-month high and spot gold gained about 1.3%.",
+        "related_themes": [
+          "us-rates-repricing",
+          "gold-war-premium-unwind",
+          "oil-war-premium"
+        ]
+      },
+      {
+        "firm": "Bloomberg",
+        "title": "China set to start with measured retaliation over US chip curbs (December 30, 2026)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html",
+        "key_takeaway": "China is likely to take small steps of retaliation when the US chip curbs take effect while keeping bigger countermeasures, including rare-earth restrictions, in reserve.",
+        "related_themes": [
+          "ai-capex-supercycle"
+        ]
+      }
+    ]
+  }
+}

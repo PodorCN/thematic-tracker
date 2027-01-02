@@ -1,0 +1,363 @@
+schema_v: 1
+id: cyber-ai-defense-spend
+week: 2026-W53
+title: 'Cyber: Gemini Breach Caps a 72% Year'
+status: Continuing
+status_note: 'Continuing: CIBR fell 1.23% to $122.77 on December 31 as cyber names took profits; volume faded to 1.04x average.'
+conviction: Med
+horizon: Tactical 2-8w
+created_at: '2026-12-18'
+updated_at: '2027-01-01'
+data_quality: production
+summary: Cybersecurity stocks closed a record year with a pause. CIBR returned +2.99% over one week against -2.22% for the S&P 500, +21.31% over one month and +71.83% in 2026, closing at $122.77. The fund rose 3.03% on December 30 to a record $124.30 after Alphabet's Gemini breach, then fell 1.23% on December 31 as traders took profits and volume faded to 1.04 times average; Datadog dropped about 4% on a reported hack. Continuing means attacks on AI keep forcing budgets higher; watch Palo Alto's February results.
+chain:
+- when: Dec 24
+  label: The group closed at records before Christmas
+  detail: CIBR rose 0.84% to a record $119.20 while the S&P 500 gained 0.71%.
+- when: Dec 29
+  label: Google disclosed stolen Gemini model code
+  detail: An intruder copied code from two Gemini 4 models; CIBR rose 1.35% and the S&P 500 fell 0.34%.
+- when: Dec 30
+  label: Security stocks rallied on 1.86x average volume
+  detail: CIBR rose 3.03% to a record $124.30; CrowdStrike, Palo Alto and Fortinet each gained about 3%.
+- when: Dec 31
+  label: The rally paused and volume faded
+  detail: CIBR fell 1.23% on 1.04x average volume and Palo Alto 1.67%; the S&P 500 lost 0.90%.
+body_text: |-
+  CIBR closed at $122.77 on December 31, down 1.23%, 2.99% higher over one week against a 2.22% fall for the S&P 500, 21.31% higher over one month and 71.83% higher in 2026.
+
+  The trigger was a new AI security breach. Alphabet disclosed on December 29 that an intruder used an employee credential to enter a cloud testing environment and copy code from two Gemini 4 models, Hydrogen and Carbon; the intrusion happened on December 24 and 25. CIBR rose 1.35% on December 29 and 3.03% on December 30 to a record $124.30 on 6.2 million shares, 1.86 times its prior 20-session average volume. On December 31 the group paused: CIBR fell 1.23%, Palo Alto Networks 1.67% and Okta 2.00% while the S&P 500 fell 0.90%, and Datadog dropped about 4% after a report that it had been hacked.
+
+  The prior expectation was steady, discretionary security budgets. The marginal change is that AI-era attacks now force emergency spending. The competing explanation is that the December 30 spike was momentum buying. So what: watch Palo Alto's February results and CrowdStrike's March results.
+explainer: 'Snapshot uses December 31 US closes (21:00 UTC). CIBR returns use Yahoo quote.close, split adjusted and distributions excluded, so they are price returns. 1W anchors December 24, 1M November 30, and YTD the last session of 2026, so year-to-date reads 0.00% until the first 2027 session; the 2026 return quoted here runs from December 31, 2025. Volume confirmation needs 1.25 times the prior 20 sessions; CIBR''s December 31 volume was 1.04x, so it fails this edition (December 30 was 1.86x). Record close: $124.30 on December 30. The Gemini disclosure is from Alphabet''s December 29 blog post and 8-K, reported by CBS News and NBC News; the intrusion occurred December 24-25. The December 31 cyber moves and the Datadog report are from CNBC''s December 31 market blog.'
+performance:
+  proxy_ticker: CIBR
+  proxy_price: 122.77
+  currency: USD
+  return_type: price
+  ret_1w: 2.995
+  ret_1m: 21.3142
+  ret_ytd: 0.0
+  benchmark_ticker: ^GSPC
+  benchmark_name: S&P 500
+  benchmark_ret_1w: -2.2248
+  benchmark_ret_1m: -1.0772
+  benchmark_ret_ytd: 0.0
+  excess_1w: 5.2198
+  excess_1m: 22.3914
+  excess_ytd: 0.0
+  as_of_utc: '2026-12-31T21:00:00Z'
+  source: Yahoo Finance daily quote.close (split adjusted, distributions excluded); https://query1.finance.yahoo.com/v8/finance/chart/CIBR?period1=1761955200&period2=1798938104&interval=1d&events=div%2Csplits
+  benchmark_rationale: The S&P 500 is the opportunity cost for a US equity or fund proxy; the comparison is equity-to-equity, not a bond or commodity return.
+series:
+- date: '2026-09-08'
+  proxy: 100.0
+  benchmark: 100.0
+- date: '2026-09-09'
+  proxy: 100.4999
+  benchmark: 99.5157
+- date: '2026-09-10'
+  proxy: 100.1596
+  benchmark: 98.9337
+- date: '2026-09-11'
+  proxy: 100.4148
+  benchmark: 99.7845
+- date: '2026-09-14'
+  proxy: 106.4248
+  benchmark: 99.3023
+- date: '2026-09-15'
+  proxy: 107.4354
+  benchmark: 98.8559
+- date: '2026-09-16'
+  proxy: 106.6908
+  benchmark: 98.4139
+- date: '2026-09-17'
+  proxy: 108.1374
+  benchmark: 99.534
+- date: '2026-09-18'
+  proxy: 106.2334
+  benchmark: 99.7
+- date: '2026-09-21'
+  proxy: 109.6585
+  benchmark: 101.1882
+- date: '2026-09-22'
+  proxy: 109.1107
+  benchmark: 101.1875
+- date: '2026-09-23'
+  proxy: 110.6372
+  benchmark: 100.4237
+- date: '2026-09-24'
+  proxy: 109.7649
+  benchmark: 100.3989
+- date: '2026-09-25'
+  proxy: 107.3822
+  benchmark: 100.9108
+- date: '2026-09-28'
+  proxy: 108.1481
+  benchmark: 100.1325
+- date: '2026-09-29'
+  proxy: 108.4672
+  benchmark: 99.9651
+- date: '2026-09-30'
+  proxy: 109.6585
+  benchmark: 99.7136
+- date: '2026-10-01'
+  proxy: 110.3925
+  benchmark: 99.9079
+- date: '2026-10-02'
+  proxy: 111.3711
+  benchmark: 100.6412
+- date: '2026-10-05'
+  proxy: 112.7646
+  benchmark: 101.3088
+- date: '2026-10-06'
+  proxy: 115.0197
+  benchmark: 101.895
+- date: '2026-10-07'
+  proxy: 113.3603
+  benchmark: 101.6713
+- date: '2026-10-08'
+  proxy: 112.9667
+  benchmark: 101.1968
+- date: '2026-10-09'
+  proxy: 117.0088
+  benchmark: 101.7987
+- date: '2026-10-12'
+  proxy: 114.6687
+  benchmark: 101.7426
+- date: '2026-10-13'
+  proxy: 114.3176
+  benchmark: 101.7193
+- date: '2026-10-14'
+  proxy: 110.35
+  benchmark: 100.5919
+- date: '2026-10-15'
+  proxy: 110.1266
+  benchmark: 100.9193
+- date: '2026-10-16'
+  proxy: 105.1165
+  benchmark: 99.8165
+- date: '2026-10-19'
+  proxy: 106.2866
+  benchmark: 100.2243
+- date: '2026-10-20'
+  proxy: 106.7971
+  benchmark: 100.5089
+- date: '2026-10-21'
+  proxy: 109.7011
+  benchmark: 101.0901
+- date: '2026-10-22'
+  proxy: 109.3607
+  benchmark: 99.8685
+- date: '2026-10-23'
+  proxy: 112.8816
+  benchmark: 99.3505
+- date: '2026-10-26'
+  proxy: 115.3388
+  benchmark: 100.0424
+- date: '2026-10-27'
+  proxy: 116.6365
+  benchmark: 100.6396
+- date: '2026-10-28'
+  proxy: 114.7963
+  benchmark: 100.9182
+- date: '2026-10-29'
+  proxy: 111.6902
+  benchmark: 100.6108
+- date: '2026-10-30'
+  proxy: 107.4673
+  benchmark: 98.7822
+- date: '2026-11-02'
+  proxy: 102.9146
+  benchmark: 98.2782
+- date: '2026-11-03'
+  proxy: 103.4145
+  benchmark: 98.6369
+- date: '2026-11-04'
+  proxy: 103.5634
+  benchmark: 100.1968
+- date: '2026-11-05'
+  proxy: 96.8089
+  benchmark: 95.8326
+- date: '2026-11-06'
+  proxy: 96.8408
+  benchmark: 96.134
+- date: '2026-11-09'
+  proxy: 100.7127
+  benchmark: 98.3895
+- date: '2026-11-10'
+  proxy: 100.6595
+  benchmark: 98.0115
+- date: '2026-11-11'
+  proxy: 102.3827
+  benchmark: 99.2945
+- date: '2026-11-12'
+  proxy: 102.6061
+  benchmark: 98.9429
+- date: '2026-11-13'
+  proxy: 101.0956
+  benchmark: 98.5424
+- date: '2026-11-16'
+  proxy: 99.1703
+  benchmark: 96.6517
+- date: '2026-11-17'
+  proxy: 97.5747
+  benchmark: 95.6605
+- date: '2026-11-18'
+  proxy: 102.1806
+  benchmark: 95.4403
+- date: '2026-11-19'
+  proxy: 102.4997
+  benchmark: 93.5142
+- date: '2026-11-20'
+  proxy: 97.2556
+  benchmark: 90.055
+- date: '2026-11-23'
+  proxy: 100.9254
+  benchmark: 94.3136
+- date: '2026-11-24'
+  proxy: 100.3723
+  benchmark: 93.8434
+- date: '2026-11-25'
+  proxy: 100.8722
+  benchmark: 93.6048
+- date: '2026-11-27'
+  proxy: 103.9145
+  benchmark: 95.0996
+- date: '2026-11-30'
+  proxy: 107.6481
+  benchmark: 95.7153
+- date: '2026-12-01'
+  proxy: 107.7651
+  benchmark: 96.4903
+- date: '2026-12-02'
+  proxy: 108.7331
+  benchmark: 96.452
+- date: '2026-12-03'
+  proxy: 117.796
+  benchmark: 96.5135
+- date: '2026-12-04'
+  proxy: 118.5725
+  benchmark: 95.0942
+- date: '2026-12-07'
+  proxy: 114.4985
+  benchmark: 94.1229
+- date: '2026-12-08'
+  proxy: 119.7107
+  benchmark: 94.573
+- date: '2026-12-09'
+  proxy: 116.5727
+  benchmark: 94.5859
+- date: '2026-12-10'
+  proxy: 112.9773
+  benchmark: 91.8297
+- date: '2026-12-11'
+  proxy: 112.8391
+  benchmark: 92.0851
+- date: '2026-12-14'
+  proxy: 111.7009
+  benchmark: 91.0219
+- date: '2026-12-15'
+  proxy: 113.573
+  benchmark: 89.8344
+- date: '2026-12-16'
+  proxy: 115.4239
+  benchmark: 90.885
+- date: '2026-12-17'
+  proxy: 118.7108
+  benchmark: 93.7849
+- date: '2026-12-18'
+  proxy: 123.7741
+  benchmark: 95.1497
+- date: '2026-12-21'
+  proxy: 125.5186
+  benchmark: 95.773
+- date: '2026-12-22'
+  proxy: 124.391
+  benchmark: 95.3678
+- date: '2026-12-23'
+  proxy: 125.7419
+  benchmark: 96.1546
+- date: '2026-12-24'
+  proxy: 126.795
+  benchmark: 96.8386
+- date: '2026-12-28'
+  proxy: 126.6142
+  benchmark: 96.6828
+- date: '2026-12-29'
+  proxy: 128.3268
+  benchmark: 96.3495
+- date: '2026-12-30'
+  proxy: 132.22
+  benchmark: 95.5421
+- date: '2026-12-31'
+  proxy: 130.5925
+  benchmark: 94.6842
+proxies:
+- ticker: CIBR
+  name: First Trust NASDAQ Cybersecurity ETF
+  type: ETF
+  region: US
+  expense: 0.58% total expense ratio (First Trust; issuer page, fee as of 2/2/2026)
+  liquidity_note: December 31 volume 3.6 million shares, 1.04x its prior 20-session mean (1.86x on December 30); broad cybersecurity basket.
+  why_represents: Holds listed cybersecurity and network-security companies whose revenue rises when attacks force spending.
+  tracking_gap: 'It is a global basket of security vendors, not a pure US government-spending proxy, and is cap-weighted toward leaders. Issuer: https://www.ftportfolios.com/retail/etf/etfsummary.aspx?Ticker=CIBR'
+events:
+- event_time_utc: '2026-12-24T18:00:00Z'
+  title: CIBR rose 0.84% to a record $119.20 while the S&P 500 gained 0.71% as cybersecurity stocks closed at highs before Christmas.
+  source: CNBC market report (December 24, 2026); Yahoo Finance closes
+  url: https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html
+  type: macro
+  proxy_ret: 0.8375
+  benchmark_ret: 0.7114
+  return_window: event-day (2026-12-23 to 2026-12-24 completed common-session closes; 13:00 ET early close)
+- event_time_utc: '2026-12-28T21:00:00Z'
+  title: Wyoming declared a state of emergency after AI-assisted attacks on state servers and Halo took hosted HaloPSA offline; CIBR slipped 0.14% while the S&P 500 fell 0.16%.
+  source: Buckrail and BreachNews (December 28, 2026); Yahoo Finance closes
+  url: https://buckrail.com/gordon-declares-state-of-emergency-over-cyberattacks-on-wyo-servers/
+  type: geopolitics
+  proxy_ret: -0.1426
+  benchmark_ret: -0.1609
+  return_window: event-day (2026-12-24 to 2026-12-28 completed common-session closes)
+- event_time_utc: '2026-12-29T21:00:00Z'
+  title: Alphabet disclosed that an intruder copied code from two Gemini 4 models using an employee credential; CIBR rose 1.35% while the S&P 500 fell 0.34%.
+  source: CBS News (December 29, 2026); Google security blog; Yahoo Finance closes
+  url: https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach
+  type: geopolitics
+  proxy_ret: 1.3526
+  benchmark_ret: -0.3447
+  return_window: event-day (2026-12-28 to 2026-12-29 completed common-session closes)
+- event_time_utc: '2026-12-30T21:00:00Z'
+  title: Cyber stocks rose for a second day after the Gemini breach; CIBR gained 3.03% to a record $124.30 on 1.86x its 20-session average volume, with HACK up 3.70%.
+  source: CNBC market report (December 30, 2026); Yahoo Finance closes
+  url: https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html
+  type: geopolitics
+  proxy_ret: 3.0338
+  benchmark_ret: -0.838
+  return_window: event-day (2026-12-29 to 2026-12-30 completed common-session closes)
+- event_time_utc: '2026-12-31T21:00:00Z'
+  title: 'Cybersecurity stocks paused after their record run: CIBR fell 1.23% and Palo Alto Networks 1.67% while the S&P 500 fell 0.90%; Datadog slid about 4% on a reported hack.'
+  source: CNBC market report (December 31, 2026); Yahoo Finance closes
+  url: https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html
+  type: macro
+  proxy_ret: -1.2309
+  benchmark_ret: -0.8979
+  return_window: event-day (2026-12-30 to 2026-12-31 completed common-session closes)
+depends_on:
+- event_name: Palo Alto Networks fiscal 2027 second-quarter results
+  due_date: '2027-02-16'
+  why_matters: First read on whether AI-driven security demand is lifting guidance; projected from the prior-year cadence, issuer has not announced the date.
+  if_bull: Revenue and next-generation security ARR accelerate and guidance rises.
+  if_bear: Growth decelerates and the spending wave looks priced in.
+- event_name: CrowdStrike fiscal 2027 fourth-quarter results
+  due_date: '2027-03-02'
+  why_matters: Tests whether the spending wave reaches endpoint and cloud security; projected from the prior-year cadence, issuer has not announced the date.
+  if_bull: Subscription revenue and guidance beat expectations.
+  if_bear: Billings slow and the group de-rates.
+theme_vs_noise:
+  persistence: true
+  breadth: true
+  volume_confirm: false
+  falsifiable_catalyst: true
+  repricing_logic: true
+  score: 4
